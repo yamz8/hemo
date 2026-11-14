@@ -1,0 +1,214 @@
+{
+  "hemoglobin": [
+    "hemoglobīns"
+  ],
+  "hematocrit": [
+    "hematokrīts"
+  ],
+  "wbc": [
+    "leikocīti"
+  ],
+  "mcv": [
+    "vidējais eritrocītu tilpums",
+    "vidējais eritrocīta tilpums"
+  ],
+  "mch": [
+    "vidējais hemoglobīna daudzums eritrocītā"
+  ],
+  "mchc": [
+    "vidējā hemoglobīna koncentrācija eritrocītos",
+    "vidējā hemoglobīna koncentrācija"
+  ],
+  "rdw": [
+    "eritrocītu sadalījuma platums"
+  ],
+  "mpv": [
+    "vidējais trombocītu tilpums"
+  ],
+  "neutrophils": [
+    "neitrofīli"
+  ],
+  "neutrophils_pct": [
+    "neitrofīli %",
+    "neitrofīli, %",
+    "neitrofīli (%)"
+  ],
+  "lymphocytes": [
+    "limfocīti"
+  ],
+  "lymphocytes_pct": [
+    "limfocīti %",
+    "limfocīti, %",
+    "limfocīti (%)"
+  ],
+  "monocytes_pct": [
+    "monocīti %",
+    "monocīti, %",
+    "monocīti (%)"
+  ],
+  "eosinophils": [
+    "eozinofīli"
+  ],
+  "eosinophils_pct": [
+    "eozinofīli %",
+    "eozinofīli, %",
+    "eozinofīli (%)"
+  ],
+  "basophils": [
+    "bazofīli"
+  ],
+  "basophils_pct": [
+    "bazofīli %",
+    "bazofīli, %",
+    "bazofīli (%)"
+  ],
+  "glucose": [
+    "glikoze"
+  ],
+  "hba1c": [
+    "glikētais hemoglobīns",
+    "glikozilētais hemoglobīns"
+  ],
+  "creatinine": [
+    "kreatinīns"
+  ],
+  "urea": [
+    "urīnviela"
+  ],
+  "bun": [
+    "urīnvielas slāpeklis"
+  ],
+  "egfr": [
+    "glomerulārās filtrācijas ātrums"
+  ],
+  "uric_acid": [
+    "urīnskābe"
+  ],
+  "sodium": [
+    "nātrijs"
+  ],
+  "potassium": [
+    "kālijs"
+  ],
+  "chloride": [
+    "hlors",
+    "hlorīds",
+    "hlorīdi"
+  ],
+  "bicarbonate": [
+    "bikarbonāts",
+    "bikarbonāti"
+  ],
+  "calcium": [
+    "kalcijs",
+    "kopējais kalcijs"
+  ],
+  "magnesium": [
+    "magnijs"
+  ],
+  "phosphate": [
+    "fosfors",
+    "fosfāts",
+    "neorganiskais fosfors"
+  ],
+  "alt": [
+    "alanīnaminotransferāze"
+  ],
+  "ast": [
+    "aspartātaminotransferāze"
+  ],
+  "alp": [
+    "sārmainā fosfatāze",
+    "sārmā fosfatāze"
+  ],
+  "ggt": [
+    "gamma-glutamiltransferāze",
+    "gamma glutamiltransferāze"
+  ],
+  "bilirubin": [
+    "bilirubīns",
+    "kopējais bilirubīns",
+    "bilirubīns kopējais"
+  ],
+  "bilirubin_direct": [
+    "tiešais bilirubīns",
+    "bilirubīns tiešais"
+  ],
+  "ldh": [
+    "laktātdehidrogenāze"
+  ],
+  "total_protein": [
+    "kopējais olbaltums",
+    "kopējais proteīns"
+  ],
+  "albumin": [
+    "albumīns"
+  ],
+  "cholesterol": [
+    "holesterīns",
+    "kopējais holesterīns"
+  ],
+  "ldl": [
+    "ZBLH",
+    "ZBLH holesterīns",
+    "ZBL holesterīns",
+    "holesterīns ZBLH",
+    "ZBL-holesterīns"
+  ],
+  "hdl": [
+    "ABLH",
+    "ABLH holesterīns",
+    "ABL holesterīns",
+    "holesterīns ABLH",
+    "ABL-holesterīns"
+  ],
+  "tsh": [
+    "tireotropais hormons"
+  ],
+  "ft4": [
+    "brīvais T4",
+    "brīvais tiroksīns"
+  ],
+  "ft3": [
+    "brīvais T3",
+    "brīvais trijodtironīns"
+  ],
+  "ferritin": [
+    "feritīns"
+  ],
+  "iron": [
+    "dzelzs",
+    "dzelzs serumā"
+  ],
+  "transferrin": [
+    "transferīns"
+  ],
+  "transferrin_saturation": [
+    "transferīna piesātinājums"
+  ],
+  "tibc": [
+    "kopējā dzelzs saistīšanas spēja",
+    "dzelzs saistīšanas spēja"
+  ],
+  "b12": [
+    "B12 vitamīns",
+    "vitamīns B12"
+  ],
+  "folate": [
+    "folskābe"
+  ],
+  "vitamin_d": [
+    "D vitamīns",
+    "25-OH D vitamīns",
+    "vitamīns D"
+  ],
+  "crp": [
+    "CRO",
+    "C reaktīvais olbaltums",
+    "C reaktīvais proteīns"
+  ],
+  "esr": [
+    "EGĀ",
+    "eritrocītu grimšanas ātrums"
+  ]
+}

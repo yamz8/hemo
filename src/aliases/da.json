@@ -1,0 +1,165 @@
+{
+  "hemoglobin": [
+    "hæmoglobin"
+  ],
+  "hematocrit": [
+    "hæmatokrit"
+  ],
+  "rbc": [
+    "erythrocytter",
+    "erytrocytter",
+    "røde blodlegemer"
+  ],
+  "wbc": [
+    "leukocytter",
+    "hvide blodlegemer"
+  ],
+  "platelets": [
+    "trombocytter",
+    "thrombocytter",
+    "blodplader"
+  ],
+  "neutrophils": [
+    "neutrofilocytter",
+    "neutrofile granulocytter"
+  ],
+  "neutrophils_pct": [
+    "neutrofilocytter %",
+    "neutrofilocytter (%)"
+  ],
+  "lymphocytes": [
+    "lymfocytter"
+  ],
+  "lymphocytes_pct": [
+    "lymfocytter %",
+    "lymfocytter (%)"
+  ],
+  "monocytes": [
+    "monocytter"
+  ],
+  "monocytes_pct": [
+    "monocytter %",
+    "monocytter (%)"
+  ],
+  "eosinophils": [
+    "eosinofilocytter",
+    "eosinofile granulocytter"
+  ],
+  "eosinophils_pct": [
+    "eosinofilocytter %",
+    "eosinofilocytter (%)"
+  ],
+  "basophils": [
+    "basofilocytter",
+    "basofile granulocytter"
+  ],
+  "basophils_pct": [
+    "basofilocytter %",
+    "basofilocytter (%)"
+  ],
+  "hba1c": [
+    "hæmoglobin a1c",
+    "hæmoglobin a1c (ifcc)"
+  ],
+  "urea": [
+    "carbamid",
+    "karbamid"
+  ],
+  "uric_acid": [
+    "urat"
+  ],
+  "chloride": [
+    "klorid"
+  ],
+  "bicarbonate": [
+    "bikarbonat",
+    "hydrogencarbonat"
+  ],
+  "phosphate": [
+    "fosfat"
+  ],
+  "alt": [
+    "alanintransaminase",
+    "alaninaminotransferase"
+  ],
+  "ast": [
+    "aspartattransaminase",
+    "aspartataminotransferase"
+  ],
+  "alp": [
+    "basisk fosfatase",
+    "alkalisk fosfatase"
+  ],
+  "bilirubin": [
+    "bilirubiner"
+  ],
+  "bilirubin_direct": [
+    "bilirubin, konjugeret",
+    "bilirubin konjugeret",
+    "konjugeret bilirubin"
+  ],
+  "total_protein": [
+    "totalprotein"
+  ],
+  "cholesterol": [
+    "kolesterol",
+    "total kolesterol",
+    "kolesterol, total"
+  ],
+  "ldl": [
+    "ldl-kolesterol",
+    "kolesterol ldl",
+    "kolesterol, ldl"
+  ],
+  "hdl": [
+    "hdl-kolesterol",
+    "kolesterol hdl",
+    "kolesterol, hdl"
+  ],
+  "triglycerides": [
+    "triglycerid",
+    "triglycerider"
+  ],
+  "ft4": [
+    "frit t4",
+    "thyroxin (t4) frit",
+    "thyroxin, frit"
+  ],
+  "ft3": [
+    "frit t3",
+    "triiodthyronin (t3) frit"
+  ],
+  "iron": [
+    "jern"
+  ],
+  "transferrin_saturation": [
+    "transferrinmætning",
+    "jernmætning"
+  ],
+  "tibc": [
+    "total jernbindingskapacitet",
+    "jernbindingskapacitet"
+  ],
+  "b12": [
+    "b12-vitamin",
+    "kobalamin"
+  ],
+  "folate": [
+    "folsyre"
+  ],
+  "vitamin_d": [
+    "d-vitamin",
+    "25-hydroxy-vitamin d",
+    "25-hydroxy-d-vitamin"
+  ],
+  "crp": [
+    "c-reaktivt protein"
+  ],
+  "esr": [
+    "sr",
+    "sænkningsreaktion"
+  ],
+  "inr": [
+    "koagulationsfaktor ii+vii+x"
+  ]
+}

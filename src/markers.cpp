@@ -501,10 +501,17 @@ QString foldText(const QString &text) {
     out.reserve(text.size());
     for (const QChar c : text) {
         QChar f = c;
-        if (c.unicode() >= 0x80) {
+        const QChar::Script script = c.script();
+        if (c.unicode() >= 0x80
+            && (script == QChar::Script_Latin || script == QChar::Script_Greek || script == QChar::Script_Cyrillic)) {
             // The base letter of an accented one: é to e, ü to u, й to и.
+            // Only where the rest are accents: a Hangul syllable decomposes
+            // into letters, and Japanese voicing marks change the word.
             const QString decomposed = QString(c).normalized(QString::NormalizationForm_D);
-            if (!decomposed.isEmpty() && decomposed.size() <= 3)
+            bool accents = decomposed.size() > 1;
+            for (qsizetype i = 1; i < decomposed.size(); ++i)
+                accents = accents && decomposed[i].isMark();
+            if (accents)
                 f = decomposed.at(0);
             if (c == QChar(0x00DF)) // ß keeps its place as one character
                 f = 's';

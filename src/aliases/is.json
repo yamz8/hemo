@@ -1,0 +1,120 @@
+{
+  "hemoglobin": [
+    "blóðrauði"
+  ],
+  "hematocrit": [
+    "blóðkornahlutfall"
+  ],
+  "rbc": [
+    "rauð blóðkorn"
+  ],
+  "wbc": [
+    "hvít blóðkorn"
+  ],
+  "platelets": [
+    "blóðflögur"
+  ],
+  "neutrophils": [
+    "daufkyrningar"
+  ],
+  "neutrophils_pct": [
+    "daufkyrningar %",
+    "daufkyrningar (%)"
+  ],
+  "lymphocytes": [
+    "eitilfrumur"
+  ],
+  "lymphocytes_pct": [
+    "eitilfrumur %",
+    "eitilfrumur (%)"
+  ],
+  "monocytes": [
+    "einkjörnungar"
+  ],
+  "monocytes_pct": [
+    "einkjörnungar %",
+    "einkjörnungar (%)"
+  ],
+  "eosinophils": [
+    "eósínfíklar"
+  ],
+  "eosinophils_pct": [
+    "eósínfíklar %",
+    "eósínfíklar (%)"
+  ],
+  "basophils": [
+    "basafíklar"
+  ],
+  "basophils_pct": [
+    "basafíklar %",
+    "basafíklar (%)"
+  ],
+  "glucose": [
+    "glúkósi",
+    "blóðsykur"
+  ],
+  "urea": [
+    "þvagefni"
+  ],
+  "uric_acid": [
+    "þvagsýra"
+  ],
+  "chloride": [
+    "klóríð"
+  ],
+  "bicarbonate": [
+    "bíkarbónat"
+  ],
+  "calcium": [
+    "kalsíum"
+  ],
+  "phosphate": [
+    "fosfat"
+  ],
+  "alp": [
+    "alkalískur fosfatasi"
+  ],
+  "total_protein": [
+    "heildarprótín",
+    "heildarprótein"
+  ],
+  "cholesterol": [
+    "kólesteról",
+    "heildarkólesteról"
+  ],
+  "ldl": [
+    "ldl-kólesteról"
+  ],
+  "hdl": [
+    "hdl-kólesteról"
+  ],
+  "triglycerides": [
+    "þríglýseríð"
+  ],
+  "ft4": [
+    "frítt t4"
+  ],
+  "ft3": [
+    "frítt t3"
+  ],
+  "iron": [
+    "járn"
+  ],
+  "transferrin_saturation": [
+    "transferrínmettun",
+    "járnmettun"
+  ],
+  "b12": [
+    "b12-vítamín"
+  ],
+  "folate": [
+    "fólínsýra"
+  ],
+  "vitamin_d": [
+    "d-vítamín"
+  ],
+  "esr": [
+    "sökk",
+    "sökkhraði"
+  ]
+}

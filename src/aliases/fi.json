@@ -1,0 +1,292 @@
+{
+  "hemoglobin": [
+    "b -hb",
+    "b-hb"
+  ],
+  "hematocrit": [
+    "hematokriitti",
+    "hkr",
+    "b -hkr",
+    "b-hkr"
+  ],
+  "rbc": [
+    "punasolut",
+    "erytrosyytit",
+    "b -eryt",
+    "b-eryt"
+  ],
+  "wbc": [
+    "valkosolut",
+    "leukosyytit",
+    "b -leuk",
+    "b-leuk"
+  ],
+  "platelets": [
+    "trombosyytit",
+    "verihiutaleet",
+    "b -trom",
+    "b-trom"
+  ],
+  "mcv": [
+    "e -mcv",
+    "e-mcv",
+    "punasolujen keskitilavuus"
+  ],
+  "mch": [
+    "e -mch",
+    "e-mch"
+  ],
+  "mchc": [
+    "e -mchc",
+    "e-mchc"
+  ],
+  "rdw": [
+    "e -rdw",
+    "e-rdw"
+  ],
+  "neutrophils": [
+    "neutrofiilit",
+    "b -neut",
+    "b-neut"
+  ],
+  "neutrophils_pct": [
+    "neutrofiilit %",
+    "neutrofiilit (%)"
+  ],
+  "lymphocytes": [
+    "lymfosyytit",
+    "b -lymf",
+    "b-lymf"
+  ],
+  "lymphocytes_pct": [
+    "lymfosyytit %",
+    "lymfosyytit (%)"
+  ],
+  "monocytes": [
+    "monosyytit",
+    "b -mono",
+    "b-mono"
+  ],
+  "monocytes_pct": [
+    "monosyytit %",
+    "monosyytit (%)"
+  ],
+  "eosinophils": [
+    "eosinofiilit",
+    "b -eos",
+    "b-eos"
+  ],
+  "eosinophils_pct": [
+    "eosinofiilit %",
+    "eosinofiilit (%)"
+  ],
+  "basophils": [
+    "basofiilit",
+    "b -baso",
+    "b-baso"
+  ],
+  "basophils_pct": [
+    "basofiilit %",
+    "basofiilit (%)"
+  ],
+  "glucose": [
+    "glukoosi",
+    "fp -gluk",
+    "fp-gluk",
+    "p -gluk",
+    "p-gluk"
+  ],
+  "hba1c": [
+    "glykoitunut hemoglobiini",
+    "hemoglobiini a1c",
+    "b -hb a1c",
+    "b-hb a1c"
+  ],
+  "creatinine": [
+    "kreatiniini",
+    "krea",
+    "p -krea",
+    "p-krea"
+  ],
+  "egfr": [
+    "gfre"
+  ],
+  "uric_acid": [
+    "uraatti",
+    "uraat",
+    "virtsahappo"
+  ],
+  "sodium": [
+    "p -na",
+    "p-na"
+  ],
+  "potassium": [
+    "p -k",
+    "p-k"
+  ],
+  "chloride": [
+    "kloridi",
+    "p -cl",
+    "p-cl"
+  ],
+  "bicarbonate": [
+    "bikarbonaatti"
+  ],
+  "calcium": [
+    "kalsium"
+  ],
+  "magnesium": [
+    "p -mg",
+    "p-mg"
+  ],
+  "phosphate": [
+    "fosfaatti",
+    "p -pi",
+    "p-pi"
+  ],
+  "alt": [
+    "alaniiniaminotransferaasi"
+  ],
+  "ast": [
+    "aspartaattiaminotransferaasi"
+  ],
+  "alp": [
+    "alkalinen fosfataasi",
+    "afos",
+    "p -afos",
+    "p-afos"
+  ],
+  "ggt": [
+    "glutamyylitransferaasi",
+    "p -gt",
+    "p-gt"
+  ],
+  "bilirubin": [
+    "bilirubiini",
+    "p -bil",
+    "p-bil"
+  ],
+  "bilirubin_direct": [
+    "konjugoitu bilirubiini",
+    "bil-kj",
+    "p -bil-kj",
+    "p-bil-kj"
+  ],
+  "ldh": [
+    "laktaattidehydrogenaasi",
+    "p -ld",
+    "p-ld"
+  ],
+  "total_protein": [
+    "kokonaisproteiini",
+    "p -prot",
+    "p-prot"
+  ],
+  "albumin": [
+    "albumiini",
+    "p -alb",
+    "p-alb"
+  ],
+  "cholesterol": [
+    "kolesteroli",
+    "kokonaiskolesteroli",
+    "fp -kol",
+    "fp-kol",
+    "p -kol",
+    "p-kol"
+  ],
+  "ldl": [
+    "ldl-kolesteroli",
+    "kol-ldl",
+    "fp -kol-ldl",
+    "fp-kol-ldl",
+    "p -kol-ldl",
+    "p-kol-ldl"
+  ],
+  "hdl": [
+    "hdl-kolesteroli",
+    "kol-hdl",
+    "fp -kol-hdl",
+    "fp-kol-hdl",
+    "p -kol-hdl",
+    "p-kol-hdl"
+  ],
+  "triglycerides": [
+    "triglyseridit",
+    "trigly",
+    "fp -trigly",
+    "fp-trigly"
+  ],
+  "tsh": [
+    "tyreotropiini",
+    "s -tsh",
+    "s-tsh",
+    "p -tsh"
+  ],
+  "ft4": [
+    "vapaa tyroksiini",
+    "t4-v",
+    "s -t4-v",
+    "s-t4-v"
+  ],
+  "ft3": [
+    "vapaa trijodityroniini",
+    "t3-v",
+    "s -t3-v",
+    "s-t3-v"
+  ],
+  "ferritin": [
+    "ferritiini",
+    "ferrit"
+  ],
+  "iron": [
+    "rauta",
+    "s -fe",
+    "s-fe"
+  ],
+  "transferrin": [
+    "transferriini",
+    "transf"
+  ],
+  "transferrin_saturation": [
+    "transferriinin saturaatio",
+    "transferriinin kyllästeisyys"
+  ],
+  "tibc": [
+    "raudansitomiskyky",
+    "kokonaisraudansitomiskyky"
+  ],
+  "b12": [
+    "b12-vitamiini",
+    "kobalamiini",
+    "holotranskobalamiini"
+  ],
+  "folate": [
+    "folaatti",
+    "foolihappo"
+  ],
+  "vitamin_d": [
+    "d-vitamiini",
+    "25-oh-d-vitamiini",
+    "d-25",
+    "s -d-25",
+    "s-d-25"
+  ],
+  "crp": [
+    "c-reaktiivinen proteiini",
+    "p -crp",
+    "p-crp",
+    "s -crp"
+  ],
+  "esr": [
+    "lasko",
+    "punasolujen lasko",
+    "b -la",
+    "b-la"
+  ],
+  "inr": [
+    "tt-inr",
+    "p -tt-inr",
+    "p-tt-inr"
+  ]
+}

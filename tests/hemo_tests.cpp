@@ -305,7 +305,8 @@ private slots:
             "Cholesterol/HDL ratio 3.2\n"
             "Fasting: yes\n"
             "Ordered: hemoglobin, glucose\n"
-            "Note: values in mg/dL\n");
+            "Note: values in mg/dL\n"
+            "Calcium, ionized 1.21 mmol/L 1.15-1.33\n");
         QVERIFY2(readings.isEmpty(), qPrintable(readings.isEmpty() ? QString() : readings.first().marker));
     }
 
@@ -334,6 +335,9 @@ private slots:
         e = Reports::evaluate(creatinine, UnitSystem::SI, Sex::Any);
         QVERIFY(qAbs(e.value - 88.42) < 0.01);
 
+        QCOMPARE(Markers::foldText("Hämoglobin ÉRY Й"), QString("hamoglobin ery и"));
+        // Hangul syllables and kana keep their letters.
+        QCOMPARE(Markers::foldText("혈색소 グ"), QString("혈색소 グ"));
         QCOMPARE(Markers::normalizeUnit("x10E9 /L"), QString("10^9/l"));
         QCOMPARE(Markers::normalizeUnit("×10⁹/L"), QString("10^9/l"));
         QCOMPARE(Markers::normalizeUnit("µmol/L"), QString("umol/l"));

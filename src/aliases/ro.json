@@ -1,0 +1,189 @@
+{
+  "rbc": [
+    "hematii",
+    "eritrocite",
+    "globule roșii"
+  ],
+  "wbc": [
+    "leucocite",
+    "globule albe"
+  ],
+  "platelets": [
+    "trombocite"
+  ],
+  "mcv": [
+    "volum eritrocitar mediu",
+    "volumul eritrocitar mediu"
+  ],
+  "mch": [
+    "hemoglobină eritrocitară medie"
+  ],
+  "mchc": [
+    "concentrația medie de hemoglobină eritrocitară",
+    "concentrația eritrocitară medie de hemoglobină"
+  ],
+  "rdw": [
+    "lărgimea distribuției eritrocitare",
+    "indice de distribuție a eritrocitelor"
+  ],
+  "mpv": [
+    "volum trombocitar mediu",
+    "volumul trombocitar mediu"
+  ],
+  "neutrophils_pct": [
+    "neutrofile %",
+    "neutrofile, %",
+    "neutrofile (%)"
+  ],
+  "lymphocytes": [
+    "limfocite"
+  ],
+  "lymphocytes_pct": [
+    "limfocite %",
+    "limfocite, %",
+    "limfocite (%)"
+  ],
+  "monocytes": [
+    "monocite"
+  ],
+  "monocytes_pct": [
+    "monocite %",
+    "monocite, %",
+    "monocite (%)"
+  ],
+  "eosinophils": [
+    "eozinofile"
+  ],
+  "eosinophils_pct": [
+    "eozinofile %",
+    "eozinofile, %",
+    "eozinofile (%)"
+  ],
+  "basophils_pct": [
+    "bazofile %",
+    "bazofile, %",
+    "bazofile (%)"
+  ],
+  "glucose": [
+    "glicemie",
+    "glucoză"
+  ],
+  "hba1c": [
+    "hemoglobină glicată",
+    "hemoglobină glicozilată"
+  ],
+  "bun": [
+    "azot ureic"
+  ],
+  "egfr": [
+    "rata de filtrare glomerulară",
+    "rata estimată de filtrare glomerulară",
+    "RFGe"
+  ],
+  "uric_acid": [
+    "acid uric"
+  ],
+  "sodium": [
+    "sodiu",
+    "sodiu seric"
+  ],
+  "potassium": [
+    "potasiu",
+    "potasiu seric"
+  ],
+  "chloride": [
+    "clor",
+    "cloruri",
+    "clor seric"
+  ],
+  "calcium": [
+    "calciu",
+    "calciu total",
+    "calciu seric"
+  ],
+  "magnesium": [
+    "magneziu",
+    "magneziu seric"
+  ],
+  "phosphate": [
+    "fosfor seric"
+  ],
+  "alt": [
+    "alanin aminotransferaza",
+    "alaninaminotransferaza"
+  ],
+  "ast": [
+    "aspartat aminotransferaza",
+    "aspartataminotransferaza"
+  ],
+  "alp": [
+    "fosfatază alcalină"
+  ],
+  "ggt": [
+    "gama-GT",
+    "gama GT",
+    "gama-glutamiltransferaza",
+    "gama glutamil transferaza"
+  ],
+  "bilirubin": [
+    "bilirubină totală"
+  ],
+  "bilirubin_direct": [
+    "bilirubină directă"
+  ],
+  "ldh": [
+    "lactat dehidrogenaza",
+    "lactatdehidrogenaza"
+  ],
+  "total_protein": [
+    "proteine totale",
+    "proteine totale serice"
+  ],
+  "ldl": [
+    "LDL colesterol"
+  ],
+  "hdl": [
+    "HDL colesterol"
+  ],
+  "triglycerides": [
+    "trigliceride"
+  ],
+  "ft4": [
+    "T4 liber",
+    "tiroxină liberă"
+  ],
+  "ft3": [
+    "T3 liber",
+    "triiodotironină liberă"
+  ],
+  "ferritin": [
+    "feritină",
+    "feritină serică"
+  ],
+  "iron": [
+    "fier",
+    "fier seric",
+    "sideremie"
+  ],
+  "transferrin": [
+    "transferină"
+  ],
+  "transferrin_saturation": [
+    "saturația transferinei",
+    "coeficient de saturație a transferinei"
+  ],
+  "tibc": [
+    "capacitatea totală de legare a fierului"
+  ],
+  "folate": [
+    "acid folic"
+  ],
+  "vitamin_d": [
+    "25-hidroxi vitamina D",
+    "25-OH vitamina D3"
+  ],
+  "esr": [
+    "VSH",
+    "viteza de sedimentare a hematiilor"
+  ]
+}

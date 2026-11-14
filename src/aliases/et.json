@@ -1,0 +1,187 @@
+{
+  "hemoglobin": [
+    "hemoglobiin"
+  ],
+  "rbc": [
+    "erütrotsüüdid",
+    "punalibled"
+  ],
+  "wbc": [
+    "leukotsüüdid",
+    "valgelibled"
+  ],
+  "platelets": [
+    "trombotsüüdid",
+    "vereliistakud"
+  ],
+  "mcv": [
+    "erütrotsüütide keskmine maht"
+  ],
+  "neutrophils": [
+    "neutrofiilid"
+  ],
+  "neutrophils_pct": [
+    "neutrofiilid %",
+    "neutrofiilid (%)"
+  ],
+  "lymphocytes": [
+    "lümfotsüüdid"
+  ],
+  "lymphocytes_pct": [
+    "lümfotsüüdid %",
+    "lümfotsüüdid (%)"
+  ],
+  "monocytes": [
+    "monotsüüdid"
+  ],
+  "monocytes_pct": [
+    "monotsüüdid %",
+    "monotsüüdid (%)"
+  ],
+  "eosinophils": [
+    "eosinofiilid"
+  ],
+  "eosinophils_pct": [
+    "eosinofiilid %",
+    "eosinofiilid (%)"
+  ],
+  "basophils": [
+    "basofiilid"
+  ],
+  "basophils_pct": [
+    "basofiilid %",
+    "basofiilid (%)"
+  ],
+  "glucose": [
+    "glükoos"
+  ],
+  "hba1c": [
+    "glükohemoglobiin",
+    "hemoglobiin a1c"
+  ],
+  "creatinine": [
+    "kreatiniin"
+  ],
+  "urea": [
+    "uurea"
+  ],
+  "uric_acid": [
+    "kusihape"
+  ],
+  "sodium": [
+    "naatrium"
+  ],
+  "potassium": [
+    "kaalium"
+  ],
+  "chloride": [
+    "kloriid"
+  ],
+  "bicarbonate": [
+    "bikarbonaat",
+    "vesinikkarbonaat"
+  ],
+  "calcium": [
+    "kaltsium"
+  ],
+  "magnesium": [
+    "magneesium"
+  ],
+  "phosphate": [
+    "fosfaat"
+  ],
+  "alt": [
+    "alaniini aminotransferaas",
+    "alaniinaminotransferaas"
+  ],
+  "ast": [
+    "aspartaadi aminotransferaas",
+    "aspartaataminotransferaas"
+  ],
+  "alp": [
+    "aluseline fosfataas"
+  ],
+  "ggt": [
+    "gamma-glutamüültransferaas"
+  ],
+  "bilirubin": [
+    "bilirubiin",
+    "üldbilirubiin"
+  ],
+  "bilirubin_direct": [
+    "otsene bilirubiin",
+    "konjugeeritud bilirubiin",
+    "bilirubiin, otsene",
+    "bilirubiin otsene"
+  ],
+  "ldh": [
+    "laktaatdehüdrogenaas"
+  ],
+  "total_protein": [
+    "üldvalk"
+  ],
+  "albumin": [
+    "albumiin"
+  ],
+  "cholesterol": [
+    "kolesterool",
+    "üldkolesterool"
+  ],
+  "ldl": [
+    "ldl-kolesterool",
+    "ldl kolesterool"
+  ],
+  "hdl": [
+    "hdl-kolesterool",
+    "hdl kolesterool"
+  ],
+  "triglycerides": [
+    "triglütseriidid"
+  ],
+  "tsh": [
+    "türeotropiin"
+  ],
+  "ft4": [
+    "vaba t4",
+    "vaba türoksiin"
+  ],
+  "ft3": [
+    "vaba t3"
+  ],
+  "ferritin": [
+    "ferritiin"
+  ],
+  "iron": [
+    "raud"
+  ],
+  "transferrin": [
+    "transferriin"
+  ],
+  "transferrin_saturation": [
+    "transferriini küllastus"
+  ],
+  "tibc": [
+    "raua üldine sidumisvõime"
+  ],
+  "b12": [
+    "b12-vitamiin",
+    "vitamiin b12"
+  ],
+  "folate": [
+    "foolhape",
+    "folaat"
+  ],
+  "vitamin_d": [
+    "d-vitamiin",
+    "25-oh-d-vitamiin"
+  ],
+  "crp": [
+    "c-reaktiivne valk"
+  ],
+  "esr": [
+    "settereaktsioon"
+  ],
+  "inr": [
+    "pt-inr"
+  ]
+}

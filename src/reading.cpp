@@ -238,6 +238,11 @@ QList<Reading> parse(const QString &text) {
             continue;
         if (match.marker->id != "inr" && ratio.match(folded).hasMatch())
             continue;
+        // Ionized calcium is a different test from total calcium, with its own
+        // range, though its name contains the other's.
+        static const QRegularExpression ionized("ioni[sz]|jonis|ионизир|іонізов|ιονισμ");
+        if (match.marker->id == "calcium" && ionized.match(folded).hasMatch())
+            continue;
 
         // The marker, and its sibling counted the other way (neutrophils as a
         // count or a percentage), which the unit decides between.

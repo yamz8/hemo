@@ -1,0 +1,206 @@
+{
+  "hemoglobin": [
+    "b-hb"
+  ],
+  "hematocrit": [
+    "evf",
+    "b-evf",
+    "erytrocytvolymfraktion"
+  ],
+  "rbc": [
+    "epk",
+    "b-epk",
+    "röda blodkroppar"
+  ],
+  "wbc": [
+    "lpk",
+    "b-lpk",
+    "vita blodkroppar"
+  ],
+  "platelets": [
+    "tpk",
+    "b-tpk",
+    "blodplättar"
+  ],
+  "mcv": [
+    "b-mcv",
+    "erc-mcv",
+    "medelcellvolym"
+  ],
+  "mch": [
+    "b-mch",
+    "erc-mch"
+  ],
+  "mchc": [
+    "b-mchc",
+    "erc-mchc"
+  ],
+  "neutrophils": [
+    "neutrofila",
+    "neutrofila granulocyter"
+  ],
+  "neutrophils_pct": [
+    "neutrofila %",
+    "neutrofila (%)",
+    "neutrofila granulocyter %",
+    "neutrofila granulocyter (%)"
+  ],
+  "lymphocytes": [
+    "lymfocyter"
+  ],
+  "lymphocytes_pct": [
+    "lymfocyter %",
+    "lymfocyter (%)"
+  ],
+  "monocytes": [
+    "monocyter"
+  ],
+  "monocytes_pct": [
+    "monocyter %",
+    "monocyter (%)"
+  ],
+  "eosinophils": [
+    "eosinofila",
+    "eosinofila granulocyter"
+  ],
+  "eosinophils_pct": [
+    "eosinofila %",
+    "eosinofila (%)",
+    "eosinofila granulocyter %",
+    "eosinofila granulocyter (%)"
+  ],
+  "basophils": [
+    "basofila",
+    "basofila granulocyter"
+  ],
+  "basophils_pct": [
+    "basofila %",
+    "basofila (%)",
+    "basofila granulocyter %",
+    "basofila granulocyter (%)"
+  ],
+  "glucose": [
+    "glukos"
+  ],
+  "hba1c": [
+    "b-hb a1c",
+    "glykerat hemoglobin"
+  ],
+  "urea": [
+    "karbamid"
+  ],
+  "uric_acid": [
+    "urat"
+  ],
+  "chloride": [
+    "klorid"
+  ],
+  "bicarbonate": [
+    "bikarbonat",
+    "standardbikarbonat"
+  ],
+  "calcium": [
+    "kalcium"
+  ],
+  "phosphate": [
+    "fosfat"
+  ],
+  "alt": [
+    "alaninaminotransferas"
+  ],
+  "ast": [
+    "aspartataminotransferas"
+  ],
+  "alp": [
+    "p-alp",
+    "alkaliskt fosfatas"
+  ],
+  "ggt": [
+    "p-gt",
+    "s-gt",
+    "glutamyltransferas"
+  ],
+  "bilirubin_direct": [
+    "bilirubin, konjugerat",
+    "bilirubin konjugerat",
+    "konjugerat bilirubin"
+  ],
+  "ldh": [
+    "p-ld",
+    "laktatdehydrogenas"
+  ],
+  "total_protein": [
+    "totalprotein"
+  ],
+  "cholesterol": [
+    "kolesterol",
+    "totalkolesterol"
+  ],
+  "ldl": [
+    "ldl-kolesterol",
+    "kolesterol, ldl"
+  ],
+  "hdl": [
+    "hdl-kolesterol",
+    "kolesterol, hdl"
+  ],
+  "triglycerides": [
+    "triglycerid",
+    "triglycerider"
+  ],
+  "tsh": [
+    "s-tsh",
+    "p-tsh",
+    "tyreoideastimulerande hormon"
+  ],
+  "ft4": [
+    "fritt t4",
+    "s-ft4",
+    "fritt tyroxin"
+  ],
+  "ft3": [
+    "fritt t3",
+    "s-ft3",
+    "fritt trijodtyronin"
+  ],
+  "iron": [
+    "järn"
+  ],
+  "transferrin_saturation": [
+    "transferrinmättnad",
+    "järnmättnad"
+  ],
+  "tibc": [
+    "total järnbindande kapacitet",
+    "järnbindande kapacitet",
+    "järnbindningskapacitet"
+  ],
+  "b12": [
+    "kobalamin",
+    "b12-vitamin"
+  ],
+  "folate": [
+    "folsyra"
+  ],
+  "vitamin_d": [
+    "d-vitamin",
+    "25-hydroxivitamin d"
+  ],
+  "crp": [
+    "p-crp",
+    "s-crp",
+    "c-reaktivt protein"
+  ],
+  "esr": [
+    "sr",
+    "b-sr",
+    "sänkningsreaktion"
+  ],
+  "inr": [
+    "pk(inr)",
+    "pk (inr)",
+    "p-pk(inr)",
+    "p-pk (inr)",
+    "pk-inr"
+  ]
+}

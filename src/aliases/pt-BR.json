@@ -1,0 +1,228 @@
+{
+  "hemoglobin": [
+    "hemoglobina (hb)"
+  ],
+  "hematocrit": [
+    "hematócrito (ht)",
+    "hematócrito (hct)"
+  ],
+  "rbc": [
+    "hemácias",
+    "hemácias (eritrócitos)",
+    "contagem de hemácias"
+  ],
+  "wbc": [
+    "leucócitos totais",
+    "contagem de leucócitos",
+    "global de leucócitos"
+  ],
+  "platelets": [
+    "contagem de plaquetas",
+    "plaquetas totais"
+  ],
+  "mcv": [
+    "volume corpuscular médio",
+    "v.c.m.",
+    "vcm (volume corpuscular médio)"
+  ],
+  "mch": [
+    "h.c.m.",
+    "hcm (hemoglobina corpuscular média)"
+  ],
+  "mchc": [
+    "concentração de hemoglobina corpuscular média",
+    "c.h.c.m.",
+    "chcm (concentração de hemoglobina corpuscular média)"
+  ],
+  "rdw": [
+    "amplitude de distribuição dos eritrócitos",
+    "índice de anisocitose (rdw)",
+    "rdw (anisocitose)"
+  ],
+  "mpv": [
+    "volume plaquetário médio"
+  ],
+  "neutrophils": [
+    "segmentados",
+    "neutrófilos segmentados",
+    "neutrófilos totais"
+  ],
+  "neutrophils_pct": [
+    "neutrófilos (%)",
+    "segmentados %"
+  ],
+  "lymphocytes": [
+    "linfócitos típicos",
+    "linfócitos totais"
+  ],
+  "lymphocytes_pct": [
+    "linfócitos (%)",
+    "linfócitos típicos %"
+  ],
+  "monocytes_pct": [
+    "monócitos (%)"
+  ],
+  "eosinophils_pct": [
+    "eosinófilos (%)"
+  ],
+  "basophils_pct": [
+    "basófilos (%)"
+  ],
+  "glucose": [
+    "glicose",
+    "glicemia de jejum",
+    "glicose em jejum",
+    "glicose de jejum"
+  ],
+  "hba1c": [
+    "hemoglobina glicada (hba1c)",
+    "hemoglobina a1c"
+  ],
+  "creatinine": [
+    "creatinina sérica"
+  ],
+  "urea": [
+    "ureia sérica"
+  ],
+  "bun": [
+    "nitrogênio ureico",
+    "nitrogênio ureico no sangue"
+  ],
+  "egfr": [
+    "tfge",
+    "taxa de filtração glomerular",
+    "taxa de filtração glomerular estimada",
+    "tfg estimada",
+    "rfg estimado"
+  ],
+  "uric_acid": [
+    "ácido úrico sérico"
+  ],
+  "chloride": [
+    "cloreto",
+    "cloretos"
+  ],
+  "calcium": [
+    "cálcio sérico"
+  ],
+  "magnesium": [
+    "magnésio sérico"
+  ],
+  "phosphate": [
+    "fósforo sérico",
+    "fósforo inorgânico"
+  ],
+  "alt": [
+    "tgp/alt",
+    "alt/tgp",
+    "tgp (alt)",
+    "alt (tgp)",
+    "transaminase pirúvica",
+    "transaminase glutâmico-pirúvica",
+    "alanina aminotransferase"
+  ],
+  "ast": [
+    "tgo/ast",
+    "ast/tgo",
+    "tgo (ast)",
+    "ast (tgo)",
+    "transaminase oxalacética",
+    "transaminase glutâmico-oxalacética",
+    "aspartato aminotransferase"
+  ],
+  "alp": [
+    "fosfatase alcalina"
+  ],
+  "ggt": [
+    "gama-gt",
+    "gama gt",
+    "gama glutamil transferase",
+    "gama-glutamiltransferase",
+    "gama-glutamil transpeptidase"
+  ],
+  "bilirubin": [
+    "bilirrubinas totais"
+  ],
+  "bilirubin_direct": [
+    "bilirrubina direta",
+    "bilirrubina conjugada"
+  ],
+  "ldh": [
+    "dhl",
+    "desidrogenase lática",
+    "desidrogenase láctica",
+    "lactato desidrogenase"
+  ],
+  "total_protein": [
+    "proteínas totais"
+  ],
+  "albumin": [
+    "albumina sérica"
+  ],
+  "ldl": [
+    "c-ldl"
+  ],
+  "hdl": [
+    "c-hdl"
+  ],
+  "triglycerides": [
+    "triglicerídeos",
+    "triglicérides"
+  ],
+  "tsh": [
+    "hormônio tireoestimulante",
+    "tireotrofina",
+    "tsh ultrassensível"
+  ],
+  "ft4": [
+    "t4 livre",
+    "tiroxina livre"
+  ],
+  "ft3": [
+    "t3 livre",
+    "triiodotironina livre"
+  ],
+  "ferritin": [
+    "ferritina sérica"
+  ],
+  "iron": [
+    "ferro sérico"
+  ],
+  "transferrin_saturation": [
+    "índice de saturação da transferrina",
+    "saturação da transferrina",
+    "saturação de transferrina",
+    "ist"
+  ],
+  "tibc": [
+    "ctlf",
+    "capacidade total de ligação do ferro",
+    "capacidade total de fixação do ferro"
+  ],
+  "b12": [
+    "cobalamina"
+  ],
+  "folate": [
+    "folato",
+    "folato sérico"
+  ],
+  "vitamin_d": [
+    "25-hidroxivitamina d",
+    "vitamina d - 25 hidroxi",
+    "vitamina d (25-oh)",
+    "vitamina d total"
+  ],
+  "crp": [
+    "pcr ultrassensível"
+  ],
+  "esr": [
+    "vhs",
+    "velocidade de hemossedimentação",
+    "velocidade de sedimentação das hemácias"
+  ],
+  "inr": [
+    "rni",
+    "tempo de protrombina (inr)",
+    "tap inr"
+  ]
+}

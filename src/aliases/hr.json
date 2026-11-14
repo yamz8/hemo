@@ -1,0 +1,225 @@
+{
+  "rbc": [
+    "eritrociti (rbc)",
+    "crvene krvne stanice"
+  ],
+  "wbc": [
+    "leukociti",
+    "leukociti (wbc)",
+    "bijele krvne stanice"
+  ],
+  "platelets": [
+    "trombociti (plt)"
+  ],
+  "mcv": [
+    "prosječni volumen eritrocita",
+    "srednji volumen eritrocita"
+  ],
+  "mch": [
+    "prosječna količina hemoglobina u eritrocitu",
+    "prosječni hemoglobin u eritrocitu"
+  ],
+  "mchc": [
+    "prosječna koncentracija hemoglobina u eritrocitima",
+    "prosječna koncentracija hemoglobina"
+  ],
+  "rdw": [
+    "raspodjela eritrocita po volumenu"
+  ],
+  "mpv": [
+    "prosječni volumen trombocita",
+    "srednji volumen trombocita"
+  ],
+  "neutrophils": [
+    "neutrofili",
+    "neutrofilni granulociti",
+    "neutrofili #",
+    "neutrofili aps."
+  ],
+  "neutrophils_pct": [
+    "neutrofili %",
+    "neutrofilni granulociti %",
+    "neutrofili (%)"
+  ],
+  "lymphocytes": [
+    "limfociti",
+    "limfociti #",
+    "limfociti aps."
+  ],
+  "lymphocytes_pct": [
+    "limfociti %",
+    "limfociti (%)"
+  ],
+  "monocytes": [
+    "monociti",
+    "monociti #",
+    "monociti aps."
+  ],
+  "monocytes_pct": [
+    "monociti %",
+    "monociti (%)"
+  ],
+  "eosinophils": [
+    "eozinofili",
+    "eozinofilni granulociti",
+    "eozinofili #"
+  ],
+  "eosinophils_pct": [
+    "eozinofili %",
+    "eozinofilni granulociti %",
+    "eozinofili (%)"
+  ],
+  "basophils": [
+    "bazofili",
+    "bazofilni granulociti",
+    "bazofili #"
+  ],
+  "basophils_pct": [
+    "bazofili %",
+    "bazofilni granulociti %",
+    "bazofili (%)"
+  ],
+  "glucose": [
+    "glukoza natašte",
+    "glukoza u serumu",
+    "guk"
+  ],
+  "hba1c": [
+    "glikirani hemoglobin",
+    "glikozilirani hemoglobin"
+  ],
+  "creatinine": [
+    "kreatinin u serumu"
+  ],
+  "urea": [
+    "ureja",
+    "ureja u serumu"
+  ],
+  "egfr": [
+    "procijenjena glomerularna filtracija",
+    "procijenjena brzina glomerularne filtracije"
+  ],
+  "uric_acid": [
+    "mokraćna kiselina",
+    "urati"
+  ],
+  "sodium": [
+    "natrij"
+  ],
+  "potassium": [
+    "kalij"
+  ],
+  "chloride": [
+    "kloridi"
+  ],
+  "bicarbonate": [
+    "bikarbonati",
+    "hidrogenkarbonat"
+  ],
+  "calcium": [
+    "kalcij",
+    "ukupni kalcij"
+  ],
+  "magnesium": [
+    "magnezij"
+  ],
+  "phosphate": [
+    "fosfati",
+    "anorganski fosfati"
+  ],
+  "alt": [
+    "alanin-aminotransferaza",
+    "alanin aminotransferaza"
+  ],
+  "ast": [
+    "aspartat-aminotransferaza",
+    "aspartat aminotransferaza"
+  ],
+  "alp": [
+    "alkalna fosfataza",
+    "alp (alkalna fosfataza)"
+  ],
+  "ggt": [
+    "gama-gt",
+    "gama-glutamiltransferaza",
+    "gama glutamil transferaza"
+  ],
+  "bilirubin": [
+    "ukupni bilirubin",
+    "bilirubin ukupni"
+  ],
+  "bilirubin_direct": [
+    "direktni bilirubin",
+    "konjugirani bilirubin",
+    "bilirubin direktni"
+  ],
+  "ldh": [
+    "laktat-dehidrogenaza",
+    "laktat dehidrogenaza"
+  ],
+  "total_protein": [
+    "ukupni proteini",
+    "ukupne bjelančevine"
+  ],
+  "cholesterol": [
+    "kolesterol",
+    "ukupni kolesterol"
+  ],
+  "ldl": [
+    "ldl kolesterol",
+    "ldl-kolesterol"
+  ],
+  "hdl": [
+    "hdl kolesterol",
+    "hdl-kolesterol"
+  ],
+  "triglycerides": [
+    "trigliceridi"
+  ],
+  "tsh": [
+    "tireotropin",
+    "tireotropni hormon"
+  ],
+  "ft4": [
+    "slobodni t4",
+    "slobodni tiroksin"
+  ],
+  "ft3": [
+    "slobodni t3",
+    "slobodni trijodtironin"
+  ],
+  "ferritin": [
+    "feritin"
+  ],
+  "iron": [
+    "željezo",
+    "željezo u serumu"
+  ],
+  "transferrin": [
+    "transferin"
+  ],
+  "transferrin_saturation": [
+    "zasićenost transferina",
+    "saturacija transferina"
+  ],
+  "tibc": [
+    "ukupni kapacitet vezanja željeza",
+    "ukupni kapacitet vezanja željeza (tibc)"
+  ],
+  "folate": [
+    "folat",
+    "folna kiselina"
+  ],
+  "crp": [
+    "c-reaktivni protein"
+  ],
+  "esr": [
+    "sedimentacija eritrocita",
+    "sedimentacija"
+  ],
+  "inr": [
+    "protrombinsko vrijeme inr",
+    "pv-inr",
+    "pv inr"
+  ]
+}

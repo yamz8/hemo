@@ -1,0 +1,161 @@
+{
+  "hematocrit": [
+    "hematocriet",
+    "ht"
+  ],
+  "rbc": [
+    "rode bloedcellen",
+    "rode bloedlichaampjes"
+  ],
+  "wbc": [
+    "witte bloedcellen",
+    "witte bloedlichaampjes"
+  ],
+  "platelets": [
+    "bloedplaatjes"
+  ],
+  "mcv": [
+    "gemiddeld celvolume",
+    "gemiddeld corpusculair volume"
+  ],
+  "mch": [
+    "gemiddeld corpusculair hemoglobine",
+    "gemiddeld hemoglobinegehalte per cel"
+  ],
+  "mchc": [
+    "gemiddelde corpusculaire hemoglobineconcentratie",
+    "gemiddelde hemoglobineconcentratie per cel"
+  ],
+  "rdw": [
+    "erytrocytenverdelingsbreedte"
+  ],
+  "mpv": [
+    "gemiddeld trombocytenvolume"
+  ],
+  "neutrophils": [
+    "neutrofiele granulocyten"
+  ],
+  "neutrophils_pct": [
+    "neutrofielen %",
+    "neutrofielen (%)",
+    "neutrofiele granulocyten %",
+    "neutrofiele granulocyten (%)"
+  ],
+  "lymphocytes_pct": [
+    "lymfocyten %",
+    "lymfocyten (%)"
+  ],
+  "monocytes_pct": [
+    "monocyten %",
+    "monocyten (%)"
+  ],
+  "eosinophils": [
+    "eosinofiele granulocyten"
+  ],
+  "eosinophils_pct": [
+    "eosinofielen %",
+    "eosinofielen (%)",
+    "eosinofiele granulocyten %",
+    "eosinofiele granulocyten (%)"
+  ],
+  "basophils": [
+    "basofiele granulocyten"
+  ],
+  "basophils_pct": [
+    "basofielen %",
+    "basofielen (%)",
+    "basofiele granulocyten %",
+    "basofiele granulocyten (%)"
+  ],
+  "glucose": [
+    "glucose nuchter",
+    "nuchter glucose"
+  ],
+  "hba1c": [
+    "hemoglobine a1c",
+    "geglyceerd hemoglobine"
+  ],
+  "creatinine": [
+    "kreatinine"
+  ],
+  "bicarbonate": [
+    "bicarbonaat",
+    "waterstofcarbonaat"
+  ],
+  "phosphate": [
+    "fosfaat",
+    "anorganisch fosfaat"
+  ],
+  "alt": [
+    "alanine-aminotransferase",
+    "alanineaminotransferase"
+  ],
+  "ast": [
+    "aspartaat-aminotransferase",
+    "aspartaataminotransferase"
+  ],
+  "alp": [
+    "alkalische fosfatase"
+  ],
+  "bilirubin": [
+    "bilirubine totaal",
+    "totaal bilirubine"
+  ],
+  "bilirubin_direct": [
+    "bilirubine direct",
+    "direct bilirubine",
+    "directe bilirubine",
+    "bilirubine geconjugeerd",
+    "geconjugeerd bilirubine"
+  ],
+  "ldh": [
+    "lactaatdehydrogenase"
+  ],
+  "cholesterol": [
+    "totaal cholesterol",
+    "cholesterol totaal"
+  ],
+  "tsh": [
+    "thyroïdstimulerend hormoon"
+  ],
+  "ft4": [
+    "vrij t4",
+    "vrij thyroxine"
+  ],
+  "ft3": [
+    "vrij t3",
+    "vrij trijoodthyronine"
+  ],
+  "transferrin_saturation": [
+    "transferrineverzadiging",
+    "transferrine verzadiging",
+    "ijzerverzadiging"
+  ],
+  "tibc": [
+    "tijbc",
+    "totale ijzerbindingscapaciteit",
+    "ijzerbindingscapaciteit"
+  ],
+  "b12": [
+    "cobalamine"
+  ],
+  "folate": [
+    "foliumzuur",
+    "folaat"
+  ],
+  "vitamin_d": [
+    "25-hydroxyvitamine d",
+    "25-oh-vitamine d"
+  ],
+  "crp": [
+    "c-reactief proteïne"
+  ],
+  "esr": [
+    "bse",
+    "bezinkingssnelheid",
+    "bezinking"
+  ],
+  "inr": [
+    "pt-inr"
+  ]
+}

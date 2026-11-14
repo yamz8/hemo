@@ -1,0 +1,10 @@
+{
+  "rbc": ["kiraan sel darah merah", "sel darah merah"],
+  "wbc": ["kiraan sel darah putih", "sel darah putih"],
+  "platelets": ["kiraan platelet"],
+  "glucose": ["glukosa darah", "glukosa rawak"],
+  "uric_acid": ["asid urik"],
+  "cholesterol": ["jumlah kolesterol"],
+  "total_protein": ["jumlah protein"],
+  "folate": ["asid folik"]
+}

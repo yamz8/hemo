@@ -1,0 +1,246 @@
+{
+  "rbc": [
+    "vörösvértest",
+    "vörösvértestszám",
+    "vörösvérsejtszám",
+    "vvt"
+  ],
+  "wbc": [
+    "fehérvérsejt",
+    "fehérvérsejtszám",
+    "fvs"
+  ],
+  "platelets": [
+    "vérlemezke",
+    "vérlemezkeszám",
+    "thrombocyta",
+    "thrombocytaszám",
+    "trombocita"
+  ],
+  "mcv": [
+    "átlagos vörösvértest-térfogat",
+    "átlagos vvt térfogat"
+  ],
+  "mch": [
+    "átlagos vörösvértest-hemoglobin",
+    "átlagos hemoglobintartalom"
+  ],
+  "mchc": [
+    "átlagos vörösvértest-hemoglobinkoncentráció",
+    "átlagos hemoglobinkoncentráció"
+  ],
+  "rdw": [
+    "vörösvértest-eloszlási szélesség"
+  ],
+  "mpv": [
+    "átlagos vérlemezke-térfogat",
+    "átlagos thrombocytatérfogat"
+  ],
+  "neutrophils": [
+    "neutrophil granulocyta",
+    "neutrofil granulocita",
+    "neutrophil",
+    "neutrofil",
+    "neutrophil granulocyta #"
+  ],
+  "neutrophils_pct": [
+    "neutrophil %",
+    "neutrofil %",
+    "neutrophil granulocyta %",
+    "neutrofil granulocita %"
+  ],
+  "lymphocytes": [
+    "lymphocyta",
+    "limfocita",
+    "lymphocyta #"
+  ],
+  "lymphocytes_pct": [
+    "lymphocyta %",
+    "limfocita %"
+  ],
+  "monocytes": [
+    "monocyta",
+    "monocita",
+    "monocyta #"
+  ],
+  "monocytes_pct": [
+    "monocyta %",
+    "monocita %"
+  ],
+  "eosinophils": [
+    "eosinophil granulocyta",
+    "eozinofil granulocita",
+    "eosinophil",
+    "eozinofil"
+  ],
+  "eosinophils_pct": [
+    "eosinophil %",
+    "eozinofil %",
+    "eosinophil granulocyta %"
+  ],
+  "basophils": [
+    "basophil granulocyta",
+    "bazofil granulocita",
+    "basophil",
+    "bazofil"
+  ],
+  "basophils_pct": [
+    "basophil %",
+    "bazofil %",
+    "basophil granulocyta %"
+  ],
+  "glucose": [
+    "glükóz",
+    "vércukor",
+    "éhgyomri vércukor",
+    "glükóz (éhgyomri)"
+  ],
+  "hba1c": [
+    "glikált hemoglobin",
+    "glikozilált hemoglobin"
+  ],
+  "creatinine": [
+    "kreatinin"
+  ],
+  "urea": [
+    "karbamid",
+    "carbamid",
+    "karbamid-nitrogén"
+  ],
+  "egfr": [
+    "becsült gfr",
+    "becsült glomeruláris filtrációs ráta"
+  ],
+  "uric_acid": [
+    "húgysav"
+  ],
+  "sodium": [
+    "nátrium"
+  ],
+  "potassium": [
+    "kálium"
+  ],
+  "chloride": [
+    "klorid"
+  ],
+  "bicarbonate": [
+    "bikarbonát",
+    "standard bikarbonát"
+  ],
+  "calcium": [
+    "kalcium",
+    "összkalcium"
+  ],
+  "magnesium": [
+    "magnézium"
+  ],
+  "phosphate": [
+    "foszfát",
+    "anorganikus foszfát",
+    "anorg. foszfát"
+  ],
+  "alt": [
+    "glutamát-piruvát transzamináz",
+    "alanin-aminotranszferáz"
+  ],
+  "ast": [
+    "glutamát-oxálacetát transzamináz",
+    "aszpartát-aminotranszferáz"
+  ],
+  "alp": [
+    "alkalikus foszfatáz",
+    "alkalikus foszfatáz (alp)"
+  ],
+  "ggt": [
+    "gamma-glutamil-transzferáz",
+    "gamma-glutamiltranszferáz"
+  ],
+  "bilirubin": [
+    "összbilirubin",
+    "bilirubin, összes",
+    "se bilirubin"
+  ],
+  "bilirubin_direct": [
+    "direkt bilirubin",
+    "konjugált bilirubin"
+  ],
+  "ldh": [
+    "laktát-dehidrogenáz",
+    "laktátdehidrogenáz"
+  ],
+  "total_protein": [
+    "összfehérje",
+    "teljes fehérje"
+  ],
+  "cholesterol": [
+    "koleszterin",
+    "összkoleszterin"
+  ],
+  "ldl": [
+    "ldl-koleszterin",
+    "ldl koleszterin"
+  ],
+  "hdl": [
+    "hdl-koleszterin",
+    "hdl koleszterin"
+  ],
+  "triglycerides": [
+    "triglicerid",
+    "trigliceridek"
+  ],
+  "tsh": [
+    "tireotropin",
+    "pajzsmirigy-stimuláló hormon"
+  ],
+  "ft4": [
+    "szabad t4",
+    "szabad tiroxin"
+  ],
+  "ft3": [
+    "szabad t3",
+    "szabad trijódtironin"
+  ],
+  "iron": [
+    "vas",
+    "szérumvas",
+    "se vas"
+  ],
+  "transferrin": [
+    "transzferrin"
+  ],
+  "transferrin_saturation": [
+    "transzferrin-szaturáció",
+    "transzferrin szaturáció",
+    "transzferrin telítettség"
+  ],
+  "tibc": [
+    "teljes vaskötő kapacitás",
+    "tvk"
+  ],
+  "b12": [
+    "b12-vitamin",
+    "kobalamin"
+  ],
+  "folate": [
+    "folsav",
+    "folát"
+  ],
+  "vitamin_d": [
+    "d-vitamin",
+    "25-oh d-vitamin",
+    "d3-vitamin"
+  ],
+  "crp": [
+    "c-reaktív protein"
+  ],
+  "esr": [
+    "süllyedés",
+    "vérsüllyedés",
+    "we",
+    "westergren"
+  ],
+  "inr": [
+    "protrombin inr",
+    "protrombin idő inr"
+  ]
+}

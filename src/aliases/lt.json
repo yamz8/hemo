@@ -1,0 +1,229 @@
+{
+  "hemoglobin": [
+    "hemoglobinas"
+  ],
+  "hematocrit": [
+    "hematokritas"
+  ],
+  "rbc": [
+    "eritrocitai"
+  ],
+  "wbc": [
+    "leukocitai"
+  ],
+  "platelets": [
+    "trombocitai"
+  ],
+  "mcv": [
+    "vidutinis eritrocito tūris",
+    "vidutinis eritrocitų tūris"
+  ],
+  "mch": [
+    "vidutinis hemoglobino kiekis eritrocite",
+    "vidutinis hemoglobino kiekis"
+  ],
+  "mchc": [
+    "vidutinė hemoglobino koncentracija eritrocituose",
+    "vidutinė hemoglobino koncentracija"
+  ],
+  "rdw": [
+    "eritrocitų pasiskirstymo plotis"
+  ],
+  "mpv": [
+    "vidutinis trombocitų tūris",
+    "vidutinis trombocito tūris"
+  ],
+  "neutrophils": [
+    "neutrofilai"
+  ],
+  "neutrophils_pct": [
+    "neutrofilai %",
+    "neutrofilai, %",
+    "neutrofilai (%)"
+  ],
+  "lymphocytes": [
+    "limfocitai"
+  ],
+  "lymphocytes_pct": [
+    "limfocitai %",
+    "limfocitai, %",
+    "limfocitai (%)"
+  ],
+  "monocytes": [
+    "monocitai"
+  ],
+  "monocytes_pct": [
+    "monocitai %",
+    "monocitai, %",
+    "monocitai (%)"
+  ],
+  "eosinophils": [
+    "eozinofilai"
+  ],
+  "eosinophils_pct": [
+    "eozinofilai %",
+    "eozinofilai, %",
+    "eozinofilai (%)"
+  ],
+  "basophils": [
+    "bazofilai"
+  ],
+  "basophils_pct": [
+    "bazofilai %",
+    "bazofilai, %",
+    "bazofilai (%)"
+  ],
+  "glucose": [
+    "gliukozė",
+    "gliukozė kraujyje"
+  ],
+  "hba1c": [
+    "glikuotas hemoglobinas",
+    "glikozilintas hemoglobinas"
+  ],
+  "creatinine": [
+    "kreatininas"
+  ],
+  "urea": [
+    "šlapalas"
+  ],
+  "bun": [
+    "šlapalo azotas"
+  ],
+  "egfr": [
+    "GFG",
+    "aGFG",
+    "glomerulų filtracijos greitis"
+  ],
+  "uric_acid": [
+    "šlapimo rūgštis"
+  ],
+  "sodium": [
+    "natris"
+  ],
+  "potassium": [
+    "kalis"
+  ],
+  "chloride": [
+    "chloridai",
+    "chloras"
+  ],
+  "bicarbonate": [
+    "bikarbonatai",
+    "bikarbonatas"
+  ],
+  "calcium": [
+    "kalcis",
+    "bendrasis kalcis"
+  ],
+  "magnesium": [
+    "magnis"
+  ],
+  "phosphate": [
+    "fosforas",
+    "fosfatai",
+    "neorganinis fosforas"
+  ],
+  "alt": [
+    "alaninaminotransferazė"
+  ],
+  "ast": [
+    "aspartataminotransferazė"
+  ],
+  "alp": [
+    "šarminė fosfatazė"
+  ],
+  "ggt": [
+    "gama gliutamiltransferazė",
+    "gama-gliutamiltransferazė"
+  ],
+  "bilirubin": [
+    "bilirubinas",
+    "bendras bilirubinas",
+    "bendrasis bilirubinas"
+  ],
+  "bilirubin_direct": [
+    "tiesioginis bilirubinas",
+    "bilirubinas tiesioginis"
+  ],
+  "ldh": [
+    "laktatdehidrogenazė"
+  ],
+  "total_protein": [
+    "bendras baltymas",
+    "bendrasis baltymas"
+  ],
+  "albumin": [
+    "albuminas"
+  ],
+  "cholesterol": [
+    "cholesterolis",
+    "bendrasis cholesterolis",
+    "bendras cholesterolis"
+  ],
+  "ldl": [
+    "MTL cholesterolis",
+    "MTL-cholesterolis",
+    "cholesterolis MTL"
+  ],
+  "hdl": [
+    "DTL cholesterolis",
+    "DTL-cholesterolis",
+    "cholesterolis DTL"
+  ],
+  "triglycerides": [
+    "trigliceridai"
+  ],
+  "tsh": [
+    "TTH",
+    "tirotropinas",
+    "tireotropinis hormonas"
+  ],
+  "ft4": [
+    "LT4",
+    "laisvasis T4",
+    "laisvasis tiroksinas"
+  ],
+  "ft3": [
+    "LT3",
+    "laisvasis T3",
+    "laisvasis trijodtironinas"
+  ],
+  "ferritin": [
+    "feritinas"
+  ],
+  "iron": [
+    "geležis",
+    "geležis serume"
+  ],
+  "transferrin": [
+    "transferinas"
+  ],
+  "transferrin_saturation": [
+    "transferino įsotinimas"
+  ],
+  "tibc": [
+    "bendroji geležies surišimo geba",
+    "BGSG"
+  ],
+  "b12": [
+    "vitaminas B12"
+  ],
+  "folate": [
+    "folio rūgštis",
+    "folatai"
+  ],
+  "vitamin_d": [
+    "vitaminas D",
+    "25-OH vitaminas D"
+  ],
+  "crp": [
+    "CRB",
+    "C reaktyvusis baltymas",
+    "C reaktyvus baltymas"
+  ],
+  "esr": [
+    "ENG",
+    "eritrocitų nusėdimo greitis"
+  ]
+}

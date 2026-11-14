@@ -1,0 +1,271 @@
+{
+  "hemoglobin": [
+    "hemoglobina (hb)",
+    "hb (hemoglobina)"
+  ],
+  "hematocrit": [
+    "hematocrito (hto)",
+    "hto"
+  ],
+  "rbc": [
+    "eritrocitos (rbc)",
+    "recuento de eritrocitos",
+    "recuento de glóbulos rojos",
+    "glóbulos rojos (eritrocitos)"
+  ],
+  "wbc": [
+    "leucocitos totales",
+    "recuento de leucocitos",
+    "recuento de glóbulos blancos",
+    "glóbulos blancos (leucocitos)",
+    "cuenta de leucocitos"
+  ],
+  "platelets": [
+    "recuento de plaquetas",
+    "cuenta de plaquetas",
+    "plaquetas totales"
+  ],
+  "mcv": [
+    "volumen corpuscular medio (vcm)",
+    "vcm (volumen corpuscular medio)"
+  ],
+  "mch": [
+    "hemoglobina corpuscular media (hcm)",
+    "hcm (hemoglobina corpuscular media)"
+  ],
+  "mchc": [
+    "cmhc",
+    "concentración media de hemoglobina corpuscular",
+    "concentración de hemoglobina corpuscular media (chcm)",
+    "concentración media de hemoglobina corpuscular (cmhc)"
+  ],
+  "rdw": [
+    "ade",
+    "ancho de distribución eritrocitaria",
+    "amplitud de distribución eritrocitaria (ade)",
+    "rdw-cv (ade)"
+  ],
+  "mpv": [
+    "volumen plaquetario medio (vpm)",
+    "volumen medio plaquetario"
+  ],
+  "neutrophils": [
+    "neutrófilos totales",
+    "neutrófilos absolutos",
+    "neutrófilos #",
+    "segmentados",
+    "neutrófilos segmentados"
+  ],
+  "neutrophils_pct": [
+    "neutrófilos (%)",
+    "neutrófilos segmentados %",
+    "segmentados %"
+  ],
+  "lymphocytes": [
+    "linfocitos absolutos",
+    "linfocitos #",
+    "linfocitos totales"
+  ],
+  "lymphocytes_pct": [
+    "linfocitos (%)"
+  ],
+  "monocytes": [
+    "monocitos absolutos",
+    "monocitos #",
+    "monocitos totales"
+  ],
+  "monocytes_pct": [
+    "monocitos (%)"
+  ],
+  "eosinophils": [
+    "eosinófilos absolutos",
+    "eosinófilos #",
+    "eosinófilos totales"
+  ],
+  "eosinophils_pct": [
+    "eosinófilos (%)"
+  ],
+  "basophils": [
+    "basófilos absolutos",
+    "basófilos #",
+    "basófilos totales"
+  ],
+  "basophils_pct": [
+    "basófilos (%)"
+  ],
+  "glucose": [
+    "glucosa en ayunas",
+    "glucosa sérica",
+    "glucosa plasmática",
+    "glucosa en ayuno"
+  ],
+  "hba1c": [
+    "hemoglobina glucosilada",
+    "hemoglobina glicosilada a1c",
+    "hemoglobina glucosilada (hba1c)",
+    "hemoglobina glicada a1c"
+  ],
+  "creatinine": [
+    "creatinina sérica",
+    "creatinina en suero"
+  ],
+  "urea": [
+    "urea en suero"
+  ],
+  "bun": [
+    "bun (nitrógeno ureico)",
+    "nitrógeno de urea",
+    "nitrógeno ureico sérico"
+  ],
+  "egfr": [
+    "tfge",
+    "tasa de filtración glomerular",
+    "tasa de filtración glomerular estimada",
+    "tfg estimada"
+  ],
+  "uric_acid": [
+    "ácido úrico sérico",
+    "ácido úrico en suero"
+  ],
+  "sodium": [
+    "sodio sérico",
+    "sodio (na)"
+  ],
+  "potassium": [
+    "potasio sérico",
+    "potasio (k)"
+  ],
+  "chloride": [
+    "cloro sérico",
+    "cloruro sérico",
+    "cloro (cl)"
+  ],
+  "bicarbonate": [
+    "bicarbonato sérico",
+    "co2 total"
+  ],
+  "calcium": [
+    "calcio sérico",
+    "calcio (ca)"
+  ],
+  "magnesium": [
+    "magnesio sérico"
+  ],
+  "phosphate": [
+    "fósforo sérico",
+    "fósforo inorgánico"
+  ],
+  "alt": [
+    "alt (tgp)",
+    "tgp (alt)",
+    "transaminasa glutámico pirúvica",
+    "alanina aminotransferasa (alt)"
+  ],
+  "ast": [
+    "ast (tgo)",
+    "tgo (ast)",
+    "transaminasa glutámico oxalacética",
+    "aspartato aminotransferasa (ast)"
+  ],
+  "alp": [
+    "fosfatasa alcalina (fa)",
+    "fosfatasa alcalina sérica"
+  ],
+  "ggt": [
+    "gamma glutamil transpeptidasa",
+    "gamma-glutamil transferasa",
+    "gama glutamil transferasa",
+    "ggt (gamma glutamil transferasa)"
+  ],
+  "bilirubin": [
+    "bilirrubina total (bt)"
+  ],
+  "bilirubin_direct": [
+    "bilirrubina conjugada",
+    "bilirrubina directa (bd)"
+  ],
+  "ldh": [
+    "dhl",
+    "deshidrogenasa láctica",
+    "deshidrogenasa láctica (dhl)",
+    "lactato deshidrogenasa"
+  ],
+  "total_protein": [
+    "proteínas totales séricas"
+  ],
+  "albumin": [
+    "albúmina sérica"
+  ],
+  "cholesterol": [
+    "colesterol sérico"
+  ],
+  "ldl": [
+    "colesterol de baja densidad",
+    "colesterol ldl (calculado)",
+    "c-ldl"
+  ],
+  "hdl": [
+    "colesterol de alta densidad",
+    "c-hdl"
+  ],
+  "triglycerides": [
+    "triglicéridos séricos"
+  ],
+  "tsh": [
+    "hormona estimulante de la tiroides",
+    "tirotropina (tsh)"
+  ],
+  "ft4": [
+    "t4 libre (tiroxina libre)"
+  ],
+  "ft3": [
+    "triyodotironina libre (t3l)"
+  ],
+  "ferritin": [
+    "ferritina sérica"
+  ],
+  "iron": [
+    "hierro sérico (fe)"
+  ],
+  "transferrin": [
+    "transferrina sérica"
+  ],
+  "transferrin_saturation": [
+    "porcentaje de saturación de transferrina",
+    "% de saturación de transferrina",
+    "índice de saturación de transferrina"
+  ],
+  "tibc": [
+    "ctfh",
+    "capacidad total de fijación de hierro (ctfh)",
+    "capacidad de fijación de hierro"
+  ],
+  "b12": [
+    "vitamina b12 (cobalamina)",
+    "cianocobalamina"
+  ],
+  "folate": [
+    "folato sérico",
+    "ácido fólico sérico"
+  ],
+  "vitamin_d": [
+    "25-hidroxivitamina d",
+    "25-oh vitamina d total",
+    "vitamina d 25-hidroxi",
+    "vitamina d total"
+  ],
+  "crp": [
+    "proteína c reactiva ultrasensible",
+    "pcr ultrasensible",
+    "pcr-us"
+  ],
+  "esr": [
+    "velocidad de sedimentación globular",
+    "velocidad de sedimentación globular (vsg)",
+    "velocidad de eritrosedimentación"
+  ],
+  "inr": [
+    "inr (tiempo de protrombina)",
+    "tp inr"
+  ]
+}

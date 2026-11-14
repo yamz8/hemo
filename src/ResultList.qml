@@ -8,6 +8,17 @@ Item {
     id: root
     property alias currentIndex: view.currentIndex
     property var statusColor
+    readonly property real statusWidth: Math.min(160, Math.max(56, statusMetrics.width + 4))
+
+    // The verdicts are the same few words for every row; measure the longest.
+    TextMetrics {
+        id: statusMetrics
+        font.pixelSize: 12
+        text: {
+            const words = backend.results.map(r => r.statusText)
+            return words.reduce((a, b) => b.length > a.length ? b : a, "")
+        }
+    }
     signal picked(int index)
 
     ColumnLayout {
@@ -106,7 +117,9 @@ Item {
                     }
 
                     Label {
-                        Layout.preferredWidth: 72
+                        // As wide as the longest verdict in this language, so
+                        // the column lines up and nothing is cut off.
+                        Layout.preferredWidth: root.statusWidth
                         text: row.modelData.statusText
                         color: root.statusColor(row.modelData.status)
                         font.pixelSize: 12

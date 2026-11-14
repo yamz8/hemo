@@ -1,0 +1,150 @@
+{
+  "hematocrit": [
+    "evf"
+  ],
+  "rbc": [
+    "erytrocytter",
+    "røde blodlegemer"
+  ],
+  "wbc": [
+    "leukocytter",
+    "hvite blodlegemer"
+  ],
+  "platelets": [
+    "trombocytter",
+    "blodplater"
+  ],
+  "neutrophils": [
+    "nøytrofile",
+    "nøytrofile granulocytter"
+  ],
+  "neutrophils_pct": [
+    "nøytrofile %",
+    "nøytrofile (%)",
+    "nøytrofile granulocytter %",
+    "nøytrofile granulocytter (%)"
+  ],
+  "lymphocytes": [
+    "lymfocytter"
+  ],
+  "lymphocytes_pct": [
+    "lymfocytter %",
+    "lymfocytter (%)"
+  ],
+  "monocytes": [
+    "monocytter"
+  ],
+  "monocytes_pct": [
+    "monocytter %",
+    "monocytter (%)"
+  ],
+  "eosinophils": [
+    "eosinofile",
+    "eosinofile granulocytter"
+  ],
+  "eosinophils_pct": [
+    "eosinofile %",
+    "eosinofile (%)",
+    "eosinofile granulocytter %",
+    "eosinofile granulocytter (%)"
+  ],
+  "basophils": [
+    "basofile",
+    "basofile granulocytter"
+  ],
+  "basophils_pct": [
+    "basofile %",
+    "basofile (%)",
+    "basofile granulocytter %",
+    "basofile granulocytter (%)"
+  ],
+  "urea": [
+    "karbamid"
+  ],
+  "uric_acid": [
+    "urat",
+    "urinsyre"
+  ],
+  "chloride": [
+    "klorid"
+  ],
+  "bicarbonate": [
+    "bikarbonat",
+    "standard bikarbonat"
+  ],
+  "calcium": [
+    "kalsium"
+  ],
+  "phosphate": [
+    "fosfat"
+  ],
+  "alt": [
+    "alaninaminotransferase"
+  ],
+  "ast": [
+    "aspartataminotransferase"
+  ],
+  "alp": [
+    "alkalisk fosfatase"
+  ],
+  "bilirubin_direct": [
+    "konjugert bilirubin",
+    "bilirubin, konjugert",
+    "bilirubin konjugert",
+    "direkte bilirubin"
+  ],
+  "total_protein": [
+    "totalprotein"
+  ],
+  "cholesterol": [
+    "kolesterol",
+    "totalkolesterol"
+  ],
+  "ldl": [
+    "ldl-kolesterol"
+  ],
+  "hdl": [
+    "hdl-kolesterol"
+  ],
+  "triglycerides": [
+    "triglyserider",
+    "triglyserid"
+  ],
+  "ft4": [
+    "fritt t4",
+    "fritt tyroksin"
+  ],
+  "ft3": [
+    "fritt t3"
+  ],
+  "iron": [
+    "jern"
+  ],
+  "transferrin_saturation": [
+    "transferrinmetning",
+    "jernmetning"
+  ],
+  "tibc": [
+    "total jernbindingskapasitet",
+    "jernbindingskapasitet"
+  ],
+  "b12": [
+    "kobalamin"
+  ],
+  "folate": [
+    "folsyre"
+  ],
+  "vitamin_d": [
+    "d-vitamin"
+  ],
+  "crp": [
+    "c-reaktivt protein"
+  ],
+  "esr": [
+    "sr",
+    "senkningsreaksjon"
+  ],
+  "inr": [
+    "pt-inr"
+  ]
+}

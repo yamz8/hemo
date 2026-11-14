@@ -1,0 +1,339 @@
+{
+  "hemoglobin": [
+    "hemoglobin",
+    "хемоглобин"
+  ],
+  "hematocrit": [
+    "hematokrit",
+    "хематокрит"
+  ],
+  "rbc": [
+    "eritrociti",
+    "еритроцити",
+    "crvena krvna zrnca",
+    "црвена крвна зрнца"
+  ],
+  "wbc": [
+    "leukociti",
+    "леукоцити",
+    "bela krvna zrnca",
+    "бела крвна зрнца"
+  ],
+  "platelets": [
+    "trombociti",
+    "тромбоцити"
+  ],
+  "mcv": [
+    "prosečna zapremina eritrocita",
+    "просечна запремина еритроцита",
+    "srednja zapremina eritrocita",
+    "средња запремина еритроцита"
+  ],
+  "mch": [
+    "prosečna količina hemoglobina u eritrocitu",
+    "просечна количина хемоглобина у еритроциту",
+    "prosečan sadržaj hemoglobina u eritrocitu",
+    "просечан садржај хемоглобина у еритроциту"
+  ],
+  "mchc": [
+    "prosečna koncentracija hemoglobina u eritrocitima",
+    "просечна концентрација хемоглобина у еритроцитима",
+    "prosečna koncentracija hemoglobina",
+    "просечна концентрација хемоглобина"
+  ],
+  "rdw": [
+    "širina distribucije eritrocita",
+    "ширина дистрибуције еритроцита"
+  ],
+  "mpv": [
+    "prosečna zapremina trombocita",
+    "просечна запремина тромбоцита",
+    "srednja zapremina trombocita",
+    "средња запремина тромбоцита"
+  ],
+  "neutrophils": [
+    "neutrofili",
+    "неутрофили",
+    "neutrofilni granulociti",
+    "неутрофилни гранулоцити",
+    "neutrofili apsolutni broj",
+    "неутрофили апсолутни број"
+  ],
+  "neutrophils_pct": [
+    "neutrofili %",
+    "неутрофили %",
+    "neutrofilni granulociti %",
+    "неутрофилни гранулоцити %",
+    "neutrofili (%)",
+    "неутрофили (%)"
+  ],
+  "lymphocytes": [
+    "limfociti",
+    "лимфоцити",
+    "limfociti apsolutni broj",
+    "лимфоцити апсолутни број"
+  ],
+  "lymphocytes_pct": [
+    "limfociti %",
+    "лимфоцити %",
+    "limfociti (%)",
+    "лимфоцити (%)"
+  ],
+  "monocytes": [
+    "monociti",
+    "моноцити"
+  ],
+  "monocytes_pct": [
+    "monociti %",
+    "моноцити %",
+    "monociti (%)",
+    "моноцити (%)"
+  ],
+  "eosinophils": [
+    "eozinofili",
+    "еозинофили",
+    "eozinofilni granulociti",
+    "еозинофилни гранулоцити"
+  ],
+  "eosinophils_pct": [
+    "eozinofili %",
+    "еозинофили %",
+    "eozinofili (%)",
+    "еозинофили (%)"
+  ],
+  "basophils": [
+    "bazofili",
+    "базофили",
+    "bazofilni granulociti",
+    "базофилни гранулоцити"
+  ],
+  "basophils_pct": [
+    "bazofili %",
+    "базофили %",
+    "bazofili (%)",
+    "базофили (%)"
+  ],
+  "glucose": [
+    "glukoza",
+    "глукоза",
+    "glukoza našte",
+    "глукоза наште",
+    "glukoza u serumu",
+    "глукоза у серуму",
+    "glikemija",
+    "гликемија"
+  ],
+  "hba1c": [
+    "glikozilirani hemoglobin",
+    "гликозилирани хемоглобин",
+    "glikirani hemoglobin",
+    "гликирани хемоглобин"
+  ],
+  "creatinine": [
+    "kreatinin",
+    "креатинин",
+    "kreatinin u serumu",
+    "креатинин у серуму"
+  ],
+  "urea": [
+    "urea",
+    "уреа",
+    "urea u serumu",
+    "уреа у серуму"
+  ],
+  "bun": [
+    "azot uree",
+    "азот урее"
+  ],
+  "egfr": [
+    "procenjena jačina glomerulske filtracije",
+    "процењена јачина гломерулске филтрације",
+    "procenjena glomerulska filtracija",
+    "процењена гломерулска филтрација"
+  ],
+  "uric_acid": [
+    "mokraćna kiselina",
+    "мокраћна киселина"
+  ],
+  "sodium": [
+    "natrijum",
+    "натријум"
+  ],
+  "potassium": [
+    "kalijum",
+    "калијум"
+  ],
+  "chloride": [
+    "hloridi",
+    "хлориди",
+    "hlor",
+    "хлор"
+  ],
+  "bicarbonate": [
+    "bikarbonati",
+    "бикарбонати"
+  ],
+  "calcium": [
+    "kalcijum",
+    "калцијум",
+    "ukupni kalcijum",
+    "укупни калцијум"
+  ],
+  "magnesium": [
+    "magnezijum",
+    "магнезијум"
+  ],
+  "phosphate": [
+    "fosfati",
+    "фосфати",
+    "neorganski fosfor",
+    "неоргански фосфор"
+  ],
+  "alt": [
+    "alanin aminotransferaza",
+    "аланин аминотрансфераза"
+  ],
+  "ast": [
+    "aspartat aminotransferaza",
+    "аспартат аминотрансфераза"
+  ],
+  "alp": [
+    "alkalna fosfataza",
+    "алкална фосфатаза"
+  ],
+  "ggt": [
+    "gama gt",
+    "гама gt",
+    "gama-gt",
+    "гама-gt",
+    "gama glutamil transferaza",
+    "гама глутамил трансфераза"
+  ],
+  "bilirubin": [
+    "bilirubin",
+    "билирубин",
+    "ukupni bilirubin",
+    "укупни билирубин",
+    "bilirubin ukupni",
+    "билирубин укупни"
+  ],
+  "bilirubin_direct": [
+    "direktni bilirubin",
+    "директни билирубин",
+    "bilirubin direktni",
+    "билирубин директни"
+  ],
+  "ldh": [
+    "laktat dehidrogenaza",
+    "лактат дехидрогеназа"
+  ],
+  "total_protein": [
+    "ukupni proteini",
+    "укупни протеини",
+    "ukupne belančevine",
+    "укупне беланчевине"
+  ],
+  "albumin": [
+    "albumin",
+    "албумин",
+    "albumini",
+    "албумини"
+  ],
+  "cholesterol": [
+    "holesterol",
+    "холестерол",
+    "ukupni holesterol",
+    "укупни холестерол"
+  ],
+  "ldl": [
+    "ldl holesterol",
+    "ldl холестерол",
+    "ldl-holesterol",
+    "ldl-холестерол"
+  ],
+  "hdl": [
+    "hdl holesterol",
+    "hdl холестерол",
+    "hdl-holesterol",
+    "hdl-холестерол"
+  ],
+  "triglycerides": [
+    "trigliceridi",
+    "триглицериди"
+  ],
+  "tsh": [
+    "tireostimulirajući hormon",
+    "тиреостимулирајући хормон",
+    "tireotropin",
+    "тиреотропин"
+  ],
+  "ft4": [
+    "slobodni t4",
+    "слободни t4",
+    "slobodni tiroksin",
+    "слободни тироксин"
+  ],
+  "ft3": [
+    "slobodni t3",
+    "слободни t3",
+    "slobodni trijodtironin",
+    "слободни тријодтиронин"
+  ],
+  "ferritin": [
+    "feritin",
+    "феритин"
+  ],
+  "iron": [
+    "gvožđe",
+    "гвожђе",
+    "gvožđe u serumu",
+    "гвожђе у серуму",
+    "serumsko gvožđe",
+    "серумско гвожђе"
+  ],
+  "transferrin": [
+    "transferin",
+    "трансферин"
+  ],
+  "transferrin_saturation": [
+    "saturacija transferina",
+    "сатурација трансферина",
+    "zasićenost transferina",
+    "засићеност трансферина"
+  ],
+  "tibc": [
+    "ukupni kapacitet vezivanja gvožđa",
+    "укупни капацитет везивања гвожђа"
+  ],
+  "b12": [
+    "vitamin b12",
+    "витамин b12"
+  ],
+  "folate": [
+    "folna kiselina",
+    "фолна киселина",
+    "folat",
+    "фолат"
+  ],
+  "vitamin_d": [
+    "vitamin d",
+    "витамин d",
+    "25-oh vitamin d",
+    "25-oh витамин d"
+  ],
+  "crp": [
+    "c-reaktivni protein",
+    "ц-реактивни протеин"
+  ],
+  "esr": [
+    "sedimentacija eritrocita",
+    "седиментација еритроцита",
+    "sedimentacija",
+    "седиментација"
+  ],
+  "inr": [
+    "protrombinsko vreme inr",
+    "протромбинско време inr",
+    "pt inr"
+  ]
+}
