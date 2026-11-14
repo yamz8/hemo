@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Hemo
+Comment=Read and understand blood test results
+Exec=hemo %f
+Icon=hemo
+Terminal=false
+Categories=Utility;Science;MedicalSoftware;
+Keywords=blood;lab;test;results;hemoglobin;cholesterol;
+StartupWMClass=hemo

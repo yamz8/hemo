@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Toolbar.qml">Toolbar.qml</file>
+        <file alias="EmptyState.qml">EmptyState.qml</file>
+        <file alias="ResultList.qml">ResultList.qml</file>
+        <file alias="ResultDetail.qml">ResultDetail.qml</file>
+        <file alias="RangeBar.qml">RangeBar.qml</file>
+        <file alias="EditDialog.qml">EditDialog.qml</file>
+        <file alias="HelpOverlay.qml">HelpOverlay.qml</file>
+        <file alias="ConfirmDialog.qml">ConfirmDialog.qml</file>
+        <file alias="Notice.qml">Notice.qml</file>
+        <file alias="hemo.svg">../share/hemo.svg</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>
