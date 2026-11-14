@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2329 >>
+stream
+BT /F1 9 Tf 11 TL 36 770 Td
+(NORTHWIND CLINICAL LABORATORY                      Patient: Alex Sample) Tj T*
+(Collected: 2026-11-02 07:45                        Ordered by: Dr. Example) Tj T*
+() Tj T*
+(COMPLETE BLOOD COUNT) Tj T*
+(Test                         Result  Flag  Units       Reference Interval) Tj T*
+(Hemoglobin                     11.4   L    g/dL        12.0-15.5) Tj T*
+(Hematocrit                     35.1   L    %           36.0-46.0) Tj T*
+(RBC                            4.02        x10E6/uL    3.90-5.20) Tj T*
+(WBC                             6.3        x10E3/uL    3.4-10.8) Tj T*
+(Platelets                       288        x10E3/uL    150-450) Tj T*
+(MCV                              79   L    fL          80-100) Tj T*
+(MCH                            26.1   L    pg          27.0-33.0) Tj T*
+(RDW                            15.8   H    %           11.6-15.4) Tj T*
+() Tj T*
+(CHEMISTRY) Tj T*
+(Glucose, Fasting                 92        mg/dL       70-99) Tj T*
+(Hemoglobin A1c                  5.4        %           4.8-5.6) Tj T*
+(Creatinine                     0.78        mg/dL       0.57-1.00) Tj T*
+(eGFR                            102        mL/min/1.73 >59) Tj T*
+(Sodium                          140        mmol/L      134-144) Tj T*
+(Potassium                       4.3        mmol/L      3.5-5.2) Tj T*
+(Calcium                         9.4        mg/dL       8.7-10.2) Tj T*
+(ALT \(SGPT\)                       18        IU/L        0-32) Tj T*
+(AST \(SGOT\)                       21        IU/L        0-40) Tj T*
+() Tj T*
+(LIPIDS) Tj T*
+(Cholesterol, Total              186        mg/dL       100-199) Tj T*
+(Triglycerides                    74        mg/dL       0-149) Tj T*
+(HDL Cholesterol                  64        mg/dL       >39) Tj T*
+(LDL Chol Calc \(NIH\)             108   H    mg/dL       0-99) Tj T*
+() Tj T*
+(IRON / VITAMINS / THYROID) Tj T*
+(Ferritin                          9   L    ng/mL       15-150) Tj T*
+(Iron, Serum                      38   L    ug/dL       27-159) Tj T*
+(Vitamin B12                     512        pg/mL       232-1245) Tj T*
+(Vitamin D, 25-Hydroxy          24.8   L    ng/mL       30.0-100.0) Tj T*
+(TSH                           1.840        uIU/mL      0.450-4.500) Tj T*
+(C-Reactive Protein              1.2        mg/L        0.0-10.0) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002622 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2717
+%%EOF

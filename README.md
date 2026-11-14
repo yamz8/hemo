@@ -16,6 +16,8 @@ Hemo explains results in general terms. It is not medical advice and does not di
 
 ## Reading a report
 
+To try it, open `docs/sample-report.pdf`, a made-up report.
+
 PDFs are read with `pdftotext` from poppler, laid out as on the page, so each result stays on its line. Text and CSV files are read as they are. A scanned PDF has no text to read; Hemo says so, and the results can be added by hand instead.
 
 Each result shows the line of the report it came from, so a misread is easy to spot and fix with Edit. When a report gives no unit for a result, Hemo assumes one only when the value fits just one of the test's units, and says that it did.
