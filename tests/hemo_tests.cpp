@@ -299,6 +299,33 @@ private slots:
         QCOMPARE(statusOf(readings, "cholesterol"), Status::High);
     }
 
+    void readsARightToLeftReport() {
+        // A Hebrew lab's table as pdftotext lays it out: value, unit, then
+        // the name, each run wrapped in direction marks. Made-up values.
+        const QString rle(QChar(0x202B)), lre(QChar(0x202A)), pdf(QChar(0x202C));
+        auto row = [&](const QString &value, const QString &name) {
+            return "                " + rle + lre + value + pdf + pdf + "   " + rle + lre + name + pdf + pdf + "\n";
+        };
+        const QList<Reading> readings = Reports::parse(
+            rle + QString::fromUtf8("תאריך הבדיקה ") + lre + "01.02.2026 08:00" + pdf + pdf + "\n"
+            + row("5.1 K/ul", "WBC") + row("4.20 M/ul", "RBC") + row("10.9 g/dl", "HB") + row("38.0 %", "HCT")
+            + row("62.0 %", "NEUT%") + row("1.3 %", "EOS %") + row("3.1 K/ul", "NEUT.abs")
+            + row("1.6 K/ul", "LYMP.abs") + "                 0.0 K/ul   LUC abs\n"
+            + "                         1.0   MICRO%/HYPO%\n" + row("410 K/ul", "PLT"));
+        QCOMPARE(readings.size(), 9);
+        QCOMPARE(findReading(readings, "wbc")->value, 5.1);
+        QCOMPARE(findReading(readings, "rbc")->unitText, QString("M/ul"));
+        QCOMPARE(statusOf(readings, "hemoglobin", Sex::Female), Status::Low);
+        QCOMPARE(findReading(readings, "hematocrit")->value, 38.0);
+        QCOMPARE(findReading(readings, "neutrophils_pct")->value, 62.0);
+        QCOMPARE(findReading(readings, "eosinophils_pct")->value, 1.3);
+        QCOMPARE(findReading(readings, "neutrophils")->value, 3.1);
+        QCOMPARE(findReading(readings, "lymphocytes")->value, 1.6);
+        QCOMPARE(statusOf(readings, "platelets"), Status::High);
+        // The line shown is the report's own, without the marks.
+        QVERIFY(findReading(readings, "wbc")->line.startsWith("5.1 K/ul"));
+    }
+
     void skipsWhatIsNotAResult() {
         const QList<Reading> readings = Reports::parse(
             "Sample Laboratory, 12 Main Street\n"

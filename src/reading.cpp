@@ -5,6 +5,7 @@
 #include <QSet>
 #include <algorithm>
 #include <cmath>
+#include <optional>
 
 namespace {
 
@@ -223,122 +224,158 @@ bool parseNumber(const QString &text, double *value, int *decimals) {
     return true;
 }
 
+} // namespace Reports
+
+namespace {
+
+// One result from one line of a report, if the line holds one. `shown` is the
+// line as the report printed it, kept to show where the result came from.
+std::optional<Reading> readLine(const QString &line, const QString &shown) {
+    static const QRegularExpression ratio("\\b(ratio|quotient|verhaltnis|rapport|indice aterogenico)\\b");
+    const QString folded = Markers::foldText(line);
+    const Match match = findMarker(folded);
+    if (!match.marker)
+        return std::nullopt;
+    if (match.marker->id != "inr" && ratio.match(folded).hasMatch())
+        return std::nullopt;
+    // Ionized calcium is a different test from total calcium, with its own
+    // range, though its name contains the other's.
+    static const QRegularExpression ionized("ioni[sz]|jonis|ионизир|іонізов|ιονισμ");
+    if (match.marker->id == "calcium" && ionized.match(folded).hasMatch())
+        return std::nullopt;
+
+    // The marker, and its sibling counted the other way (neutrophils as a
+    // count or a percentage), which the unit decides between.
+    QList<const Marker *> candidates{match.marker};
+    QString base = match.marker->id;
+    if (base.endsWith("_pct"))
+        base.chop(4);
+    for (const QString &id : {base, base + "_pct"})
+        if (const Marker *m = Markers::find(id); m && m != match.marker)
+            candidates << m;
+
+    qsizetype pos = match.start + match.length;
+    // Some labs print the unit before the value.
+    UnitMatch unit = unitAt(line, pos, candidates);
+    qsizetype valueFrom = unit.marker ? unit.end : pos;
+
+    const QRegularExpressionMatch number = numberPattern().match(line, valueFrom);
+    if (!number.hasMatch())
+        return std::nullopt;
+    const qsizetype valueEnd = number.capturedEnd();
+
+    if (!unit.marker) {
+        // Skip flags labs print between the value and the unit.
+        static const QRegularExpression flags("^(?:\\s*(?:\\(?(?:hh|ll|high|low|h|l|a|n)\\)?(?=\\s|$)|[*!+\u2191\u2193]))*",
+                                              QRegularExpression::CaseInsensitiveOption);
+        const qsizetype after = valueEnd + flags.match(line.mid(valueEnd)).capturedLength();
+        unit = unitAt(line, after, candidates);
+    }
+
+    // The lab's range, after the value and its unit.
+    const qsizetype rangeFrom = unit.marker && unit.start >= valueEnd ? unit.end : valueEnd;
+    Range lab;
+    qsizetype rangeEnd = rangeFrom;
+    const QRegularExpressionMatch span = rangePattern().match(line, rangeFrom);
+    const QRegularExpressionMatch bound = boundPattern().match(line, rangeFrom);
+    if (span.hasMatch() && (!bound.hasMatch() || span.capturedStart() <= bound.capturedStart())) {
+        double low = 0, high = 0;
+        if (Reports::parseNumber(span.captured(1), &low) && Reports::parseNumber(span.captured(2), &high) && low <= high) {
+            lab = {low, high};
+            rangeEnd = span.capturedEnd();
+        }
+    } else if (bound.hasMatch()) {
+        double limit = 0;
+        const QString word = bound.captured(1).toLower();
+        if (Reports::parseNumber(bound.captured(2), &limit)) {
+            const bool upper = word.startsWith('<') || word == QString(QChar(0x2264)) || word.startsWith("up")
+                               || word.startsWith("below") || word.startsWith("under") || word.startsWith("max");
+            lab = upper ? Range{Open, limit} : Range{limit, Open};
+            rangeEnd = bound.capturedEnd();
+        }
+    }
+
+    // A unit printed after the range.
+    if (!unit.marker) {
+        for (qsizetype i = rangeEnd; i < line.size() && !unit.marker; ++i)
+            if ((i == 0 || line[i - 1].isSpace()) && !line[i].isSpace())
+                unit = unitAt(line, i, candidates);
+    }
+
+    const Marker *marker = unit.marker ? unit.marker : match.marker;
+
+    Reading reading;
+    reading.marker = marker->id;
+    reading.qualifier = number.captured(1).left(1);
+    if (reading.qualifier == QString(QChar(0x2264)))
+        reading.qualifier = "<";
+    else if (reading.qualifier == QString(QChar(0x2265)))
+        reading.qualifier = ">";
+    QString digits = number.captured(2);
+    // 4,500 per microlitre is four and a half thousand, not four and a half.
+    static const QRegularExpression thousands("^\\d{1,3},\\d{3}$");
+    if (countsPerMicrolitre(marker, unit.unit) && thousands.match(digits).hasMatch())
+        digits.remove(',');
+    if (!Reports::parseNumber(digits, &reading.value, &reading.decimals))
+        return std::nullopt;
+    reading.unit = unit.unit;
+    if (unit.marker) {
+        reading.unitText = line.mid(unit.start, unit.end - unit.start).trimmed();
+    } else {
+        // A unit Hemo doesn't know is kept as written, and not guessed at.
+        static const QRegularExpression unknownUnit("^\\s*([^\\s\\d()<>\\-][^\\s]*/[^\\s]+|%)(?=\\s|$)");
+        const QRegularExpressionMatch m = unknownUnit.match(line.mid(valueEnd));
+        if (m.hasMatch())
+            reading.unitText = m.captured(1);
+    }
+    if (reading.unit < 0 && reading.unitText.isEmpty()) {
+        reading.unit = plausibleUnit(*marker, reading.value);
+        reading.unitAssumed = reading.unit >= 0 && !marker->units[reading.unit].keys.contains(QString());
+    }
+    reading.lab = lab;
+    reading.line = shown.simplified();
+    return reading;
+}
+
+// Invisible marks that set the direction of right-to-left text. PDFs of
+// Hebrew and Arabic reports wrap every run of text in them.
+QString withoutDirectionMarks(QString line) {
+    static const QRegularExpression marks(QStringLiteral("[\u200E\u200F\u061C\u202A-\u202E\u2066-\u2069]"));
+    return line.remove(marks);
+}
+
+// A line laid out value first, as a right-to-left report reads once its
+// columns are put left to right: "7.0 K/ul   WBC" is "WBC 7.0 K/ul".
+QString nameFirst(const QString &line) {
+    static const QRegularExpression valueFirst(
+        QStringLiteral("^\\s*([<>\u2264\u2265]?\\s*\\d[\\d.,]*)(?:\\s?(\\S+))?\\s{2,}(\\p{L}.*?)\\s*$"));
+    const QRegularExpressionMatch m = valueFirst.match(line);
+    if (!m.hasMatch())
+        return {};
+    return m.captured(3) + "  " + m.captured(1) + (m.captured(2).isEmpty() ? QString() : " " + m.captured(2));
+}
+
+} // namespace
+
+namespace Reports {
+
 QList<Reading> parse(const QString &text) {
     QList<Reading> readings;
     QSet<QString> seen;
     static const QRegularExpression newline("\r\n|\n|\r");
-    static const QRegularExpression ratio("\\b(ratio|quotient|verhaltnis|rapport|indice aterogenico)\\b");
     for (QString line : text.split(newline)) {
-        line.replace('\t', ' ');
+        line = withoutDirectionMarks(line.replace('\t', ' '));
         if (line.trimmed().isEmpty())
             continue;
-        const QString folded = Markers::foldText(line);
-        const Match match = findMarker(folded);
-        if (!match.marker)
-            continue;
-        if (match.marker->id != "inr" && ratio.match(folded).hasMatch())
-            continue;
-        // Ionized calcium is a different test from total calcium, with its own
-        // range, though its name contains the other's.
-        static const QRegularExpression ionized("ioni[sz]|jonis|ионизир|іонізов|ιονισμ");
-        if (match.marker->id == "calcium" && ionized.match(folded).hasMatch())
-            continue;
-
-        // The marker, and its sibling counted the other way (neutrophils as a
-        // count or a percentage), which the unit decides between.
-        QList<const Marker *> candidates{match.marker};
-        QString base = match.marker->id;
-        if (base.endsWith("_pct"))
-            base.chop(4);
-        for (const QString &id : {base, base + "_pct"})
-            if (const Marker *m = Markers::find(id); m && m != match.marker)
-                candidates << m;
-
-        qsizetype pos = match.start + match.length;
-        // Some labs print the unit before the value.
-        UnitMatch unit = unitAt(line, pos, candidates);
-        qsizetype valueFrom = unit.marker ? unit.end : pos;
-
-        const QRegularExpressionMatch number = numberPattern().match(line, valueFrom);
-        if (!number.hasMatch())
-            continue;
-        const qsizetype valueEnd = number.capturedEnd();
-
-        if (!unit.marker) {
-            // Skip flags labs print between the value and the unit.
-            static const QRegularExpression flags("^(?:\\s*(?:\\(?(?:hh|ll|high|low|h|l|a|n)\\)?(?=\\s|$)|[*!+\u2191\u2193]))*",
-                                                  QRegularExpression::CaseInsensitiveOption);
-            const qsizetype after = valueEnd + flags.match(line.mid(valueEnd)).capturedLength();
-            unit = unitAt(line, after, candidates);
+        std::optional<Reading> reading = readLine(line, line);
+        if (!reading) {
+            if (const QString reordered = nameFirst(line); !reordered.isEmpty())
+                reading = readLine(reordered, line);
         }
-
-        // The lab's range, after the value and its unit.
-        const qsizetype rangeFrom = unit.marker && unit.start >= valueEnd ? unit.end : valueEnd;
-        Range lab;
-        qsizetype rangeEnd = rangeFrom;
-        const QRegularExpressionMatch span = rangePattern().match(line, rangeFrom);
-        const QRegularExpressionMatch bound = boundPattern().match(line, rangeFrom);
-        if (span.hasMatch() && (!bound.hasMatch() || span.capturedStart() <= bound.capturedStart())) {
-            double low = 0, high = 0;
-            if (parseNumber(span.captured(1), &low) && parseNumber(span.captured(2), &high) && low <= high) {
-                lab = {low, high};
-                rangeEnd = span.capturedEnd();
-            }
-        } else if (bound.hasMatch()) {
-            double limit = 0;
-            const QString word = bound.captured(1).toLower();
-            if (parseNumber(bound.captured(2), &limit)) {
-                const bool upper = word.startsWith('<') || word == QString(QChar(0x2264)) || word.startsWith("up")
-                                   || word.startsWith("below") || word.startsWith("under") || word.startsWith("max");
-                lab = upper ? Range{Open, limit} : Range{limit, Open};
-                rangeEnd = bound.capturedEnd();
-            }
-        }
-
-        // A unit printed after the range.
-        if (!unit.marker) {
-            for (qsizetype i = rangeEnd; i < line.size() && !unit.marker; ++i)
-                if ((i == 0 || line[i - 1].isSpace()) && !line[i].isSpace())
-                    unit = unitAt(line, i, candidates);
-        }
-
-        const Marker *marker = unit.marker ? unit.marker : match.marker;
-        // A percentage without a percent sign is still most likely the count.
-        if (seen.contains(marker->id))
+        if (!reading || seen.contains(reading->marker))
             continue;
-
-        Reading reading;
-        reading.marker = marker->id;
-        reading.qualifier = number.captured(1).left(1);
-        if (reading.qualifier == QString(QChar(0x2264)))
-            reading.qualifier = "<";
-        else if (reading.qualifier == QString(QChar(0x2265)))
-            reading.qualifier = ">";
-        QString digits = number.captured(2);
-        // 4,500 per microlitre is four and a half thousand, not four and a half.
-        static const QRegularExpression thousands("^\\d{1,3},\\d{3}$");
-        if (countsPerMicrolitre(marker, unit.unit) && thousands.match(digits).hasMatch())
-            digits.remove(',');
-        if (!parseNumber(digits, &reading.value, &reading.decimals))
-            continue;
-        reading.unit = unit.unit;
-        if (unit.marker) {
-            reading.unitText = line.mid(unit.start, unit.end - unit.start).trimmed();
-        } else {
-            // A unit Hemo doesn't know is kept as written, and not guessed at.
-            static const QRegularExpression unknownUnit("^\\s*([^\\s\\d()<>\\-][^\\s]*/[^\\s]+|%)(?=\\s|$)");
-            const QRegularExpressionMatch m = unknownUnit.match(line.mid(valueEnd));
-            if (m.hasMatch())
-                reading.unitText = m.captured(1);
-        }
-        if (reading.unit < 0 && reading.unitText.isEmpty()) {
-            reading.unit = plausibleUnit(*marker, reading.value);
-            reading.unitAssumed = reading.unit >= 0 && !marker->units[reading.unit].keys.contains(QString());
-        }
-        reading.lab = lab;
-        reading.line = line.simplified();
-        seen.insert(marker->id);
-        readings << reading;
+        seen.insert(reading->marker);
+        readings << *reading;
     }
     return readings;
 }

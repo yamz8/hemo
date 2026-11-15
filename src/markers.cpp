@@ -172,7 +172,7 @@ QList<Marker> build() {
                     {"neutrophils %", "neutrophil %", "neut%", "neu%", "neutrophils (%)", "neutrophile %",
                      "neutrofilos %", "neutrofili %"});
     list << count("lymphocytes", r(1.0, 4.0),
-                  {"lymphocytes", "lymphocyte count", "absolute lymphocytes", "lymphocytes (absolute)", "lymphs", "lym",
+                  {"lymphocytes", "lymphocyte count", "absolute lymphocytes", "lymphocytes (absolute)", "lymphs", "lym", "lymp",
                    "lymph", "lymphozyten", "lymphocytes", "linfocitos", "linfociti", "limfocyty", "lymfocyten",
                    "лимфоциты", "lym#", "lymph#", "lymphocytes #"});
     list << percent("lymphocytes_pct", r(20, 45),
