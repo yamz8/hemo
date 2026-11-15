@@ -775,6 +775,23 @@ private slots:
         QCOMPARE(window->findChild<QObject *>("summary")->property("text").toString(),
                  QString("16 results, 5 out of range"));
 
+        // Tiled narrow, the toolbar wraps rather than running past the edge,
+        // and the list and the result stack.
+        for (const int width : {1180, 664, 380}) {
+            window->resize(width, 720);
+            QTRY_COMPARE(window->width(), width);
+            QTest::qWait(50);
+            for (const char *child : {"openButton", "addButton", "units", "ranges"}) {
+                auto *item = window->findChild<QQuickItem *>(child);
+                QVERIFY(item);
+                const QRectF box = item->mapRectToScene(QRectF(0, 0, item->width(), item->height()));
+                QVERIFY2(box.left() >= 0 && box.right() <= width + 0.5,
+                         qPrintable(QString("%1 at %2 wide: %3-%4").arg(child).arg(width).arg(box.left()).arg(box.right())));
+            }
+            QCOMPARE(window->property("stacked").toBool(), width < 600);
+        }
+        window->resize(1080, 720);
+
         QTest::keyClick(window, Qt::Key_Down);
         QCOMPARE(name->property("text").toString(), QString("Hematocrit"));
         QTest::keyClick(window, Qt::Key_End);
