@@ -9,6 +9,9 @@ Item {
     property alias currentIndex: view.currentIndex
     property var statusColor
     readonly property real statusWidth: Math.min(160, Math.max(56, statusMetrics.width + 4))
+    // Too narrow for a name, a value, and a verdict on one line (a tiled
+    // window, a language with long verdicts): the name gets a line of its own.
+    readonly property bool compact: width - statusWidth < 330
 
     // The verdicts are the same few words for every row; measure the longest.
     TextMetrics {
@@ -76,7 +79,7 @@ Item {
                 required property var modelData
                 required property int index
                 width: ListView.view.width
-                height: 48
+                height: root.compact ? 60 : 48
 
                 Rectangle {
                     anchors.fill: parent
@@ -103,31 +106,53 @@ Item {
                         color: root.statusColor(row.modelData.status)
                     }
 
-                    Label {
+                    ColumnLayout {
                         Layout.fillWidth: true
-                        text: row.modelData.name
-                        elide: Text.ElideRight
+                        spacing: 2
+
+                        Label {
+                            Layout.fillWidth: true
+                            text: row.modelData.name
+                            elide: Text.ElideRight
+                        }
+
+                        RowLayout {
+                            visible: root.compact
+                            spacing: 10
+                            Layout.fillWidth: true
+                            ResultValue { result: row.modelData }
+                            ResultVerdict { result: row.modelData; Layout.fillWidth: true; horizontalAlignment: Text.AlignLeft }
+                        }
                     }
 
-                    Label {
-                        text: row.modelData.value + (row.modelData.unit ? " " + row.modelData.unit : "")
-                        font.bold: row.modelData.status === "low" || row.modelData.status === "high"
-                        color: row.modelData.status === "low" || row.modelData.status === "high"
-                               ? root.statusColor(row.modelData.status) : theme.foreground
-                    }
+                    ResultValue { visible: !root.compact; result: row.modelData }
 
-                    Label {
+                    ResultVerdict {
+                        visible: !root.compact
                         // As wide as the longest verdict in this language, so
                         // the column lines up and nothing is cut off.
                         Layout.preferredWidth: root.statusWidth
-                        text: row.modelData.statusText
-                        color: root.statusColor(row.modelData.status)
-                        font.pixelSize: 12
+                        result: row.modelData
                         horizontalAlignment: Text.AlignRight
-                        elide: Text.ElideRight
                     }
                 }
             }
         }
+    }
+
+    component ResultValue: Label {
+        property var result
+        readonly property bool out: result.status === "low" || result.status === "high"
+        text: result.value + (result.unit ? " " + result.unit : "")
+        font.bold: out
+        color: out ? root.statusColor(result.status) : theme.foreground
+    }
+
+    component ResultVerdict: Label {
+        property var result
+        text: result.statusText
+        color: root.statusColor(result.status)
+        font.pixelSize: 12
+        elide: Text.ElideRight
     }
 }

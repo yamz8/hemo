@@ -7,8 +7,8 @@ ApplicationWindow {
     id: win
     width: 1080
     height: 720
-    minimumWidth: 720
-    minimumHeight: 480
+    minimumWidth: 360
+    minimumHeight: 400
     visible: true
     title: backend.source ? backend.source + " — Hemo" : "Hemo"
     color: theme.background
@@ -20,6 +20,8 @@ ApplicationWindow {
 
     readonly property bool rightToLeft: Qt.application.layoutDirection === Qt.RightToLeft
     readonly property bool hasResults: backend.results.length > 0
+    // Too narrow for the list and the result side by side.
+    readonly property bool stacked: width < 600
     // Single keys belong to whatever text field has focus, and to an open dialog.
     readonly property bool keysFree: !editor.opened && !help.opened && !confirm.opened
                                      && !(activeFocusItem && activeFocusItem.hasOwnProperty("cursorPosition"))
@@ -132,17 +134,23 @@ ApplicationWindow {
                 onAddRequested: win.addResult()
             }
 
-            RowLayout {
+            // Side by side, or the list above the result where the window is
+            // too narrow for both, as when tiled in a column.
+            GridLayout {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 visible: win.hasResults
-                spacing: 0
+                columns: win.stacked ? 1 : 3
+                rowSpacing: 0
+                columnSpacing: 0
 
                 ResultList {
                     id: list
                     objectName: "resultList"
-                    Layout.preferredWidth: Math.max(340, win.width * 0.42)
-                    Layout.fillHeight: true
+                    Layout.preferredWidth: win.stacked ? -1 : Math.max(Math.min(340, win.width * 0.5), win.width * 0.42)
+                    Layout.fillWidth: win.stacked
+                    Layout.preferredHeight: win.stacked ? win.height * 0.4 : -1
+                    Layout.fillHeight: !win.stacked
                     currentIndex: win.selected
                     onPicked: i => win.selected = i
                     statusColor: win.statusColor
@@ -150,7 +158,9 @@ ApplicationWindow {
 
                 Rectangle {
                     Layout.preferredWidth: 1
-                    Layout.fillHeight: true
+                    Layout.preferredHeight: 1
+                    Layout.fillHeight: !win.stacked
+                    Layout.fillWidth: win.stacked
                     color: theme.colors.selection
                 }
 
