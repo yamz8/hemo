@@ -1,0 +1,265 @@
+{
+ "layout": "Russian commercial lab: comment column with wrapped text, wrapped test names, % and absolute rows",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "hematocrit",
+   "value": 38.1,
+   "unit": "%",
+   "labLow": 35.0,
+   "labHigh": 45.0
+  },
+  {
+   "marker": "hemoglobin",
+   "value": 118.0,
+   "unit": "г/л",
+   "labLow": 117.0,
+   "labHigh": 160.0
+  },
+  {
+   "marker": "rbc",
+   "value": 4.02,
+   "unit": "10*12/л",
+   "labLow": 3.8,
+   "labHigh": 5.1
+  },
+  {
+   "marker": "mcv",
+   "value": 94.8,
+   "unit": "фл",
+   "labLow": 81.0,
+   "labHigh": 100.0
+  },
+  {
+   "marker": "mch",
+   "value": 29.4,
+   "unit": "пг",
+   "labLow": 27.0,
+   "labHigh": 34.0
+  },
+  {
+   "marker": "mchc",
+   "value": 310.0,
+   "unit": "г/л",
+   "labLow": 320.0,
+   "labHigh": 360.0
+  },
+  {
+   "marker": "rdw",
+   "value": 12.9,
+   "unit": "%",
+   "labLow": 11.6,
+   "labHigh": 14.8
+  },
+  {
+   "marker": "platelets",
+   "value": 284.0,
+   "unit": "10*9/л",
+   "labLow": 150.0,
+   "labHigh": 400.0
+  },
+  {
+   "marker": "wbc",
+   "value": 5.4,
+   "unit": "10*9/л",
+   "labLow": 4.5,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "neutrophils_pct",
+   "value": 52.1,
+   "unit": "%",
+   "labLow": 48.0,
+   "labHigh": 78.0
+  },
+  {
+   "marker": "lymphocytes_pct",
+   "value": 38.4,
+   "unit": "%",
+   "labLow": 19.0,
+   "labHigh": 37.0
+  },
+  {
+   "marker": "monocytes_pct",
+   "value": 5.6,
+   "unit": "%",
+   "labLow": 3.0,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "eosinophils_pct",
+   "value": 3.1,
+   "unit": "%",
+   "labLow": 1.0,
+   "labHigh": 5.0
+  },
+  {
+   "marker": "basophils_pct",
+   "value": 0.8,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": 1.0
+  },
+  {
+   "marker": "neutrophils",
+   "value": 2.81,
+   "unit": "10*9/л",
+   "labLow": 1.78,
+   "labHigh": 5.38
+  },
+  {
+   "marker": "lymphocytes",
+   "value": 2.07,
+   "unit": "10*9/л",
+   "labLow": 1.32,
+   "labHigh": 3.57
+  },
+  {
+   "marker": "monocytes",
+   "value": 0.3,
+   "unit": "10*9/л",
+   "labLow": 0.2,
+   "labHigh": 0.95
+  },
+  {
+   "marker": "eosinophils",
+   "value": 0.17,
+   "unit": "10*9/л",
+   "labLow": 0.0,
+   "labHigh": 0.7
+  },
+  {
+   "marker": "basophils",
+   "value": 0.04,
+   "unit": "10*9/л",
+   "labLow": 0.0,
+   "labHigh": 0.2
+  },
+  {
+   "marker": "esr",
+   "value": 24.0,
+   "unit": "мм/ч",
+   "labLow": 2.0,
+   "labHigh": 20.0
+  },
+  {
+   "marker": "glucose",
+   "value": 6.3,
+   "unit": "ммоль/л",
+   "labLow": 4.1,
+   "labHigh": 5.9
+  },
+  {
+   "marker": "creatinine",
+   "value": 72.0,
+   "unit": "мкмоль/л",
+   "labLow": 45.0,
+   "labHigh": 84.0
+  },
+  {
+   "marker": "urea",
+   "value": 4.8,
+   "unit": "ммоль/л",
+   "labLow": 2.6,
+   "labHigh": 6.4
+  },
+  {
+   "marker": "cholesterol",
+   "value": 6.12,
+   "unit": "ммоль/л",
+   "labLow": null,
+   "labHigh": 5.2
+  },
+  {
+   "marker": "hdl",
+   "value": 1.45,
+   "unit": "ммоль/л",
+   "labLow": 1.2,
+   "labHigh": null
+  },
+  {
+   "marker": "ldl",
+   "value": 4.1,
+   "unit": "ммоль/л",
+   "labLow": null,
+   "labHigh": 3.0
+  },
+  {
+   "marker": "triglycerides",
+   "value": 1.21,
+   "unit": "ммоль/л",
+   "labLow": null,
+   "labHigh": 1.7
+  },
+  {
+   "marker": "alt",
+   "value": 14.0,
+   "unit": "Ед/л",
+   "labLow": null,
+   "labHigh": 33.0
+  },
+  {
+   "marker": "ast",
+   "value": 18.0,
+   "unit": "Ед/л",
+   "labLow": null,
+   "labHigh": 32.0
+  },
+  {
+   "marker": "ggt",
+   "value": 11.0,
+   "unit": "Ед/л",
+   "labLow": null,
+   "labHigh": 40.0
+  },
+  {
+   "marker": "bilirubin",
+   "value": 9.8,
+   "unit": "мкмоль/л",
+   "labLow": 3.4,
+   "labHigh": 20.5
+  },
+  {
+   "marker": "iron",
+   "value": 8.4,
+   "unit": "мкмоль/л",
+   "labLow": 9.0,
+   "labHigh": 30.4
+  },
+  {
+   "marker": "ferritin",
+   "value": 11.2,
+   "unit": "мкг/л",
+   "labLow": 10.0,
+   "labHigh": 120.0
+  },
+  {
+   "marker": "hba1c",
+   "value": 5.6,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "tsh",
+   "value": 2.64,
+   "unit": "мкМЕ/мл",
+   "labLow": 0.4,
+   "labHigh": 4.0
+  },
+  {
+   "marker": "ft4",
+   "value": 13.8,
+   "unit": "пмоль/л",
+   "labLow": 9.0,
+   "labHigh": 19.0
+  },
+  {
+   "marker": "vitamin_d",
+   "value": 17.3,
+   "unit": "нг/мл",
+   "labLow": 30.0,
+   "labHigh": 100.0
+  }
+ ]
+}

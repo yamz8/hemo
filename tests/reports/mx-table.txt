@@ -1,0 +1,120 @@
+Laboratorio Médico                                                                   Sucursal Narvarte · Av. Universidad 1023, Col. Letrán Valle, Benito Juárez,
+                                                                                                                                               CDMX, C.P. 03650
+
+Ahuehuete                                                                                                  Tel. 55 0000 0000 · Lic. Sanitaria 26 AM 09 014 0192
+                                                                                 Responsable Sanitario: Q.F.B. Rosa Elena Villaseñor Mata · Céd. Prof. 2849117
+
+  Paciente:           RAMÍREZ ESQUIVEL JORGE ALBERTO                                   Folio:                                  NV-26-0118742
+  Edad:               52 Años Sexo: Masculino                                          Fecha de toma:                          06/11/2026 07:55
+  Médico:             A QUIEN CORRESPONDA                                              Fecha de impresión:                     06/11/2026 15:31
+
+ ESTUDIO                                                                   RESULTADO         UNIDADES            VALORES DE REFERENCIA
+
+ BIOMETRÍA HEMÁTICA
+ Muestra: Sangre total EDTA Método: Citometría de flujo / Impedancia (Sysmex XN)
+
+ Fórmula Roja
+ Eritrocitos                                                                        5.21     x10^6/µL            4.50 - 5.90
+ Hemoglobina                                                                        15.8     g/dL                13.5 - 17.5
+ Hematocrito                                                                        46.9     %                   41.0 - 53.0
+ Volumen Corpuscular Medio                                                          90.0     fL                  80.0 - 96.0
+ Hemoglobina Corpuscular Media                                                      30.3     pg                  27.0 - 33.0
+ Concentración Media de Hemoglobina                                                 33.7     g/dL                32.0 - 36.0
+ Corpuscular
+ Ancho de Distribución Eritrocitaria (ADE)                                          12.9     %                   11.5 - 14.5
+ Fórmula Blanca
+ Leucocitos                                                                       * 11.8     x10^3/µL            4.5 - 11.0
+ Neutrófilos %                                                                      72.4     %                   40.0 - 75.0
+ Linfocitos %                                                                     * 18.1     %                   20.0 - 45.0
+ Monocitos %                                                                         7.0     %                   2.0 - 10.0
+ Eosinófilos %                                                                       2.1     %                   1.0 - 6.0
+ Basófilos %                                                                         0.4     %                   0.0 - 2.0
+ Neutrófilos #                                                                    * 8.54     x10^3/µL            1.80 - 7.70
+ Linfocitos #                                                                       2.14     x10^3/µL            1.00 - 4.80
+ Monocitos #                                                                        0.83     x10^3/µL            0.10 - 1.00
+ Eosinófilos #                                                                      0.25     x10^3/µL            0.00 - 0.50
+ Basófilos #                                                                        0.05     x10^3/µL            0.00 - 0.20
+ Plaquetas
+ Plaquetas                                                                           312     x10^3/µL            150 - 450
+ Volumen Plaquetario Medio                                                           9.8     fL                  7.4 - 10.4
+
+ QUÍMICA SANGUÍNEA
+ Muestra: Suero Método: Espectrofotometría (Roche Cobas c501)
+ Glucosa                                                                          * 118      mg/dL               70 - 100
+ Urea                                                                               32.1     mg/dL               16.6 - 48.5
+ Nitrógeno Ureico (BUN)                                                             15.0     mg/dL               6.0 - 20.0
+ Creatinina                                                                         1.12     mg/dL               0.70 - 1.20
+ Relación BUN/Creatinina                                                            13.4                         10.0 - 20.0
+ Ácido Úrico                                                                       * 7.9     mg/dL               3.4 - 7.0
+
+
+
+
+Los resultados de este informe corresponden únicamente a la muestra analizada. Interpretación exclusiva de su médico. (*) Resultado fuera del intervalo de
+referencia.
+Verifique la autenticidad de este documento en resultados.labahuehuete.mx con el folio y su NIP.
+                                                                                                                                                   Página 1 de 2
+Laboratorio Médico                                                                   Sucursal Narvarte · Av. Universidad 1023, Col. Letrán Valle, Benito Juárez,
+
+Ahuehuete                                                                                                                                      CDMX, C.P. 03650
+                                                                                                           Tel. 55 0000 0000 · Lic. Sanitaria 26 AM 09 014 0192
+
+  Paciente:            RAMÍREZ ESQUIVEL JORGE ALBERTO                                       Folio:                           NV-26-0118742
+  Edad:                52 Años Sexo: Masculino                                              Fecha de toma:                   06/11/2026 07:55
+
+ ESTUDIO                                                                   RESULTADO         UNIDADES            VALORES DE REFERENCIA
+
+ PERFIL DE LÍPIDOS
+ Muestra: Suero Método: Enzimático colorimétrico. LDL calculado (Friedewald)
+ Colesterol Total                                                                 * 238      mg/dL               < 200
+ Triglicéridos                                                                    * 285      mg/dL               < 150
+ Colesterol HDL                                                                     * 38     mg/dL               > 40
+ Colesterol LDL                                                                   * 143      mg/dL               < 100
+ Colesterol VLDL                                                                      57     mg/dL               < 30
+ Índice Aterogénico                                                                  6.3                         < 4.5
+
+ ELECTROLITOS SÉRICOS
+ Sodio                                                                               139     mmol/L              136 - 145
+ Potasio                                                                             4.3     mmol/L              3.5 - 5.1
+ Cloro                                                                               101     mmol/L              98 - 107
+
+ PRUEBAS DE FUNCIÓN HEPÁTICA
+ Bilirrubina Total                                                                   0.9     mg/dL               0.3 - 1.2
+ Bilirrubina Directa                                                                 0.2     mg/dL               0.0 - 0.3
+ Bilirrubina Indirecta                                                               0.7     mg/dL               0.1 - 1.0
+ Aspartato Aminotransferasa (TGO/AST)                                                 31     U/L                 0 - 40
+ Alanino Aminotransferasa (TGP/ALT)                                                 * 52     U/L                 0 - 41
+ Fosfatasa Alcalina                                                                   88     U/L                 40 - 129
+ Gamma Glutamil Transpeptidasa (GGT)                                                * 78     U/L                 10 - 71
+ Deshidrogenasa Láctica (DHL)                                                        180     U/L                 135 - 225
+ Proteínas Totales                                                                   7.2     g/dL                6.4 - 8.3
+ Albúmina                                                                            4.5     g/dL                3.5 - 5.2
+ Globulina                                                                           2.7     g/dL                2.0 - 3.5
+ Relación A/G                                                                       1.67                         1.10 - 2.50
+
+ HEMOGLOBINA GLUCOSILADA (HbA1c)
+ Muestra: Sangre total EDTA Método: HPLC (certificado NGSP)
+ Hemoglobina Glucosilada A1c                                                       * 6.3     %                   No diabético: 4.0 - 5.6
+                                                                                                                 Prediabetes: 5.7 - 6.4
+                                                                                                                 Diabetes: >= 6.5
+ Glucosa Promedio Estimada                                                           134     mg/dL
+
+ PERFIL TIROIDEO
+ Muestra: Suero Método: Electroquimioluminiscencia
+ Hormona Estimulante de Tiroides (TSH)                                              2.84     µUI/mL              0.27 - 4.20
+ Tiroxina Libre (T4L)                                                               1.18     ng/dL               0.93 - 1.70
+ Triyodotironina Libre (T3L)                                                        3.02     pg/mL               2.00 - 4.40
+Valores de referencia de lípidos conforme a NOM-037-SSA2-2012 y ATP III. Interpretar en conjunto con la historia clínica.
+
+                                                            ____________________________________
+                                                               Q.F.B. Daniel Ortega Cisneros
+                                                                Céd. Prof. 7712093 · Validó
+
+
+
+
+Los resultados de este informe corresponden únicamente a la muestra analizada. Interpretación exclusiva de su médico. (*) Resultado fuera del intervalo de
+referencia.
+Verifique la autenticidad de este documento en resultados.labahuehuete.mx con el folio y su NIP.
+                                                                                                                                                   Página 2 de 2
+

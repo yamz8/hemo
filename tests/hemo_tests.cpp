@@ -10,6 +10,7 @@
 #include <QQuickStyle>
 #include <QQuickWindow>
 #include <QRegularExpression>
+#include <QSet>
 #include <QTemporaryDir>
 #include <QSignalSpy>
 #include <QtTest>
@@ -324,6 +325,63 @@ private slots:
         QCOMPARE(statusOf(readings, "platelets"), Status::High);
         // The line shown is the report's own, without the marks.
         QVERIFY(findReading(readings, "wbc")->line.startsWith("5.1 K/ul"));
+    }
+
+    // Reports laid out as labs around the world print them, with made-up
+    // results, as pdftotext reads them; each beside the results a perfect
+    // reader would find. Results marked "known" are ones Hemo can't read yet.
+    void readsLabLayoutsFromAroundTheWorld_data() {
+        QTest::addColumn<QString>("name");
+        const QDir folder(QFileInfo(QFINDTESTDATA("reports")).absoluteFilePath());
+        const QStringList reports = folder.entryList({"*.txt"}, QDir::Files, QDir::Name);
+        QVERIFY(reports.size() >= 20);
+        for (const QString &report : reports)
+            QTest::newRow(qPrintable(report)) << folder.filePath(QFileInfo(report).completeBaseName());
+    }
+
+    void readsLabLayoutsFromAroundTheWorld() {
+        QFETCH(QString, name);
+        QFile text(name + ".txt"), expected(name + ".json");
+        QVERIFY(text.open(QIODevice::ReadOnly) && expected.open(QIODevice::ReadOnly));
+        const QList<Reading> readings = Reports::parse(QString::fromUtf8(text.readAll()));
+        const QJsonObject doc = QJsonDocument::fromJson(expected.readAll()).object();
+        const QString sexName = doc["sex"].toString();
+        const Sex sex = sexName == "female" ? Sex::Female : sexName == "male" ? Sex::Male : Sex::Any;
+
+        auto same = [](double a, const QJsonValue &b) {
+            if (b.isNull())
+                return std::isnan(a);
+            return !std::isnan(a) && qAbs(a - b.toDouble()) <= 1e-6 * qMax(1.0, qAbs(b.toDouble()));
+        };
+        QStringList wrong;
+        QSet<QString> wanted;
+        for (const QJsonValue &entry : doc["results"].toArray()) {
+            const QJsonObject e = entry.toObject();
+            const QString marker = e["marker"].toString();
+            wanted << marker;
+            if (e.contains("known"))
+                continue;
+            const Reading *r = findReading(readings, marker);
+            if (!r) {
+                wrong << marker + ": not read";
+                continue;
+            }
+            if (!same(r->value, e["value"]))
+                wrong << QString("%1: %2, not %3 (%4)").arg(marker).arg(r->value).arg(e["value"].toDouble()).arg(r->line);
+            // The lab's own range, for the patient's sex where it gives one.
+            Range lab = r->lab;
+            if (sex == Sex::Female && !r->labFemale.isOpen())
+                lab = r->labFemale;
+            else if (sex == Sex::Male && !r->labMale.isOpen())
+                lab = r->labMale;
+            if (!same(lab.low, e["labLow"]) || !same(lab.high, e["labHigh"]))
+                wrong << QString("%1: range %2-%3 (%4)").arg(marker).arg(lab.low).arg(lab.high).arg(r->line);
+        }
+        // Nothing read that isn't a result.
+        for (const Reading &r : readings)
+            if (!wanted.contains(r.marker))
+                wrong << r.marker + ": not a result (" + r.line + ")";
+        QVERIFY2(wrong.isEmpty(), qPrintable("\n" + wrong.join('\n')));
     }
 
     void skipsWhatIsNotAResult() {

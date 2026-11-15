@@ -1,0 +1,96 @@
+                                                                                                        Northvale Hospitals
+                                                                                                       NHS Foundation Trust            NHS
+Department of Blood Sciences · Pathology Laboratory, Level 2, Elmbank Wing, Northvale General Hospital, Harrow Road, Northvale NV4 7QT · Tel
+01632 960 118
+
+ Surname: FENWICK-AYRE             DOB: 02-Aug-1982 (44y)        Hosp No: N0928814                            Lab No: B26.0418827
+ Forename: Callum James            Sex: Male                     Location: GP - Thornfield Surgery            Collected: 12-Nov-2026 09:14
+ Title: Mr                         NHS No: 999 004 2178          Consultant/GP: Dr R Adeyemi-Clarke           Received: 12-Nov-2026 15:02
+
+HAEMATOLOGY – Full Blood Count
+Specimen: Blood (EDTA) Clinical details: Tired all the time, ?anaemia, recent chest infection Status: Final
+Haemoglobin                                                           128 g/L                    L      (130 - 180)
+White cell count                                                     11.6 x10^9/L                H      (4.0 - 11.0)
+Platelet count                                                        388 x10^9/L                       (150 - 400)
+Red cell count                                                       4.38 x10^12/L               L      (4.50 - 5.90)
+Haematocrit                                                         0.389 L/L                    L      (0.400 - 0.520)
+Mean cell volume                                                     88.8 fL                            (80 - 100)
+Mean cell haemoglobin                                                29.2 pg                            (27.0 - 32.0)
+Mean cell haemoglobin conc                                            329 g/L                           (320 - 360)
+Red cell distribution width                                          13.6 %                             (11.5 - 15.0)
+Neutrophil count                                                       8.9 x10^9/L               H      (2.0 - 7.5)
+Lymphocyte count                                                       1.7 x10^9/L                      (1.5 - 4.0)
+Monocyte count                                                         0.7 x10^9/L                      (0.2 - 1.0)
+Eosinophil count                                                       0.2 x10^9/L                      (0.0 - 0.4)
+Basophil count                                                         0.1 x10^9/L                      (0.0 - 0.1)
+ Film comment: Mild normocytic anaemia with neutrophilia. Neutrophils show toxic granulation, in keeping with infection/inflammation.
+ Suggest repeat FBC in 4-6 weeks once acute illness resolved; if anaemia persists check haematinics.
+
+HAEMATOLOGY – ESR
+Erythrocyte sedimentation rate                                          34 mm/hr                 H      (1 - 15)
+Authorised by: Mr P Okafor-Lindqvist, HCPC BS071144, Biomedical Scientist 12-Nov-2026 17:41
+
+CLINICAL BIOCHEMISTRY
+Specimen: Serum (SST) / Whole blood (HbA1c) Requested tests: U&E, LFT, CRP, TFT, HbA1c, Lipids, Ferritin, B12/Folate, Vitamin D
+Serum sodium level 139 mmol/L [133 - 146]
+Serum potassium level 5.4 mmol/L [3.5 - 5.3]
+   Above high reference limit
+   Sample received 6 hours after venepuncture. Delayed separation may falsely raise potassium. Suggest repeat if clinically indicated.
+Serum urea level 6.2 mmol/L [2.5 - 7.8]
+Serum creatinine level 82 umol/L [59 - 104]
+   eGFR calculated using CKD-EPI 2021 equation. Not valid in pregnancy, extremes of muscle mass, amputees or acute kidney injury.
+GFR calculated by chronic kidney disease epidemiology collaboration equation per 1.73 square metres >90 mL/min/1.73m*2
+Serum ALT level 48 U/L [0 - 41]
+   Above high reference limit
+Serum alkaline phosphatase level 84 U/L [30 - 130]
+Serum total bilirubin level 11 umol/L [0 - 21]
+Serum albumin level 41 g/L [35 - 50]
+Serum C reactive protein level 18 mg/L [0 - 5]
+   Above high reference limit
+Serum TSH level 1.62 mU/L [0.27 - 4.2]
+Serum free T4 level 15.8 pmol/L [12 - 22]
+Haemoglobin A1c level - International Federation of Clinical Chemistry and Laboratory Medicine standardised 44
+mmol/mol [20 - 41]
+   Above high reference limit
+   HbA1c 42-47 mmol/mol: at increased risk of diabetes (non-diabetic hyperglycaemia). Lifestyle advice and annual repeat recommended.
+   Please refer to NICE PH38.
+
+
+
+
+Printed: 14-Nov-2026 10:02 by ICE (user: RADEYEMI)                  FENWICK-AYRE, Callum James · NHS 999 004 2178                        Page 1 of 2
+                                                                                                        Northvale Hospitals
+                                                                                                       NHS Foundation Trust            NHS
+Department of Blood Sciences · Pathology Laboratory, Level 2, Elmbank Wing, Northvale General Hospital, Harrow Road, Northvale NV4 7QT · Tel
+01632 960 118
+
+ Surname: FENWICK-AYRE             DOB: 02-Aug-1982 (44y)        Hosp No: N0928814                            Lab No: B26.0418827
+ Forename: Callum James            Sex: Male                     Location: GP - Thornfield Surgery            Collected: 12-Nov-2026 09:14
+ Title: Mr                         NHS No: 999 004 2178          Consultant/GP: Dr R Adeyemi-Clarke           Received: 12-Nov-2026 15:02
+
+CLINICAL BIOCHEMISTRY (continued)
+Serum cholesterol level 5.9 mmol/L
+Serum HDL cholesterol level 1.12 mmol/L
+Serum LDL cholesterol level 3.9 mmol/L
+Serum triglycerides level 1.9 mmol/L
+Serum cholesterol/HDL ratio 5.3
+Serum non high density lipoprotein cholesterol level 4.8 mmol/L
+   Non-fasting sample. Please use QRISK3 for CVD risk assessment; for primary prevention aim for a >40% reduction in non-HDL cholesterol on
+   treatment (NICE NG238).
+Serum ferritin level 46 ug/L [30 - 400]
+Serum vitamin B12 level 312 ng/L [197 - 771]
+Serum folate level 4.1 ug/L [3.9 - 26.8]
+Serum 25-Hydroxy vitamin D3 level 38 nmol/L
+   Vitamin D status: <25 nmol/L deficient; 25-50 nmol/L may be inadequate in some people; >50 nmol/L sufficient for almost the whole
+   population.
+Authorised by: Dr H Marchetti-Baird, Consultant Clinical Scientist 13-Nov-2026 08:55
+ Reference ranges and units are those of Northvale Hospitals Blood Sciences and may differ from other laboratories. Results outside the
+ reference range are not necessarily abnormal. This report is confidential and intended for the requesting clinician.
+
+                                                              *** End of Report ***
+
+
+
+
+Printed: 14-Nov-2026 10:02 by ICE (user: RADEYEMI)                  FENWICK-AYRE, Callum James · NHS 999 004 2178                      Page 2 of 2
+

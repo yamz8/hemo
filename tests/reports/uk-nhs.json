@@ -1,0 +1,260 @@
+{
+ "layout": "UK hospital pathology: haematology table, biochemistry as long \"Serum sodium level 139 mmol/L [133 - 146]\" lines",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "hemoglobin",
+   "value": 128.0,
+   "unit": "g/L",
+   "labLow": 130,
+   "labHigh": 180
+  },
+  {
+   "marker": "wbc",
+   "value": 11.6,
+   "unit": "x10^9/L",
+   "labLow": 4.0,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "platelets",
+   "value": 388.0,
+   "unit": "x10^9/L",
+   "labLow": 150,
+   "labHigh": 400
+  },
+  {
+   "marker": "rbc",
+   "value": 4.38,
+   "unit": "x10^12/L",
+   "labLow": 4.5,
+   "labHigh": 5.9
+  },
+  {
+   "marker": "hematocrit",
+   "value": 0.389,
+   "unit": "L/L",
+   "labLow": 0.4,
+   "labHigh": 0.52
+  },
+  {
+   "marker": "mcv",
+   "value": 88.8,
+   "unit": "fL",
+   "labLow": 80,
+   "labHigh": 100
+  },
+  {
+   "marker": "mch",
+   "value": 29.2,
+   "unit": "pg",
+   "labLow": 27.0,
+   "labHigh": 32.0
+  },
+  {
+   "marker": "mchc",
+   "value": 329.0,
+   "unit": "g/L",
+   "labLow": 320,
+   "labHigh": 360
+  },
+  {
+   "marker": "rdw",
+   "value": 13.6,
+   "unit": "%",
+   "labLow": 11.5,
+   "labHigh": 15.0
+  },
+  {
+   "marker": "neutrophils",
+   "value": 8.9,
+   "unit": "x10^9/L",
+   "labLow": 2.0,
+   "labHigh": 7.5
+  },
+  {
+   "marker": "lymphocytes",
+   "value": 1.7,
+   "unit": "x10^9/L",
+   "labLow": 1.5,
+   "labHigh": 4.0
+  },
+  {
+   "marker": "monocytes",
+   "value": 0.7,
+   "unit": "x10^9/L",
+   "labLow": 0.2,
+   "labHigh": 1.0
+  },
+  {
+   "marker": "eosinophils",
+   "value": 0.2,
+   "unit": "x10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.4
+  },
+  {
+   "marker": "basophils",
+   "value": 0.1,
+   "unit": "x10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.1
+  },
+  {
+   "marker": "esr",
+   "value": 34.0,
+   "unit": "mm/hr",
+   "labLow": 1,
+   "labHigh": 15
+  },
+  {
+   "marker": "sodium",
+   "value": 139.0,
+   "unit": "mmol/L",
+   "labLow": 133,
+   "labHigh": 146
+  },
+  {
+   "marker": "potassium",
+   "value": 5.4,
+   "unit": "mmol/L",
+   "labLow": 3.5,
+   "labHigh": 5.3
+  },
+  {
+   "marker": "urea",
+   "value": 6.2,
+   "unit": "mmol/L",
+   "labLow": 2.5,
+   "labHigh": 7.8
+  },
+  {
+   "marker": "creatinine",
+   "value": 82.0,
+   "unit": "umol/L",
+   "labLow": 59,
+   "labHigh": 104
+  },
+  {
+   "marker": "egfr",
+   "value": 90.0,
+   "unit": "mL/min/1.73m*2",
+   "labLow": null,
+   "labHigh": null,
+   "known": "not read"
+  },
+  {
+   "marker": "alt",
+   "value": 48.0,
+   "unit": "U/L",
+   "labLow": 0,
+   "labHigh": 41
+  },
+  {
+   "marker": "alp",
+   "value": 84.0,
+   "unit": "U/L",
+   "labLow": 30,
+   "labHigh": 130
+  },
+  {
+   "marker": "bilirubin",
+   "value": 11.0,
+   "unit": "umol/L",
+   "labLow": 0,
+   "labHigh": 21
+  },
+  {
+   "marker": "albumin",
+   "value": 41.0,
+   "unit": "g/L",
+   "labLow": 35,
+   "labHigh": 50
+  },
+  {
+   "marker": "crp",
+   "value": 18.0,
+   "unit": "mg/L",
+   "labLow": 0,
+   "labHigh": 5
+  },
+  {
+   "marker": "tsh",
+   "value": 1.62,
+   "unit": "mU/L",
+   "labLow": 0.27,
+   "labHigh": 4.2
+  },
+  {
+   "marker": "ft4",
+   "value": 15.8,
+   "unit": "pmol/L",
+   "labLow": 12,
+   "labHigh": 22
+  },
+  {
+   "marker": "hba1c",
+   "value": 44.0,
+   "unit": "mmol/mol",
+   "labLow": 20,
+   "labHigh": 41,
+   "known": "not read"
+  },
+  {
+   "marker": "cholesterol",
+   "value": 5.9,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "hdl",
+   "value": 1.12,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "ldl",
+   "value": 3.9,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "triglycerides",
+   "value": 1.9,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "ferritin",
+   "value": 46.0,
+   "unit": "ug/L",
+   "labLow": 30,
+   "labHigh": 400
+  },
+  {
+   "marker": "b12",
+   "value": 312.0,
+   "unit": "ng/L",
+   "labLow": 197,
+   "labHigh": 771
+  },
+  {
+   "marker": "folate",
+   "value": 4.1,
+   "unit": "ug/L",
+   "labLow": 3.9,
+   "labHigh": 26.8
+  },
+  {
+   "marker": "vitamin_d",
+   "value": 38.0,
+   "unit": "nmol/L",
+   "labLow": null,
+   "labHigh": null
+  }
+ ]
+}

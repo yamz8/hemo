@@ -1,0 +1,107 @@
+Centro Analisi Cliniche San Marco                                                                                                   Via Emilia Ponente 211 · 40133 Bologna (BO)
+                                                                                                                                      Tel. 051 000 4400 · info@laboratorio.example
+Laboratorio di Analisi Chimico-Cliniche e Microbiologiche · Punto prelievi accreditato SSR                                                                    P. IVA 00000000000
+
+
+Sig.ra BENEDETTI CHIARA                                                      Accettazione n. 2611/08842                                              Medico: Dott. L. Franchini
+Nata il 14/06/1985 · Sesso: F                                                Data prelievo: 11/11/2026 07:35                                         Provenienza: Esterno
+Cod. Fiscale: BNDCHR85H54A944X                                               Data referto: 11/11/2026                                                Referto definitivo
+
+
+Esame                                                                   Risultato            Unità di misura           Valori di riferimento
+
+EMATOLOGIA
+EMOCROMO CON FORMULA
+Globuli bianchi (WBC)                                                         5,62           10^3/µL                   4,00 - 10,00
+Globuli rossi (RBC)                                                           4,38           10^6/µL                   Uomini: 4,50 - 5,90
+                                                                                                                       Donne: 3,80 - 5,20
+Emoglobina (HGB)                                                              11,6      L    g/dL                      Uomini: 13,5 - 17,5
+                                                                                                                       Donne: 12,0 - 16,0
+Ematocrito (HCT)                                                              36,1           %                         Uomini: 40,0 - 52,0
+                                                                                                                       Donne: 35,0 - 47,0
+Volume globulare medio (MCV)                                                  82,4           fL                        80,0 - 99,0
+Contenuto Hb medio (MCH)                                                      26,5      L    pg                        27,0 - 33,0
+Concentrazione Hb media (MCHC)                                                32,1           g/dL                      32,0 - 36,0
+RDW-CV                                                                        15,1     H     %                         11,5 - 14,5
+Piastrine (PLT)                                                                298           10^3/µL                   150 - 400
+Volume piastrinico medio (MPV)                                                 9,9           fL                        7,5 - 11,5
+Formula leucocitaria
+Neutrofili %                                                                  55,3           %                         40,0 - 75,0
+Linfociti %                                                                   34,2           %                         20,0 - 45,0
+Monociti %                                                                     7,1           %                         2,0 - 10,0
+Eosinofili %                                                                   2,9           %                         0,0 - 6,0
+Basofili %                                                                     0,5           %                         0,0 - 1,5
+Neutrofili #                                                                  3,11           10^3/µL                   2,00 - 7,50
+Linfociti #                                                                   1,92           10^3/µL                   1,00 - 4,00
+VES (velocità di eritrosedimentazione)                                          18           mm/h                      Uomini: < 15
+                                                                                                                       Donne: < 20
+
+CHIMICA CLINICA
+Glucosio                                                                       108     H     mg/dL                     60 - 99
+     Valori 100 - 125 mg/dL: alterata glicemia a digiuno (IFG), da confermare.
+Azotemia                                                                        34           mg/dL                     15 - 50
+Creatinina                                                                    0,71           mg/dL                     Uomini: 0,70 - 1,20
+                                                                                                                       Donne: 0,50 - 0,90
+eGFR (CKD-EPI 2021)                                                            107           mL/min/1,73 m²            > 90
+Sodio                                                                          139           mEq/L                     136 - 145
+Potassio                                                                       4,1           mEq/L                     3,5 - 5,1
+Proteine totali                                                                7,1           g/dL                      6,4 - 8,3
+
+
+
+
+Centro Analisi Cliniche San Marco S.r.l. · Direttore Responsabile: Dott.ssa Paola Righi, Biologa · Struttura accreditata con il SSR Emilia-Romagna                   Pag. 1 di 2
+Referto firmato digitalmente ai sensi del D.Lgs. 82/2005. I valori di riferimento sono riferiti alla popolazione adulta.
+Centro Analisi Cliniche San Marco                                                                                                   Via Emilia Ponente 211 · 40133 Bologna (BO)
+                                                                                                                                      Tel. 051 000 4400 · info@laboratorio.example
+Laboratorio di Analisi Chimico-Cliniche e Microbiologiche · Punto prelievi accreditato SSR                                                                    P. IVA 00000000000
+
+
+Sig.ra BENEDETTI CHIARA                                                      Accettazione n. 2611/08842                                              Medico: Dott. L. Franchini
+Nata il 14/06/1985 · Sesso: F                                                Data prelievo: 11/11/2026 07:35                                         Provenienza: Esterno
+Cod. Fiscale: BNDCHR85H54A944X                                               Data referto: 11/11/2026                                                Referto definitivo
+
+
+Esame                                                                   Risultato            Unità di misura           Valori di riferimento
+Colesterolo totale                                                             212     H     mg/dL                     Desiderabile: < 200
+                                                                                                                       Limite: 200 - 239
+                                                                                                                       Elevato: ≥ 240
+Colesterolo HDL                                                                 58           mg/dL                     Uomini: > 40
+                                                                                                                       Donne: > 50
+Colesterolo LDL (calcolato)                                                    135     H     mg/dL                     Ottimale: < 100
+                                                                                                                       Vicino all'ottimale: 100 - 129
+                                                                                                                       Limite: 130 - 159
+Trigliceridi                                                                    95           mg/dL                     < 150
+AST (GOT)                                                                       19           U/L                       Uomini: < 40
+                                                                                                                       Donne: < 32
+ALT (GPT)                                                                       24           U/L                       Uomini: < 41
+                                                                                                                       Donne: < 33
+Gamma GT                                                                        12           U/L                       Uomini: 10 - 71
+                                                                                                                       Donne: 6 - 42
+Bilirubina totale                                                             0,54           mg/dL                     0,30 - 1,20
+Sideremia                                                                       52           µg/dL                     Uomini: 65 - 175
+                                                                                                                       Donne: 50 - 170
+Ferritina                                                                       11      L    ng/mL                     Uomini: 30 - 400
+                                                                                                                       Donne: 13 - 150
+
+ENDOCRINOLOGIA
+TSH                                                                           5,21     H     µUI/mL                    0,27 - 4,20
+FT4 (tiroxina libera)                                                         1,05           ng/dL                     0,93 - 1,70
+Anticorpi anti-tireoperossidasi (AbTPO)                                         86     H     UI/mL                     < 34
+
+VITAMINE
+25-OH Vitamina D totale                                                       22,4      L    ng/mL                     Carenza: < 10
+                                                                                                                       Insufficienza: 10 - 30
+                                                                                                                       Sufficienza: 30 - 100
+                                                                                                                       Tossicità: > 100
+
+
+H = valore superiore ai limiti di riferimento L = valore inferiore ai limiti di riferimento.
+Si consiglia correlazione con il quadro clinico. Il Biologo: Dott. A. Ventura
+
+
+
+
+Centro Analisi Cliniche San Marco S.r.l. · Direttore Responsabile: Dott.ssa Paola Righi, Biologa · Struttura accreditata con il SSR Emilia-Romagna                   Pag. 2 di 2
+Referto firmato digitalmente ai sensi del D.Lgs. 82/2005. I valori di riferimento sono riferiti alla popolazione adulta.
+

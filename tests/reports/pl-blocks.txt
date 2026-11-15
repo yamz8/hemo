@@ -1,0 +1,119 @@
+LABMED Polska                                                                                                                                         Infolinia: 71 000 00 00
+                                                                                                                                                     wyniki.labmed-polska.pl
+Medyczne Laboratoria Diagnostyczne · Laboratorium Wrocław, ul. Legnicka 51 · 54-203 Wrocław
+                                                                                                                                                         NIP 000-000-00-00
+
+
+Pacjent: ZAWADZKI MAREK                                                                    Nr zlecenia: 4410982231
+PESEL: 77031500000 · Płeć: M · Wiek: 49 lat                                                Data i godz. pobrania: 12.11.2026 07:48
+Zleceniodawca: Punkt Pobrań Wrocław Krzyki                                                 Data rejestracji: 12.11.2026 08:02 · Data wydruku: 12.11.2026 15:30
+Lekarz kierujący: lek. Joanna Wróbel                                                       Kod kreskowy: 7709123344
+
+  Badanie                                                                                            Wynik         Jednostka                Wartości referencyjne
+Morfologia krwi z rozmazem automatycznym ICD-9: C55
+ WBC (Leukocyty)                                                                                    3,62 ↓        tys/µl                   4,00 - 10,00
+ RBC (Erytrocyty)                                                                                   4,95          mln/µl                   4,50 - 6,50
+ HGB (Hemoglobina)                                                                                  15,1          g/dl                     13,5 - 18,0
+ HCT (Hematokryt)                                                                                   44,8          %                        40,0 - 54,0
+ MCV (Średnia objętość erytrocytu)                                                                  90,5          fl                       80,0 - 100,0
+ MCH (Średnia masa hemoglobiny w erytrocycie)                                                       30,5          pg                       27,0 - 34,0
+ MCHC (Średnie stężenie hemoglobiny w erytrocytach)                                                 33,7          g/dl                     31,0 - 37,0
+ RDW-CV (Wskaźnik anizocytozy erytrocytów)                                                          12,9          %                        11,5 - 14,5
+ PLT (Płytki krwi)                                                                                   165          tys/µl                   150 - 410
+ PDW (Wskaźnik anizocytozy płytek krwi)                                                             13,8          fl                       9,8 - 16,2
+ MPV (Średnia objętość płytki krwi)                                                                 11,2          fl                       9,4 - 12,5
+ P-LCR (Odsetek dużych płytek)                                                                      34,1          %                        19,2 - 47,0
+ NEU (Neutrofile)                                                                                   1,62 ↓        tys/µl                   1,80 - 7,70
+ LYM (Limfocyty)                                                                                    1,48          tys/µl                   1,00 - 4,50
+ MONO (Monocyty)                                                                                    0,36          tys/µl                   0,20 - 1,00
+ EOS (Eozynofile)                                                                                   0,13          tys/µl                   0,00 - 0,50
+ BASO (Bazofile)                                                                                    0,03          tys/µl                   0,00 - 0,20
+ NEU% (Neutrofile %)                                                                                44,8          %                        40,0 - 75,0
+ LYM% (Limfocyty %)                                                                                 40,9          %                        20,0 - 45,0
+ MONO% (Monocyty %)                                                                                   9,9         %                        2,0 - 10,0
+ EOS% (Eozynofile %)                                                                                  3,6         %                        0,0 - 6,0
+ BASO% (Bazofile %)                                                                                   0,8         %                        0,0 - 1,0
+  Materiał: krew EDTA · Metoda: cytometria przepływowa, Sysmex XN · Data wykonania: 12.11.2026 10:14
+
+Glukoza ICD-9: L43
+  Glukoza                                                                                           104 ↑         mg/dl                    70 - 99
+  Materiał: krew żylna (osocze NaF) · Metoda: heksokinazowa
+
+Hemoglobina glikowana (HbA1c) ICD-9: L55
+  HbA1c                                                                                              5,8 ↑        %                        4,0 - 5,6
+  HbA1c (IFCC)                                                                                       40 ↑         mmol/mol                 20 - 38
+  Materiał: krew EDTA · Metoda: HPLC
+
+Lipidogram (CHOL, HDL, nie-HDL, LDL, TG) ICD-9: O59
+  Cholesterol całkowity                                                                             228 ↑         mg/dl                    < 190
+  Cholesterol HDL                                                                                    38 ↓         mg/dl                    > 40
+  Cholesterol nie-HDL                                                                               190 ↑         mg/dl                    < 130
+  Cholesterol LDL (wyliczany)                                                                       143 ↑         mg/dl                    < 115
+  Triglicerydy                                                                                      236 ↑         mg/dl                    < 150
+  Materiał: surowica · Stężenie LDL wyliczono ze wzoru Martina/Hopkinsa. Wartości docelowe LDL zależą od ryzyka sercowo-naczyniowego.
+
+
+
+
+LABMED Polska Sp. z o.o. · Kierownik Laboratorium: mgr Krzysztof Nowicki, specjalista laboratoryjnej diagnostyki medycznej · Laboratorium posiada certyfikat    Strona 1 z 2
+PCBC
+↑ ↓ – wynik powyżej / poniżej wartości referencyjnych. Wynik autoryzowany elektronicznie.
+LABMED Polska                                                                                                                                         Infolinia: 71 000 00 00
+                                                                                                                                                     wyniki.labmed-polska.pl
+Medyczne Laboratoria Diagnostyczne · Laboratorium Wrocław, ul. Legnicka 51 · 54-203 Wrocław
+                                                                                                                                                         NIP 000-000-00-00
+
+
+Pacjent: ZAWADZKI MAREK                                                                    Nr zlecenia: 4410982231
+PESEL: 77031500000 · Płeć: M · Wiek: 49 lat                                                Data i godz. pobrania: 12.11.2026 07:48
+Zleceniodawca: Punkt Pobrań Wrocław Krzyki                                                 Data rejestracji: 12.11.2026 08:02 · Data wydruku: 12.11.2026 15:30
+Lekarz kierujący: lek. Joanna Wróbel                                                       Kod kreskowy: 7709123344
+
+  Badanie                                                                                            Wynik         Jednostka                Wartości referencyjne
+ALT ICD-9: I17
+  ALT                                                                                                 47 ↑        U/l                      < 41
+  Materiał: surowica
+
+AST ICD-9: I19
+ AST                                                                                                  29          U/l                      < 40
+  Materiał: surowica
+
+GGTP ICD-9: L31
+  GGTP                                                                                                52          U/l                      10 - 71
+  Materiał: surowica
+
+Kreatynina (z eGFR) ICD-9: M37
+  Kreatynina                                                                                        1,02          mg/dl                    0,70 - 1,20
+  eGFR (CKD-EPI)                                                                                      86          ml/min/1,73m²            > 60
+  Materiał: surowica · Metoda: enzymatyczna
+
+TSH ICD-9: L69
+  TSH III generacji                                                                               2,870           µIU/ml                   0,270 - 4,200
+  Materiał: surowica · Metoda: ECLIA
+
+Ferrytyna ICD-9: L19
+  Ferrytyna                                                                                       286,0           ng/ml                    30,0 - 400,0
+  Materiał: surowica
+
+Witamina B12 ICD-9: O15
+  Witamina B12                                                                                      248           pg/ml                    197 - 771
+  Materiał: surowica
+
+Witamina D3 metabolit 25(OH) ICD-9: O41
+  Witamina D3 metabolit 25(OH)                                                                      16,8 ↓        ng/ml                    30,0 - 50,0
+  Interpretacja wg zaleceń PTE 2023: < 10 ng/ml niedobór ciężki; 10 - 20 niedobór; 20 - 30 stężenie suboptymalne; 30 - 50 stężenie optymalne; 50 - 100 stężenie
+  wysokie; > 100 ng/ml stężenie potencjalnie toksyczne.
+
+Białko C-reaktywne (CRP) ilościowo ICD-9: I81
+  CRP                                                                                                1,4          mg/l                     < 5,0
+  Materiał: surowica · Metoda: immunoturbidymetryczna
+
+Wykonał: mgr Anna Sikora · Autoryzował: mgr Krzysztof Nowicki (nr PWZDL 00000)
+
+
+
+
+LABMED Polska Sp. z o.o. · Kierownik Laboratorium: mgr Krzysztof Nowicki, specjalista laboratoryjnej diagnostyki medycznej · Laboratorium posiada certyfikat    Strona 2 z 2
+PCBC
+↑ ↓ – wynik powyżej / poniżej wartości referencyjnych. Wynik autoryzowany elektronicznie.
+

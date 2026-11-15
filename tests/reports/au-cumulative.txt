@@ -1,0 +1,124 @@
+KESTREL PATHOLOGY                                       A member of the Harbourline Healthcare group
+Unit 3, 14 Wattle Bend, Macquarie Ridge NSW 2113                Ph (02) 5550 4410   ABN 00 000 000 000
+NATA Accreditation No. 9917 / ISO 15189                         Laboratory Director: Dr Felix Arundel-Nakamura
+
+CUMULATIVE REPORT
+Patient : PRZYBYLSKI, Theodore J            DOB: 19/06/1965 Sex: M Age: 61Y     UR: KP0731986
+Address : 7/22 Banksia Pde, Lane Hollow NSW 2066                       Medicare: 0000 00000 0-1
+Doctor : Dr Imogen Saltash (Prov No 4418823K) Cove St Medical Centre, Lane Hollow NSW 2066
+Clinical: Fatigue, bruising. On atorvastatin 20mg (ceased 2025). Annual review.
+Collected: 14/11/2026 07:52    Received: 14/11/2026 10:31    Reported: 15/11/2026 03:12    Page 1 of 2
+--------------------------------------------------------------------------------------------------------
+HAEMATOLOGY
+Date                      03/05/24 21/02/25 14/11/26
+Time                          0815      0840      0752
+Lab No                   24-588120 25-119044 26-902177    Units         Reference
+Haemoglobin                    146       141      128L    g/L           (130-180)
+Haematocrit                   0.43      0.42     0.38L                  (0.40-0.54)
+Red Cell Count                4.89      4.77     4.31L    x10^12/L      (4.50-6.50)
+MCV                             88        88        88    fL            (80-98)
+MCH                           29.9      29.6      29.7    pg            (27.0-34.0)
+MCHC                           340       336       337    g/L           (310-360)
+RDW                           13.2      13.5     15.1H    %             (11.0-15.0)
+White Cell Count               6.1       5.8       4.2    x10^9/L       (4.0-11.0)
+  Neutrophils                  3.7       3.4       2.1    x10^9/L       (2.0-8.0)
+  Lymphocytes                  1.8       1.7       1.5    x10^9/L       (1.0-4.0)
+  Monocytes                    0.4       0.5       0.4    x10^9/L       (0.1-1.0)
+  Eosinophils                  0.2       0.2       0.2    x10^9/L       (0.0-0.5)
+  Basophils                    0.0       0.0       0.0    x10^9/L       (0.0-0.2)
+Platelets                      231       218      142L    x10^9/L       (150-450)
+ESR                              6         9       22H    mm/h          (1-20)
+
+Comment:   Mild normocytic anaemia with new mild thrombocytopenia. Film: occasional
+           target cells, no blasts seen. Suggest repeat FBC with iron studies, B12 and
+           folate in 4 weeks. Correlate with renal function (see below).
+
+BIOCHEMISTRY
+Date                        03/05/24 21/02/25 14/11/26
+Time                            0815      0840      0752
+Lab No                     24-588120 25-119044 26-902177       Units         Reference
+Sodium                           140       139       136       mmol/L        (135-145)
+Potassium                        4.4       4.6       4.9       mmol/L        (3.5-5.2)
+Chloride                         103       102       101       mmol/L        (95-110)
+Bicarbonate                       27        26        24       mmol/L        (22-32)
+Urea                             6.8       7.4      9.6H       mmol/L        (3.0-8.0)
+Creatinine                        92       101      128H       umol/L        (60-110)
+eGFR                              79       >90       53L       mL/min/1.73m2 (>59)
+Calcium                         2.38      2.41      2.44       mmol/L        (2.10-2.60)
+Corr Calcium                    2.40      2.42      2.49       mmol/L        (2.10-2.60)
+Phosphate                       1.02      1.10      1.21       mmol/L        (0.75-1.50)
+Total Protein                     72        70        74       g/L           (60-80)
+Albumin                           43        41        38       g/L           (35-50)
+Globulin                          29        29        36       g/L           (23-39)
+Bilirubin                         12         9        14       umol/L        (<20)
+GGT                               28        34       61H       U/L           (<50)
+ALP                               74        81        96       U/L           (30-110)
+AST                               22        26       39H       U/L           (<35)
+ALT                               25        31       47H       U/L           (<40)
+
+Comment:   Deterioration in renal function since previous. eGFR 53 mL/min/1.73m2 is in
+           keeping with CKD stage G3a if sustained for >3 months. Suggest repeat with
+           urine albumin:creatinine ratio. Mild cholestatic/hepatocellular LFT pattern.
+
+
+
+
+--------------------------------------------------------------------------------------------------------
+Results of tests performed by Kestrel Pathology (NATA 9917). H = above, L = below reference interval.
+Reference intervals are age/sex specific. Older results are shown for comparison; most recent result last.
+PRZYBYLSKI, Theodore J   UR KP0731986   Lab No 26-902177                  Printed 15/11/2026 06:40   Page 1 of 2
+KESTREL PATHOLOGY                                       A member of the Harbourline Healthcare group
+Unit 3, 14 Wattle Bend, Macquarie Ridge NSW 2113                Ph (02) 5550 4410   ABN 00 000 000 000
+NATA Accreditation No. 9917 / ISO 15189                         Laboratory Director: Dr Felix Arundel-Nakamura
+
+CUMULATIVE REPORT
+Patient : PRZYBYLSKI, Theodore J            DOB: 19/06/1965 Sex: M Age: 61Y     UR: KP0731986
+Address : 7/22 Banksia Pde, Lane Hollow NSW 2066                       Medicare: 0000 00000 0-1
+Doctor : Dr Imogen Saltash (Prov No 4418823K) Cove St Medical Centre, Lane Hollow NSW 2066
+Clinical: Fatigue, bruising. On atorvastatin 20mg (ceased 2025). Annual review.
+Collected: 14/11/2026 07:52    Received: 14/11/2026 10:31    Reported: 15/11/2026 03:12    Page 2 of 2
+--------------------------------------------------------------------------------------------------------
+LIPIDS
+Date                      03/05/24 21/02/25 14/11/26
+Time                          0815      0840      0752
+Lab No                   24-588120 25-119044 26-902177    Units         Reference
+Fasting                                  Yes        No
+Cholesterol                             6.1H      5.7H    mmol/L        (<5.5)
+Triglyceride                             1.9      2.4H    mmol/L        (<2.0)
+HDL Cholesterol                         1.04     0.98L    mmol/L        (>1.00)
+LDL Cholesterol                         4.2H      3.6H    mmol/L        (<3.5)
+Non-HDL Chol                            5.1H      4.7H    mmol/L        (<4.0)
+Chol/HDL Ratio                          5.9H      5.8H                  (<4.5)
+
+GLYCATED HAEMOGLOBIN
+Date                        03/05/24 21/02/25 14/11/26
+Time                            0815      0840      0752
+Lab No                     24-588120 25-119044 26-902177       Units          Reference
+HbA1c (NGSP)                     6.0      6.3H      6.6H       %              (4.0-6.0)
+HbA1c (IFCC)                      42       45H       49H       mmol/mol       (20-42)
+
+IRON STUDIES / ENDOCRINOLOGY
+Date                      03/05/24 21/02/25 14/11/26
+Time                          0815      0840      0752
+Lab No                   24-588120 25-119044 26-902177         Units          Reference
+Iron                                                11         umol/L         (10-30)
+Transferrin                                        2.9         g/L            (2.0-3.6)
+Transferrin Saturation                             15L         %              (16-50)
+Ferritin                                            64         ug/L           (30-500)
+TSH                            1.9       2.2       2.8         mIU/L          (0.50-4.00)
+
+Comment:   HbA1c >= 6.5% (48 mmol/mol) is consistent with a diagnosis of diabetes.
+           Confirm with a repeat HbA1c or fasting glucose unless symptomatic.
+           Lipid targets depend on absolute cardiovascular risk (Australian CVD risk
+           calculator, ausdrisk/cvdcheck.org.au).
+
+                                      *** END OF CUMULATIVE REPORT ***
+
+
+
+
+--------------------------------------------------------------------------------------------------------
+Results of tests performed by Kestrel Pathology (NATA 9917). H = above, L = below reference interval.
+Reference intervals are age/sex specific. Older results are shown for comparison; most recent result last.
+PRZYBYLSKI, Theodore J   UR KP0731986   Lab No 26-902177                  Printed 15/11/2026 06:40   Page 2 of 2
+

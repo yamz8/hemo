@@ -20,6 +20,8 @@ To try it, open `docs/sample-report.pdf`, a made-up report.
 
 PDFs are read with `pdftotext` from poppler, laid out as on the page, so each result stays on its line. Text and CSV files are read as they are. A scanned PDF has no text to read; Hemo says so, and the results can be added by hand instead.
 
+Labs lay their reports out in many ways, and Hemo reads the common ones: a row per test with the range beside it, columns of earlier results or dates (it takes the newest), results in two units side by side, two tables on one page, a block per test, ranges for women and men, values written before their names in right-to-left reports, and full-width or Arabic digits. `tests/reports/` holds made-up reports in the layouts of labs from about twenty countries, and the tests read each one.
+
 Each result shows the line of the report it came from, so a misread is easy to spot and fix with Edit. When a report gives no unit for a result, Hemo assumes one only when the value fits just one of the test's units, and says that it did.
 
 ## Keyboard

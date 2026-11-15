@@ -1,0 +1,107 @@
+Laboratorio Clínico Levante                                                                                                         C/ Colón 58, 3º · 46004 Valencia
+                                                                                                                   Tel. 960 00 00 00 · atencion@laboratorio.example
+Grupo Diagnóstico Mediterráneo · Análisis Clínicos
+
+
+
+   Paciente: HERRERO CAMPOS, LUCÍA                                                     Nº Petición: 26/114732
+   Fecha de nacimiento: 03/02/1989 Sexo: Mujer                                         Fecha extracción: 09/11/2026 08:20
+   Nº Historia: 0004471820                                                             Fecha informe: 10/11/2026
+   Médico solicitante: Dra. M. Ferrer Llorens                                          Procedencia: Centro de Salud Ruzafa
+
+
+ Prueba                                                                        Resultado      Unidades                   Valores de referencia
+ HEMATOLOGÍA
+ HEMOGRAMA
+   Serie roja
+ Hematíes                                                                           4.21      x10^6/µL                   3.80 - 5.20
+ Hemoglobina                                                                       11.4 *     g/dL                       12.0 - 16.0
+ Hematocrito                                                                       35.2 *     %                          36.0 - 46.0
+ V.C.M.                                                                             83.6      fL                         80.0 - 100.0
+ H.C.M.                                                                             27.1      pg                         27.0 - 33.0
+ C.H.C.M.                                                                           32.4      g/dL                       32.0 - 36.0
+ A.D.E. (RDW)                                                                      15.2 *     %                          11.5 - 14.5
+   Serie blanca
+ Leucocitos                                                                          7.85     x10^3/µL                   4.00 - 11.00
+ Neutrófilos %                                                                       62.7     %                          40.0 - 75.0
+ Linfocitos %                                                                        27.4     %                          20.0 - 45.0
+ Monocitos %                                                                          6.8     %                          2.0 - 10.0
+ Eosinófilos %                                                                        2.5     %                          0.0 - 6.0
+ Basófilos %                                                                          0.6     %                          0.0 - 2.0
+ Neutrófilos #                                                                       4.92     x10^3/µL                   2.00 - 7.50
+ Linfocitos #                                                                        2.15     x10^3/µL                   1.00 - 4.00
+ Monocitos #                                                                         0.53     x10^3/µL                   0.20 - 1.00
+ Eosinófilos #                                                                       0.20     x10^3/µL                   0.00 - 0.50
+ Basófilos #                                                                         0.05     x10^3/µL                   0.00 - 0.20
+   Serie plaquetar
+ Plaquetas                                                                            312 x10^3/µL                       150 - 450
+ V.P.M.                                                                                9.8 fL                            7.4 - 10.4
+       Método: Citometría de flujo / impedancia (Sysmex XN). Muestra: sangre total EDTA.
+
+ VELOCIDAD DE SEDIMENTACIÓN
+ V.S.G. 1ª hora                                                                       28 * mm/1ª hora                    0 - 20
+
+
+
+
+Laboratorio Clínico Levante S.L. · Inscrito en el Registro Sanitario de la Comunitat Valenciana · Acreditación ENAC nº 0000/LE0000                     Página 1 de 2
+Los resultados marcados con (*) se encuentran fuera del intervalo de referencia.
+Laboratorio Clínico Levante                                                                                                         C/ Colón 58, 3º · 46004 Valencia
+                                                                                                                   Tel. 960 00 00 00 · atencion@laboratorio.example
+Grupo Diagnóstico Mediterráneo · Análisis Clínicos
+
+
+
+   Paciente: HERRERO CAMPOS, LUCÍA                                                     Nº Petición: 26/114732
+   Fecha de nacimiento: 03/02/1989 Sexo: Mujer                                         Fecha extracción: 09/11/2026 08:20
+   Nº Historia: 0004471820                                                             Fecha informe: 10/11/2026
+   Médico solicitante: Dra. M. Ferrer Llorens                                          Procedencia: Centro de Salud Ruzafa
+
+
+ Prueba                                                                        Resultado      Unidades                   Valores de referencia
+ BIOQUÍMICA
+ Glucosa                                                                                94 mg/dL                         74 - 106
+       Método: Hexoquinasa
+ Urea                                                                                  32 mg/dL                          17 - 43
+ Creatinina                                                                          0.78 mg/dL                          0.51 - 0.95
+       Método: Jaffé cinético compensado, trazable a IDMS
+ Filtrado glomerular estimado (CKD-EPI)                                              104      mL/min/1.73m²              > 60
+ Ácido úrico                                                                          4.1     mg/dL                      2.6 - 6.0
+ Colesterol total                                                                   238 *     mg/dL                      < 200
+ Colesterol HDL                                                                       61      mg/dL                      > 45
+ Colesterol LDL (calculado)                                                         152 *     mg/dL                      < 130
+ Triglicéridos                                                                       124      mg/dL                      < 150
+ GOT/AST                                                                              21      U/L                        < 32
+ GPT/ALT                                                                              18      U/L                        < 33
+ Gamma GT                                                                             15      U/L                        6 - 42
+ Fosfatasa alcalina                                                                   71      U/L                        35 - 104
+ Bilirrubina total                                                                    0.6     mg/dL                      0.3 - 1.2
+ Sodio                                                                               140      mmol/L                     136 - 145
+ Potasio                                                                              4.3     mmol/L                     3.5 - 5.1
+ METABOLISMO DEL HIERRO
+ Hierro                                                                              38 *     µg/dL                      50 - 170
+ Ferritina                                                                             8*     ng/mL                      13 - 150
+ Transferrina                                                                         345     mg/dL                      200 - 360
+ Índice de saturación de transferrina                                                7.8 *    %                          20.0 - 50.0
+ HORMONAS
+ TSH                                                                                 3.12 µUI/mL                         0.38 - 5.33
+ T4 libre                                                                            0.92 ng/dL                          0.61 - 1.12
+       Método: Quimioluminiscencia (CLIA)
+
+ VITAMINAS
+ Vitamina B12                                                                         412 pg/mL                          197 - 771
+ Ácido fólico                                                                          5.1 ng/mL                         3.9 - 26.8
+ OTROS
+ Hemoglobina glicosilada (HbA1c)                                                       5.4 %                             4.0 - 6.0
+       Método: HPLC. Estandarizado DCCT/NGSP.
+
+
+Comentario: Se observa anemia microcítica leve con ferropenia. Se recomienda valoración clínica.
+Valores validados por el facultativo especialista: Dr. J. A. Navarro Peris (Análisis Clínicos). Nº Colegiado 46/00000.
+
+
+
+
+Laboratorio Clínico Levante S.L. · Inscrito en el Registro Sanitario de la Comunitat Valenciana · Acreditación ENAC nº 0000/LE0000                     Página 2 de 2
+Los resultados marcados con (*) se encuentran fuera del intervalo de referencia.
+

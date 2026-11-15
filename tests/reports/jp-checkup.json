@@ -1,0 +1,174 @@
+{
+ "layout": "Japanese health checkup: range before the result, this time / last time / the time before columns, full-width text",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "wbc",
+   "value": 6.2,
+   "unit": "×10³/μL",
+   "labLow": 3.3,
+   "labHigh": 8.6
+  },
+  {
+   "marker": "rbc",
+   "value": 452,
+   "unit": "×10⁴/μL",
+   "labLow": 435,
+   "labHigh": 555
+  },
+  {
+   "marker": "hemoglobin",
+   "value": 14.8,
+   "unit": "g/dL",
+   "labLow": 13.7,
+   "labHigh": 16.8
+  },
+  {
+   "marker": "hematocrit",
+   "value": 44.1,
+   "unit": "％",
+   "labLow": 40.7,
+   "labHigh": 50.1
+  },
+  {
+   "marker": "mcv",
+   "value": 97.6,
+   "unit": "fL",
+   "labLow": 83.6,
+   "labHigh": 98.2
+  },
+  {
+   "marker": "mch",
+   "value": 32.7,
+   "unit": "pg",
+   "labLow": 27.5,
+   "labHigh": 33.2
+  },
+  {
+   "marker": "platelets",
+   "value": 23.5,
+   "unit": "×10⁴/μL",
+   "labLow": 15.8,
+   "labHigh": 34.8
+  },
+  {
+   "marker": "ast",
+   "value": 35,
+   "unit": "U/L",
+   "labLow": 13,
+   "labHigh": 30
+  },
+  {
+   "marker": "alt",
+   "value": 48,
+   "unit": "U/L",
+   "labLow": 10,
+   "labHigh": 42
+  },
+  {
+   "marker": "ggt",
+   "value": 88,
+   "unit": "U/L",
+   "labLow": 13,
+   "labHigh": 64
+  },
+  {
+   "marker": "alp",
+   "value": 70,
+   "unit": "U/L",
+   "labLow": 38,
+   "labHigh": 113
+  },
+  {
+   "marker": "total_protein",
+   "value": 7.3,
+   "unit": "g/dL",
+   "labLow": 6.6,
+   "labHigh": 8.1
+  },
+  {
+   "marker": "albumin",
+   "value": 4.4,
+   "unit": "g/dL",
+   "labLow": 4.1,
+   "labHigh": 5.1
+  },
+  {
+   "marker": "bilirubin",
+   "value": 0.8,
+   "unit": "mg/dL",
+   "labLow": 0.4,
+   "labHigh": 1.5
+  },
+  {
+   "marker": "cholesterol",
+   "value": 232,
+   "unit": "mg/dL",
+   "labLow": 142,
+   "labHigh": 248
+  },
+  {
+   "marker": "hdl",
+   "value": 52,
+   "unit": "mg/dL",
+   "labLow": 40,
+   "labHigh": null
+  },
+  {
+   "marker": "ldl",
+   "value": 151,
+   "unit": "mg/dL",
+   "labLow": 60,
+   "labHigh": 119
+  },
+  {
+   "marker": "triglycerides",
+   "value": 182,
+   "unit": "mg/dL",
+   "labLow": 30,
+   "labHigh": 149
+  },
+  {
+   "marker": "glucose",
+   "value": 108,
+   "unit": "mg/dL",
+   "labLow": 70,
+   "labHigh": 99
+  },
+  {
+   "marker": "hba1c",
+   "value": 5.9,
+   "unit": "％",
+   "labLow": null,
+   "labHigh": 5.5
+  },
+  {
+   "marker": "bun",
+   "value": 15,
+   "unit": "mg/dL",
+   "labLow": 8,
+   "labHigh": 20
+  },
+  {
+   "marker": "creatinine",
+   "value": 0.98,
+   "unit": "mg/dL",
+   "labLow": 0.65,
+   "labHigh": 1.07
+  },
+  {
+   "marker": "egfr",
+   "value": 63.2,
+   "unit": "mL/min/1.73㎡",
+   "labLow": 60.0,
+   "labHigh": null
+  },
+  {
+   "marker": "uric_acid",
+   "value": 7.6,
+   "unit": "mg/dL",
+   "labLow": null,
+   "labHigh": 7.0
+  }
+ ]
+}

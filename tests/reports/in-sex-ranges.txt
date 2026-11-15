@@ -1,0 +1,310 @@
+Saanvi Diagnostics
+                                                                                                                                                    National Reference Laboratory
+                                                                                                                                           Plot 41, Sector 18, Udyog Vihar Phase IV,
+                                                                                                                                                         Gurugram, Haryana 122015
+NABL Accredited Laboratory · ISO 15189:2022                                                                                    Tel: 0124-555-0190 · CIN: U00000HR2008PTC000000
+
+ Name                 : Mr. ROHAN VENKATESH IYER                                                                      Collected             : 14/11/2026 8:12:00AM
+ Lab No.              : 418827733 Age: 38 Years Gender: Male                                                          Received              : 14/11/2026 9:40:22AM
+ A/c Status           : P Ref By : Dr. MEERA K NAMBOODIRI                                                             Reported              : 14/11/2026 6:55:41PM
+                                                                                                                      Report
+ Client               : HOME COLLECTION - SOUTH DELHI-2                                                                                     : Final
+                                                                                                                      Status
+
+Test Name                                                                            Results                        Units                      Bio. Ref. Interval
+
+                                                                    COMPLETE BLOOD COUNT (CBC)
+ Hemoglobin                                                                          12.4 L                         g/dL                       Male: 13.0-17.0
+ (Photometry)                                                                                                                                  Female: 12.0-15.0
+ Packed Cell Volume (PCV)                                                            40.1                           %                          40.0-50.0
+ (Calculated)
+
+ RBC Count                                                                           4.62                           mill/mm3                   4.50-5.50
+ (Electrical Impedance)
+
+ MCV                                                                                 86.8                           fL                         83.0-101.0
+ (Electrical Impedance)
+
+ MCH                                                                                 26.8 L                         pg                         27.0-32.0
+ (Calculated)
+
+ MCHC                                                                                30.9 L                         g/dL                       31.5-34.5
+ (Calculated)
+
+ Red Cell Distribution Width (RDW)                                                   15.2 H                         %                          11.6-14.0
+ (Electrical Impedance)
+
+ Total Leukocyte Count (TLC)                                                         7.80                           thou/mm3                   4.00-10.00
+ (Electrical Impedance)
+
+Differential Leucocyte Count (DLC)
+(VCS Technology)
+
+ Segmented Neutrophils                                                               62.0                           %                          40.0-80.0
+ Lymphocytes                                                                         28.0                           %                          20.0-40.0
+ Monocytes                                                                           6.0                            %                          2.0-10.0
+ Eosinophils                                                                         3.5                            %                          1.0-6.0
+ Basophils                                                                           0.5                            %                          <2.00
+Absolute Leucocyte Count
+(Calculated)
+
+ Neutrophils                                                                         4.84                           thou/mm3                   2.00-7.00
+ Lymphocytes                                                                         2.18                           thou/mm3                   1.00-3.00
+ Monocytes                                                                           0.47                           thou/mm3                   0.20-1.00
+ Eosinophils                                                                         0.27                           thou/mm3                   0.02-0.50
+ Basophils                                                                           0.04                           thou/mm3                   0.02-0.10
+ Platelet Count                                                                      210                            thou/mm3                   150-410
+ (Electrical impedance)
+
+ Mean Platelet Volume                                                                10.2                           fL                         6.5-12.0
+ (Electrical Impedance)
+
+                                                                                           E.S.R.
+ E.S.R.                                                                              28 H                           mm/hr                      0-15
+ (Westergren)
+
+
+
+
+Dr Kavitha Raghunathan-Sood                                                          Dr Anirban Choudhury                                                        Dr Farah Siddiqui-Menon
+MD, Pathology                                                                        MD, Biochemistry                                                            DNB, Pathology
+Chief of Laboratory                                                                  Senior Consultant                                                           Consultant Pathologist
+Lab No. : 418827733 Mr. ROHAN VENKATESH IYER                                                                                                                                   Page 1 of 4
+Test results released pertain to the specimen submitted. All test results are dependent on the quality of the sample received by the Laboratory. Laboratory investigations are only a tool to
+facilitate in arriving at a diagnosis and should be clinically correlated. Report must not be reproduced in part.
+Saanvi Diagnostics
+                                                                                                                                                    National Reference Laboratory
+                                                                                                                                           Plot 41, Sector 18, Udyog Vihar Phase IV,
+                                                                                                                                                         Gurugram, Haryana 122015
+NABL Accredited Laboratory · ISO 15189:2022                                                                                    Tel: 0124-555-0190 · CIN: U00000HR2008PTC000000
+
+ Name                 : Mr. ROHAN VENKATESH IYER                                                                      Collected             : 14/11/2026 8:12:00AM
+ Lab No.              : 418827733 Age: 38 Years Gender: Male                                                          Received              : 14/11/2026 9:40:22AM
+ A/c Status           : P Ref By : Dr. MEERA K NAMBOODIRI                                                             Reported              : 14/11/2026 6:55:41PM
+                                                                                                                      Report
+ Client               : HOME COLLECTION - SOUTH DELHI-2                                                                                     : Final
+                                                                                                                      Status
+
+Test Name                                                                            Results                        Units                      Bio. Ref. Interval
+
+                                                                     GLUCOSE, FASTING (F), PLASMA
+ Glucose Fasting                                                                     108 H                          mg/dL                      70.00-100.00
+ (Hexokinase)
+
+ Interpretation
+   Glucose fasting (mg/dL)           Interpretation
+   70-100                            Normal
+
+   100-125                           Impaired fasting glucose (Prediabetes)
+
+   >=126                             Diabetes
+
+
+                                                 HbA1c (GLYCOSYLATED HEMOGLOBIN), WHOLE BLOOD
+ HbA1c                                                                               6.2 H                          %                          4.00-5.60
+ (HPLC, NGSP certified)
+
+ Estimated average glucose (eAG)                                                     131                            mg/dL
+ (Calculated)
+
+ Interpretation as per American Diabetes Association (ADA)
+   Reference Group                          HbA1c in %
+   Non diabetic adults >=18 years           <5.7
+
+   At risk (Prediabetes)                    5.7 - 6.4
+
+   Diagnosing Diabetes                      >= 6.5
+
+
+                                                                        KIDNEY PANEL; KFT, SERUM
+ Creatinine                                                                          1.04                           mg/dL                      Male: 0.70-1.30
+ (Modified Jaffe, Kinetic)                                                                                                                     Female: 0.55-1.02
+ GFR Estimated                                                                       93                             mL/min/1.73m2              >59
+ (CKD EPI Equation 2021)
+
+ Urea                                                                                26.40                          mg/dL                      13.00-43.00
+ (Urease UV)
+
+ Urea Nitrogen Blood                                                                 12.33                          mg/dL                      6.00-20.00
+ (Calculated)
+
+ BUN/Creatinine Ratio                                                                12
+ (Calculated)
+
+ Uric Acid                                                                           7.9 H                          mg/dL                      Male: 3.50-7.20
+ (Uricase)                                                                                                                                     Female: 2.60-6.00
+ Calcium, Total                                                                      9.40                           mg/dL                      8.70-10.40
+ (Arsenazo III)
+
+ Phosphorus                                                                          3.60                           mg/dL                      2.40-5.10
+ (Molybdate UV)
+
+ Sodium                                                                              139.00                         mEq/L                      136.00-145.00
+ (Indirect ISE)
+
+ Potassium                                                                           4.42                           mEq/L                      3.50-5.10
+ (Indirect ISE)
+
+ Chloride                                                                            103.00                         mEq/L                      98.00-107.00
+ (Indirect ISE)
+
+
+
+
+Dr Kavitha Raghunathan-Sood                                                          Dr Anirban Choudhury                                                        Dr Farah Siddiqui-Menon
+MD, Pathology                                                                        MD, Biochemistry                                                            DNB, Pathology
+Chief of Laboratory                                                                  Senior Consultant                                                           Consultant Pathologist
+Lab No. : 418827733 Mr. ROHAN VENKATESH IYER                                                                                                                                   Page 2 of 4
+Test results released pertain to the specimen submitted. All test results are dependent on the quality of the sample received by the Laboratory. Laboratory investigations are only a tool to
+facilitate in arriving at a diagnosis and should be clinically correlated. Report must not be reproduced in part.
+Saanvi Diagnostics
+                                                                                                                                                    National Reference Laboratory
+                                                                                                                                           Plot 41, Sector 18, Udyog Vihar Phase IV,
+                                                                                                                                                         Gurugram, Haryana 122015
+NABL Accredited Laboratory · ISO 15189:2022                                                                                    Tel: 0124-555-0190 · CIN: U00000HR2008PTC000000
+
+ Name                 : Mr. ROHAN VENKATESH IYER                                                                      Collected             : 14/11/2026 8:12:00AM
+ Lab No.              : 418827733 Age: 38 Years Gender: Male                                                          Received              : 14/11/2026 9:40:22AM
+ A/c Status           : P Ref By : Dr. MEERA K NAMBOODIRI                                                             Reported              : 14/11/2026 6:55:41PM
+                                                                                                                      Report
+ Client               : HOME COLLECTION - SOUTH DELHI-2                                                                                     : Final
+                                                                                                                      Status
+
+Test Name                                                                            Results                        Units                      Bio. Ref. Interval
+
+                                                   LIVER & KIDNEY PANEL / LIVER FUNCTION TEST (LFT)
+ Bilirubin Total                                                                     0.82                           mg/dL                      0.30-1.20
+ (Diazo)
+
+ Bilirubin Direct                                                                    0.21                           mg/dL                      <0.3
+ (Diazo)
+
+ Bilirubin Indirect                                                                  0.61                           mg/dL                      <1.10
+ (Calculated)
+
+ SGOT / AST                                                                          38                             U/L                        15-40
+ (UV without P5P)
+
+ SGPT / ALT                                                                          67 H                           U/L                        10-49
+ (UV without P5P)
+
+ AST/ALT Ratio                                                                       0.57                                                      <1.00
+ (Calculated)
+
+ GGTP                                                                                84 H                           U/L                        Male: <55
+ (IFCC)                                                                                                                                        Female: <38
+ Alkaline Phosphatase (ALP)                                                          96                             U/L                        30-120
+ (IFCC-AMP)
+
+ Total Protein                                                                       7.30                           g/dL                       5.70-8.20
+ (Biuret)
+
+ Albumin                                                                             4.50                           g/dL                       3.20-4.80
+ (BCG)
+
+ A : G Ratio                                                                         1.61                                                      0.90-2.00
+ (Calculated)
+
+ Globulin (Calculated)                                                               2.80                           gm/dL                      2.0-3.5
+
+                                                                      LIPID PROFILE, BASIC, SERUM
+ Cholesterol, Total                                                                  228.00 H                       mg/dL                      <200.00
+ (CHO-POD)
+
+ Triglycerides                                                                       246.00 H                       mg/dL                      <150.00
+ (GPO-POD)
+
+ HDL Cholesterol                                                                     36.00 L                        mg/dL                      >40.00
+ (Direct)
+
+ LDL Cholesterol, Calculated                                                         142.80 H                       mg/dL                      <100.00
+ (Calculated)
+
+ VLDL Cholesterol, Calculated                                                        49.20 H                        mg/dL                      <30.00
+ (Calculated)
+
+ Non-HDL Cholesterol                                                                 192.00 H                       mg/dL                      <130.00
+ (Calculated)
+
+ Interpretation (NLA-2014 & ATP-III)
+   Remarks               Total Cholesterol (mg/dL)           Triglycerides (mg/dL)          LDL Cholesterol (mg/dL)
+
+   Optimal               <200                                <150                           <100
+
+   Above Optimal         -                                   -                              100-129
+
+   Borderline High       200-239                             150-199                        130-159
+
+   High                  >=240                               200-499                        160-189
+
+   Very High             -                                   >=500                          >=190
+
+
+
+
+Dr Kavitha Raghunathan-Sood                                                          Dr Anirban Choudhury                                                        Dr Farah Siddiqui-Menon
+MD, Pathology                                                                        MD, Biochemistry                                                            DNB, Pathology
+Chief of Laboratory                                                                  Senior Consultant                                                           Consultant Pathologist
+Lab No. : 418827733 Mr. ROHAN VENKATESH IYER                                                                                                                                   Page 3 of 4
+Test results released pertain to the specimen submitted. All test results are dependent on the quality of the sample received by the Laboratory. Laboratory investigations are only a tool to
+facilitate in arriving at a diagnosis and should be clinically correlated. Report must not be reproduced in part.
+Saanvi Diagnostics
+                                                                                                                                                    National Reference Laboratory
+                                                                                                                                           Plot 41, Sector 18, Udyog Vihar Phase IV,
+                                                                                                                                                         Gurugram, Haryana 122015
+NABL Accredited Laboratory · ISO 15189:2022                                                                                    Tel: 0124-555-0190 · CIN: U00000HR2008PTC000000
+
+ Name                 : Mr. ROHAN VENKATESH IYER                                                                      Collected             : 14/11/2026 8:12:00AM
+ Lab No.              : 418827733 Age: 38 Years Gender: Male                                                          Received              : 14/11/2026 9:40:22AM
+ A/c Status           : P Ref By : Dr. MEERA K NAMBOODIRI                                                             Reported              : 14/11/2026 6:55:41PM
+                                                                                                                      Report
+ Client               : HOME COLLECTION - SOUTH DELHI-2                                                                                     : Final
+                                                                                                                      Status
+
+Test Name                                                                            Results                        Units                      Bio. Ref. Interval
+
+                                                                   THYROID PROFILE, TOTAL, SERUM
+ T3, Total                                                                           1.12                           ng/mL                      0.60-1.81
+ (CLIA)
+
+ T4, Total                                                                           7.84                           µg/dL                      5.01-12.45
+ (CLIA)
+
+ TSH, Ultrasensitive                                                                 5.86 H                         µIU/mL                     0.55-4.78
+ (CLIA)
+
+ Note: 1. TSH levels are subject to circadian variation, reaching peak levels between 2-4 a.m. and at a minimum between 6-10 pm. The variation is of the
+ order of 50%, hence time of the day has influence on the measured serum TSH concentrations.
+ 2. Recommended test for T3 and T4 is unbound fraction or free levels as it is metabolically active.
+
+                                                             VITAMIN B12; CYANOCOBALAMIN, SERUM
+ Vitamin B12; Cyanocobalamin                                                         184 L                          pg/mL                      211-911
+ (CLIA)
+
+                                                                    VITAMIN D, 25 - HYDROXY, SERUM
+ Vitamin D, 25 Hydroxy                                                               14.20 L                        nmol/L                     75.00-250.00
+ (CLIA)
+
+ Interpretation
+   Level                        Reference range in nmol/L            Comments
+
+   Deficient                    < 50                                 High risk for developing bone disease
+
+   Insufficient                 50-74                                Vitamin D concentration which normalizes Parathyroid hormone concentration
+
+   Sufficient                   75-250                               Optimal concentration for maximal health benefit
+
+   Potential intoxication       >250                                 High risk for toxic effects
+
+                                                                                 *** End Of Report ***
+
+
+
+
+Dr Kavitha Raghunathan-Sood                                                          Dr Anirban Choudhury                                                        Dr Farah Siddiqui-Menon
+MD, Pathology                                                                        MD, Biochemistry                                                            DNB, Pathology
+Chief of Laboratory                                                                  Senior Consultant                                                           Consultant Pathologist
+Lab No. : 418827733 Mr. ROHAN VENKATESH IYER                                                                                                                                   Page 4 of 4
+Test results released pertain to the specimen submitted. All test results are dependent on the quality of the sample received by the Laboratory. Laboratory investigations are only a tool to
+facilitate in arriving at a diagnosis and should be clinically correlated. Report must not be reproduced in part.
+

@@ -1,0 +1,240 @@
+LABORATÓRIO VITALIS
+                                                                                             Rua Desembargador Ferreira Lima, 1180 - Paraíso
+                                                                                                              São Paulo - SP · CEP 04008-030
+                                                                                                     Central de atendimento: (11) 3077-4410
+Medicina Diagnóstica · Unidade Paraíso
+
+Cliente: MARIANA COSTA TEIXEIRA                                                         Ficha: 7731-0482-1156
+Data de Nascimento: 12/03/1985 Sexo: Feminino                                           Data da Ficha: 09/11/2026
+Médico: Dr(a). RICARDO PAIVA ANTUNES - CRM 98213 SP                                     Data de Emissão: 11/11/2026 14:22
+
+
+HEMOGRAMA
+Material: Sangue total com EDTA Método: Automatizado - Citometria de fluxo e impedância
+Coletado em: 09/11/2026 07:41 Liberado em: 09/11/2026 11:05
+                                                                 Resultado                              Valores de Referência
+
+ERITROGRAMA
+Eritrócitos                                                   4,52 milhões/mm³          3,90 a 5,00 milhões/mm³
+Hemoglobina                                                   13,1 g/dL                 11,5 a 15,5 g/dL
+Hematócrito                                                   39,8 %                    35,0 a 45,0 %
+VCM                                                           88,1 fL                   80,0 a 100,0 fL
+HCM                                                           29,0 pg                   27,0 a 33,0 pg
+CHCM                                                          32,9 g/dL                 31,0 a 36,0 g/dL
+RDW                                                           13,2 %                    11,5 a 15,0 %
+
+LEUCOGRAMA
+Leucócitos                                                  6.840 /mm³                  3.500 a 10.500 /mm³
+Neutrófilos                                                 58,2 % 3.981 /mm³           45,5 a 75,0 %             1.700 a 7.000 /mm³
+  Bastonetes                                                 0,0 % 0 /mm³               0,0 a 5,0 %               0 a 500 /mm³
+  Segmentados                                               58,2 % 3.981 /mm³           45,5 a 70,0 %             1.700 a 7.000 /mm³
+Eosinófilos                                                  7,4 % 506 /mm³             1,0 a 5,0 %               50 a 500 /mm³
+Basófilos                                                    0,8 % 55 /mm³              0,0 a 2,0 %               0 a 200 /mm³
+Linfócitos                                                  27,1 % 1.854 /mm³           20,0 a 45,0 %             1.000 a 4.500 /mm³
+Monócitos                                                    6,5 % 444 /mm³             2,0 a 10,0 %              100 a 1.000 /mm³
+
+PLAQUETAS
+Plaquetas                                               245.000 /mm³                    150.000 a 450.000 /mm³
+VPM                                                            9,6 fL                   7,0 a 11,0 fL
+Nota: Série vermelha e plaquetária sem alterações morfológicas à microscopia óptica.
+
+
+GLICOSE
+Material: Plasma (fluoreto)   Método: Enzimático - Hexoquinase
+
+Resultado:          104 mg/dL
+Valor de referência:
+Normal:                          70 a 99 mg/dL
+Glicemia de jejum alterada: 100 a 125 mg/dL
+Diabetes mellitus:               igual ou superior a 126 mg/dL
+Fonte: Diretriz da Sociedade Brasileira de Diabetes 2025.
+
+
+HEMOGLOBINA GLICADA
+Material: Sangue total com EDTA      Método: Cromatografia líquida de alta eficiência (HPLC) - Certificado NGSP
+
+Resultado:          5,4 %
+Glicose média estimada:              108 mg/dL
+Valor de referência:
+Normal:          inferior a 5,7 %
+Pré-diabetes: 5,7 a 6,4 %
+Diabetes:        igual ou superior a 6,5 %
+
+
+
+
+Responsável Técnico: Dra. Helena Siqueira Brandão - CRM 87410 SP · CNES 2077485                               Ficha 7731-0482-1156 Página 1 de 4
+LABORATÓRIO VITALIS
+                                                                                                                   Cliente: MARIANA COSTA TEIXEIRA
+                                                                                                                               Ficha: 7731-0482-1156
+                                                                                                                            Data da Ficha: 09/11/2026
+Medicina Diagnóstica · Unidade Paraíso
+
+
+
+CREATININA
+Material: Soro   Método: Cinético colorimétrico - Jaffé compensado
+
+Resultado:          0,82 mg/dL
+Valor de referência:
+Mulheres: 0,50 a 0,90 mg/dL
+Homens: 0,70 a 1,20 mg/dL
+
+Estimativa da Taxa de Filtração Glomerular (eTFG):                    91 mL/min/1,73 m²
+Valor de referência: Superior a 60 mL/min/1,73 m²
+A eTFG foi calculada pela equação CKD-EPI 2021, sem ajuste para raça. Não é válida para menores de 18 anos,
+gestantes, amputados ou pacientes com variação aguda da função renal.
+
+
+UREIA
+Material: Soro   Método: Cinético UV - Urease
+
+Resultado:          28 mg/dL
+Valor de referência: 10 a 50 mg/dL
+
+
+ÁCIDO ÚRICO
+Material: Soro   Método: Enzimático colorimétrico - Uricase
+
+Resultado:          4,1 mg/dL
+Valor de referência:
+Mulheres: 2,4 a 5,7 mg/dL
+Homens: 3,4 a 7,0 mg/dL
+
+
+SÓDIO
+Material: Soro   Método: Eletrodo íon seletivo indireto
+
+Resultado:          140 mEq/L
+Valor de referência: 136 a 145 mEq/L
+
+
+POTÁSSIO
+Material: Soro   Método: Eletrodo íon seletivo indireto
+
+Resultado:          4,4 mEq/L
+Valor de referência: 3,5 a 5,1 mEq/L
+
+
+PERFIL LIPÍDICO
+Material: Soro Método: Enzimático colorimétrico. LDL calculado pela equação de Martin/Hopkins.
+Jejum: 12 horas
+                                          Resultado           Valores de Referência
+                                                              Com jejum                              Sem jejum
+Colesterol total                               214 mg/dL Desejável: < 190 mg/dL                      Desejável: < 190 mg/dL
+Colesterol HDL                                  58 mg/dL Desejável: > 40 mg/dL                       Desejável: > 40 mg/dL
+Triglicérides                                  162 mg/dL Desejável: < 150 mg/dL                      Desejável: < 175 mg/dL
+Colesterol não-HDL                             156 mg/dL Conforme categoria de risco (ver abaixo)
+Colesterol LDL                                 128 mg/dL Conforme categoria de risco (ver abaixo)
+Colesterol VLDL                                 28 mg/dL
+Metas de LDL-c por categoria de risco cardiovascular:
+Baixo: < 130 mg/dL Intermediário: < 100 mg/dL
+Alto:    < 70 mg/dL       Muito alto:       < 50 mg/dL
+Valores referenciais conforme Atualização da Diretriz Brasileira de Dislipidemias e Prevenção da Aterosclerose -
+SBC 2017 e Consenso Brasileiro para a Normatização da Determinação Laboratorial do Perfil Lipídico.
+
+
+
+
+Responsável Técnico: Dra. Helena Siqueira Brandão - CRM 87410 SP · CNES 2077485                                      Ficha 7731-0482-1156 Página 2 de 4
+LABORATÓRIO VITALIS
+                                                                                  Cliente: MARIANA COSTA TEIXEIRA
+                                                                                              Ficha: 7731-0482-1156
+                                                                                           Data da Ficha: 09/11/2026
+Medicina Diagnóstica · Unidade Paraíso
+
+
+
+TRANSAMINASE OXALACÉTICA - TGO (AST)
+Material: Soro   Método: Cinético UV - IFCC
+
+Resultado:          22 U/L
+Valor de referência: até 32 U/L
+
+
+TRANSAMINASE PIRÚVICA - TGP (ALT)
+Material: Soro   Método: Cinético UV - IFCC
+
+Resultado:          38 U/L
+Valor de referência: até 33 U/L
+
+
+GAMA GLUTAMIL TRANSFERASE
+Material: Soro   Método: Cinético colorimétrico - IFCC
+
+Resultado:          25 U/L
+Valor de referência:
+Mulheres: 5 a 36 U/L
+Homens: 8 a 61 U/L
+
+
+FOSFATASE ALCALINA
+Material: Soro   Método: Cinético colorimétrico - IFCC
+
+Resultado:          72 U/L
+Valor de referência: 35 a 104 U/L
+
+
+TSH - HORMÔNIO TIREOESTIMULANTE
+Material: Soro   Método: Eletroquimioluminescência
+
+Resultado:          5,12 µUI/mL
+Valor de referência: 0,45 a 4,50 µUI/mL
+
+
+T4 LIVRE
+Material: Soro   Método: Eletroquimioluminescência
+
+Resultado:          1,05 ng/dL
+Valor de referência: 0,70 a 1,48 ng/dL
+
+
+
+
+Responsável Técnico: Dra. Helena Siqueira Brandão - CRM 87410 SP · CNES 2077485     Ficha 7731-0482-1156 Página 3 de 4
+LABORATÓRIO VITALIS
+                                                                                                 Cliente: MARIANA COSTA TEIXEIRA
+                                                                                                             Ficha: 7731-0482-1156
+                                                                                                          Data da Ficha: 09/11/2026
+Medicina Diagnóstica · Unidade Paraíso
+
+
+
+FERRITINA
+Material: Soro   Método: Quimioluminescência
+
+Resultado:          18 ng/mL
+Valor de referência:
+Mulheres: 15 a 150 ng/mL
+Homens: 30 a 400 ng/mL
+
+
+VITAMINA B12
+Material: Soro   Método: Quimioluminescência
+
+Resultado:          312 pg/mL
+Valor de referência: 197 a 771 pg/mL
+
+
+VITAMINA D - 25 HIDROXI
+Material: Soro   Método: Quimioluminescência
+
+Resultado:          24,0 ng/mL
+Valor de referência:
+Acima de 20 ng/mL: população geral saudável
+Entre 30 e 60 ng/mL: grupos de risco (idosos, gestantes, pacientes com osteoporose)
+Acima de 100 ng/mL: risco de toxicidade
+
+
+PROTEÍNA C REATIVA
+Material: Soro   Método: Imunoturbidimetria
+
+Resultado:          3,2 mg/L
+Valor de referência: Inferior a 5,0 mg/L
+Exames liberados eletronicamente por Dr. Fábio Nogueira Lacerda - CRM 112045 SP em 11/11/2026.
+
+
+
+
+Responsável Técnico: Dra. Helena Siqueira Brandão - CRM 87410 SP · CNES 2077485                    Ficha 7731-0482-1156 Página 4 de 4
+

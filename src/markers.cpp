@@ -13,9 +13,9 @@
 namespace {
 
 // Units shared by many markers.
-const QStringList CountKeys{"10^9/l", "10^3/ul", "k/ul", "/nl", "g/l", "thou/ul", "10^3/mm3", "k/mm3", "x10^9/l",
+const QStringList CountKeys{"10^9/l", "10^3/ul", "k/ul", "/nl", "g/l", "thou/ul", "10^3/mm3", "k/mm3", "x10^9/l", "10^3/cmm",
                             "10^3/mcl", "tsd/ul", "giga/l", "mil/mm3"};
-const QStringList PerMicrolitre{"/ul", "/mm3", "cells/ul", "/mcl", "cel/ul"};
+const QStringList PerMicrolitre{"/ul", "/mm3", "cells/ul", "/mcl", "cel/ul", "/cmm"};
 const QStringList UnitsPerLitre{"u/l", "iu/l", "ui/l", "e/l", "ue/l", "u/i", "iu/i", "ед/л", "ме/л"};
 const QStringList Micromolar{"umol/l", "mcmol/l", "мкмоль/л"};
 const QStringList Millimolar{"mmol/l", "ммоль/л"};
@@ -115,15 +115,15 @@ QList<Marker> build() {
     list << Builder("rbc", "blood")
                 .units({unit("10¹²/L", {"10^12/l", "/pl", "t/l", "tera/l", "x10^12/l"}),
                         unit("10⁶/µL", {"10^6/ul", "m/ul", "mil/ul", "million/ul", "10^6/mm3", "mill/mm3", "mio/ul",
-                                         "10^6/mcl", "m/mm3"})},
+                                         "10^6/mcl", "m/mm3", "milhões/mm³", "milhões/µL", "milh/mm³"})},
                        0, 1)
                 .range(r(4.0, 5.2), r(4.5, 5.9))
                 .aliases({"rbc", "red blood cells", "red blood cell count", "red cell count", "erythrocytes",
                           "erythrozyten", "ery", "erys", "érythrocytes", "erythrocytes (rbc)", "globules rouges", "hématies",
                           "hematies", "eritrocitos", "hematíes", "globulos rojos", "eritrociti", "globuli rossi",
-                          "erytrocyty", "erytrocyten", "эритроциты", "rbc count", "erytrocyter"});
+                          "erytrocyty", "erytrocyten", "эритроциты", "rbc count", "erytrocyter", "rbcs", "rbcs count"});
     list << count("wbc", r(4.0, 11.0),
-                  {"wbc", "white blood cells", "white blood cell count", "white cell count", "leukocytes", "leucocytes",
+                  {"wbc", "wbcs", "white blood cells", "white blood cell count", "white cell count", "leukocytes", "leucocytes",
                    "leukozyten", "leuko", "leukos", "globules blancs", "leucocitos", "globulos blancos", "leucociti",
                    "globuli bianchi", "leukocyty", "leukocyten", "лейкоциты", "wbc count", "leukocyter", "tlc",
                    "total leukocyte count"});
@@ -148,7 +148,7 @@ QList<Marker> build() {
                         unit("mmol/L", Millimolar, 16.11)},
                        0, 1)
                 .range(r(320, 360))
-                .aliases({"mchc", "mean corpuscular hemoglobin concentration", "mean cell haemoglobin concentration",
+                .aliases({"mchc", "mean corpuscular hemoglobin concentration", "mean cell haemoglobin concentration", "mean cell haemoglobin conc", "mean cell hemoglobin conc", "mean cell hb conc",
                           "ccmh", "chcm", "concentracion de hemoglobina corpuscular media", "mchc (mchc)",
                           "средняя концентрация гемоглобина"});
     list << Builder("rdw", "blood")
@@ -184,11 +184,11 @@ QList<Marker> build() {
     list << percent("monocytes_pct", r(2, 10),
                     {"monocytes %", "monocyte %", "mon%", "mono%", "monocytes (%)", "monozyten %", "monocitos %"});
     list << count("eosinophils", r(0.0, 0.5),
-                  {"eosinophils", "eosinophil count", "absolute eosinophils", "eosinophils (absolute)", "eos", "eosin",
+                  {"eosinophils", "eosinophil count", "absolute eosinophils", "eosinophils (absolute)", "eos", "eosin", "eo#",
                    "eosinophile", "eosinophile granulozyten", "eosinophiles", "polynucleaires eosinophiles", "eosinofilos",
                    "eosinofili", "eozynofile", "eosinofielen", "эозинофилы", "eos#"});
     list << percent("eosinophils_pct", r(0, 6),
-                    {"eosinophils %", "eosinophil %", "eos%", "eosinophils (%)", "eosinophile %", "eosinofilos %"});
+                    {"eosinophils %", "eosinophil %", "eos%", "eo%", "eosinophils (%)", "eosinophile %", "eosinofilos %"});
     list << count("basophils", r(0.0, 0.1),
                   {"basophils", "basophil count", "absolute basophils", "basophils (absolute)", "baso", "bas", "basos",
                    "basophile", "basophile granulozyten", "basophiles", "polynucleaires basophiles", "basofilos",
@@ -405,7 +405,7 @@ QList<Marker> build() {
     list << Builder("tibc", "iron")
                 .units({unit("µmol/L", Micromolar), unit("µg/dL", {"ug/dl", "mcg/dl"}, 0.1791)}, 0, 1)
                 .range(r(45, 80))
-                .aliases({"tibc", "total iron binding capacity", "iron binding capacity", "totale eisenbindungskapazität",
+                .aliases({"tibc", "total iron binding capacity", "iron binding capacity", "iron bind.cap.", "iron bind. cap.", "iron bind cap", "totale eisenbindungskapazität",
                           "capacite totale de fixation", "capacidad total de fijacion de hierro", "ожсс"});
 
     // Vitamins.
@@ -436,10 +436,10 @@ QList<Marker> build() {
                           "c-reaktives protein", "proteine c reactive", "pcr", "proteina c reactiva", "proteína c reativa",
                           "proteina c reattiva", "białko c-reaktywne", "срб", "с-реактивный белок", "crp, high sensitivity"});
     list << Builder("esr", "inflammation")
-                .units({unit("mm/h", {"mm/h", "mm/hr", "mm/1h", "mm/1st hr", "mm/1. std", "mm/std", "мм/ч"})})
+                .units({unit("mm/h", {"mm/h", "mm/hr", "mm/1h", "mm/1st hr", "mm/1. std", "mm/std", "мм/ч", "mm/1ª hora", "mm/1a hora", "mm/hora", "mm/1 hora"})})
                 .range(r(0, 20), r(0, 15))
                 .aliases({"esr", "sed rate", "erythrocyte sedimentation rate", "sedimentation rate", "bsg", "bks",
-                          "blutsenkung", "blutkörperchensenkungsgeschwindigkeit", "vs", "vitesse de sedimentation", "vsg",
+                          "blutsenkung", "blutkörperchensenkungsgeschwindigkeit", "vs", "vitesse de sedimentation", "vsg", "v.s.g.", "e.s.r.", "v.s.g",
                           "velocidad de sedimentacion", "ob", "соэ"});
 
     // Clotting.
@@ -538,7 +538,8 @@ QString normalizeUnit(const QString &unit) {
         else if (c == QChar(0x2044) || c == QChar(0x2215)) // fraction and division slashes
             c = '/';
         if (const auto it = superscripts.constFind(c); it != superscripts.constEnd()) {
-            if (!out.endsWith('^'))
+            // 10³ is a power of ten; mm³ and m² are cubic and square.
+            if (!out.endsWith('^') && !(!out.isEmpty() && out.back().isLetter()))
                 out += '^';
             c = *it;
         }
@@ -551,6 +552,7 @@ QString normalizeUnit(const QString &unit) {
     if (out.startsWith("x10^"))
         out.remove(0, 1);
     out.replace("/liter", "/l").replace("/litre", "/l");
+    out.replace("cmm", "mm3");
     return out;
 }
 

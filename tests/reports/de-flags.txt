@@ -1,0 +1,117 @@
+MVZ Labor Dr. Hartmann & Kollegen                                                                                      Lindenstraße 42 · 48143 Münster
+                                                                                                                Tel. 0251 00000-0 · Fax 0251 00000-99
+Fachärzte für Laboratoriumsmedizin, Mikrobiologie und Transfusionsmedizin                                             www.labor-hartmann.example
+
+
+
+Patient:           Brückner, Thomas              Einsender:       Praxis Dr. med. S. Overbeck              Eingang:            10.11.2026 08:14
+geb. am:           07.05.1971 (m)                                 Hauptstr. 7, 48151 Münster               Befund:             10.11.2026 16:52
+Auftrags-Nr.:      2611-0458213                                                                            Befundstatus:       Endbefund
+
+Laborbefund
+                                                                                                                                              Vorwert
+Untersuchung                                                 Ergebnis            Einheit                   Referenzbereich
+                                                                                                                                           14.03.2026
+
+Hämatologie
+Kleines Blutbild
+Leukozyten                                                           7,8         /nl                       3,9 - 10,2                              6,9
+Erythrozyten                                                       4,41 -        /pl                       4,5 - 5,9                              4,62
+Hämoglobin                                                         13,2 -        g/dl                      14,0 - 17,5                            14,1
+Hämatokrit                                                         39,5 -        %                         40 - 52                                41,8
+MCV                                                                89,6          fl                        80 - 96                                90,5
+MCH (HbE)                                                          29,9          pg                        28 - 33                                30,5
+MCHC                                                               33,4          g/dl                      33 - 36                                33,7
+RDW-CV                                                             14,8 +        %                         11,5 - 14,5                            13,9
+Thrombozyten                                                       412 +         Tsd/µl                    150 - 400                               356
+MPV                                                                10,1          fl                        9,4 - 12,5
+Differentialblutbild (maschinell)
+Neutrophile                                                        64,2          %                         42 - 75                                58,0
+Lymphozyten                                                        24,8          %                         20 - 51                                30,1
+Monozyten                                                            7,9         %                         2 - 10                                  7,4
+Eosinophile                                                          2,6         %                         0-6                                     3,8
+Basophile                                                           0,5          %                         0-1                                     0,7
+Neutrophile absolut                                                5,01          /nl                       1,8 - 7,7                              4,00
+Lymphozyten absolut                                                1,93          /nl                       1,0 - 4,8                              2,08
+
+Klinische Chemie
+Elektrolyte / Niere
+Natrium                                                             141          mmol/l                    135 - 145                               139
+Kalium                                                              5,4 +        mmol/l                    3,5 - 5,1                               4,6
+      Probe leicht hämolytisch, Kaliumwert möglicherweise falsch hoch.
+Calcium                                                            2,38          mmol/l                    2,15 - 2,55
+Kreatinin                                                          1,31 +        mg/dl                     0,70 - 1,20                            1,18
+Glomeruläre Filtrationsrate (eGFR nach                               62          ml/min/1,73m²             > 60                                     71
+CKD-EPI)
+Harnstoff                                                            38          mg/dl                     17 - 43
+Harnsäure                                                            7,4 +       mg/dl                     3,4 - 7,0                               6,8
+Kohlenhydratstoffwechsel
+Glucose (nüchtern)                                                   98          mg/dl                     74 - 106                                 92
+HbA1c (DCCT/NGSP)                                                    5,9 +       %                         < 5,7                                   5,6
+HbA1c (IFCC)                                                          41 +       mmol/mol                  < 39                                     38
+Leber / Galle / Pankreas
+GOT (ASAT)                                                           34          U/l                       < 50                                     29
+GPT (ALAT)                                                           61 +        U/l                       < 50                                     48
+Gamma-GT                                                             88 +        U/l                       < 60                                     71
+Alkalische Phosphatase                                               74          U/l                       40 - 129
+Bilirubin gesamt                                                    0,8          mg/dl                     < 1,2                                   0,6
+LDH                                                                 201          U/l                       < 250
+Lipase                                                               32          U/l                       13 - 60
+MVZ Labor Dr. Hartmann & Kollegen GmbH · Lindenstraße 42 · 48143 Münster · Akkreditiert nach DIN EN ISO 15189 · Ärztl. Leitung: Dr. med.    Seite 1 von 2
+K. Hartmann
+MVZ Labor Dr. Hartmann & Kollegen                                                                                      Lindenstraße 42 · 48143 Münster
+                                                                                                                Tel. 0251 00000-0 · Fax 0251 00000-99
+Fachärzte für Laboratoriumsmedizin, Mikrobiologie und Transfusionsmedizin                                             www.labor-hartmann.example
+
+
+
+Patient:           Brückner, Thomas              Einsender:       Praxis Dr. med. S. Overbeck              Eingang:            10.11.2026 08:14
+geb. am:           07.05.1971 (m)                                 Hauptstr. 7, 48151 Münster               Befund:             10.11.2026 16:52
+Auftrags-Nr.:      2611-0458213                                                                            Befundstatus:       Endbefund
+
+Laborbefund
+                                                                                                                                              Vorwert
+Untersuchung                                                 Ergebnis            Einheit                   Referenzbereich
+                                                                                                                                           14.03.2026
+
+Klinische Chemie (Fortsetzung)
+Fettstoffwechsel
+Cholesterin gesamt                                                  236 +        mg/dl                     < 200                                   221
+HDL-Cholesterin                                                      42          mg/dl                     > 40                                     45
+LDL-Cholesterin                                                     164 +        mg/dl                     < 116                                   149
+      Zielwert LDL-Cholesterin abhängig vom kardiovaskulären Gesamtrisiko (ESC/EAS 2019): niedriges Risiko < 116 mg/dl, moderates
+      Risiko < 100 mg/dl, hohes Risiko < 70 mg/dl, sehr hohes Risiko < 55 mg/dl.
+Triglyceride                                                        187 +        mg/dl                     < 150                                   166
+LDL/HDL-Quotient                                                    3,9 +                                  < 3,0                                   3,3
+Lipoprotein (a)                                                      18          nmol/l                    < 75
+Entzündung
+CRP (C-reaktives Protein)                                            3,1         mg/l                      < 5,0                                   1,2
+
+Endokrinologie
+TSH basal                                                          1,84          mU/l                      0,27 - 4,20                            2,10
+freies T4 (fT4)                                                    1,21          ng/dl                     0,93 - 1,70
+
+Eisenstoffwechsel
+Ferritin                                                            312          ng/ml                     30 - 400                                287
+Eisen                                                               112          µg/dl                     59 - 158
+Transferrin                                                        2,41          g/l                       2,00 - 3,60
+Transferrinsättigung                                                 32          %                         16 - 45
+
+Vitamine
+Vitamin B12 (Cobalamin)                                             286          pg/ml                     197 - 771
+Folsäure                                                            4,1 -        ng/ml                     4,6 - 18,7
+25-OH-Vitamin D                                                    21,4 -        ng/ml                     30 - 100                               18,9
+      Bewertung 25-OH-Vitamin D: < 20 ng/ml Mangel, 20 - 30 ng/ml unzureichende Versorgung, 30 - 100 ng/ml ausreichende
+      Versorgung, > 150 ng/ml Intoxikationsgefahr.
+
+
+Legende: + oberhalb, - unterhalb des Referenzbereichs. Referenzbereiche alters- und geschlechtsspezifisch.
+
+Befund elektronisch freigegeben: Dr. med. K. Hartmann, Facharzt für Laboratoriumsmedizin
+
+
+
+
+MVZ Labor Dr. Hartmann & Kollegen GmbH · Lindenstraße 42 · 48143 Münster · Akkreditiert nach DIN EN ISO 15189 · Ärztl. Leitung: Dr. med.    Seite 2 von 2
+K. Hartmann
+

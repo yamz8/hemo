@@ -1,0 +1,265 @@
+{
+ "layout": "Dutch hospital portal: unit and range before two dated result columns, newest last",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "hemoglobin",
+   "value": 8.1,
+   "unit": "mmol/L",
+   "labLow": 8.5,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "hematocrit",
+   "value": 0.39,
+   "unit": "L/L",
+   "labLow": 0.4,
+   "labHigh": 0.5
+  },
+  {
+   "marker": "rbc",
+   "value": 4.3,
+   "unit": "10^12/L",
+   "labLow": 4.5,
+   "labHigh": 5.5
+  },
+  {
+   "marker": "mcv",
+   "value": 91.0,
+   "unit": "fL",
+   "labLow": 80.0,
+   "labHigh": 100.0
+  },
+  {
+   "marker": "mch",
+   "value": 1.88,
+   "unit": "fmol",
+   "labLow": 1.7,
+   "labHigh": 2.1
+  },
+  {
+   "marker": "mchc",
+   "value": 20.6,
+   "unit": "mmol/L",
+   "labLow": 19.5,
+   "labHigh": 22.5
+  },
+  {
+   "marker": "rdw",
+   "value": 13.8,
+   "unit": "%",
+   "labLow": 11.5,
+   "labHigh": 14.5
+  },
+  {
+   "marker": "wbc",
+   "value": 11.8,
+   "unit": "10^9/L",
+   "labLow": 4.0,
+   "labHigh": 10.0
+  },
+  {
+   "marker": "platelets",
+   "value": 412.0,
+   "unit": "10^9/L",
+   "labLow": 150.0,
+   "labHigh": 400.0
+  },
+  {
+   "marker": "esr",
+   "value": 34.0,
+   "unit": "mm/uur",
+   "labLow": null,
+   "labHigh": 15.0
+  },
+  {
+   "marker": "neutrophils",
+   "value": 8.9,
+   "unit": "10^9/L",
+   "labLow": 1.5,
+   "labHigh": 7.5
+  },
+  {
+   "marker": "lymphocytes",
+   "value": 1.9,
+   "unit": "10^9/L",
+   "labLow": 1.0,
+   "labHigh": 3.5
+  },
+  {
+   "marker": "monocytes",
+   "value": 0.8,
+   "unit": "10^9/L",
+   "labLow": 0.2,
+   "labHigh": 1.0
+  },
+  {
+   "marker": "eosinophils",
+   "value": 0.1,
+   "unit": "10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.5
+  },
+  {
+   "marker": "basophils",
+   "value": 0.05,
+   "unit": "10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.1
+  },
+  {
+   "marker": "crp",
+   "value": 48.0,
+   "unit": "mg/L",
+   "labLow": null,
+   "labHigh": 10.0
+  },
+  {
+   "marker": "sodium",
+   "value": 138.0,
+   "unit": "mmol/L",
+   "labLow": 135.0,
+   "labHigh": 145.0
+  },
+  {
+   "marker": "potassium",
+   "value": 4.6,
+   "unit": "mmol/L",
+   "labLow": 3.5,
+   "labHigh": 5.0
+  },
+  {
+   "marker": "urea",
+   "value": 7.9,
+   "unit": "mmol/L",
+   "labLow": 2.5,
+   "labHigh": 7.5
+  },
+  {
+   "marker": "creatinine",
+   "value": 96.0,
+   "unit": "µmol/L",
+   "labLow": 60.0,
+   "labHigh": 110.0
+  },
+  {
+   "marker": "egfr",
+   "value": 78.0,
+   "unit": "mL/min/1.73m2",
+   "labLow": 60.0,
+   "labHigh": null
+  },
+  {
+   "marker": "glucose",
+   "value": 5.4,
+   "unit": "mmol/L",
+   "labLow": 4.0,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "hba1c",
+   "value": 44.0,
+   "unit": "mmol/mol",
+   "labLow": 20.0,
+   "labHigh": 42.0
+  },
+  {
+   "marker": "ast",
+   "value": 31.0,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 35.0
+  },
+  {
+   "marker": "alt",
+   "value": 44.0,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 45.0
+  },
+  {
+   "marker": "alp",
+   "value": 98.0,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 115.0
+  },
+  {
+   "marker": "ggt",
+   "value": 72.0,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 55.0
+  },
+  {
+   "marker": "ldh",
+   "value": 210.0,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 248.0
+  },
+  {
+   "marker": "bilirubin",
+   "value": 12.0,
+   "unit": "µmol/L",
+   "labLow": null,
+   "labHigh": 17.0
+  },
+  {
+   "marker": "albumin",
+   "value": 36.0,
+   "unit": "g/L",
+   "labLow": 35.0,
+   "labHigh": 50.0
+  },
+  {
+   "marker": "cholesterol",
+   "value": 5.9,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": 5.0
+  },
+  {
+   "marker": "hdl",
+   "value": 1.12,
+   "unit": "mmol/L",
+   "labLow": 1.0,
+   "labHigh": null
+  },
+  {
+   "marker": "ldl",
+   "value": 3.9,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": 3.0
+  },
+  {
+   "marker": "triglycerides",
+   "value": 2.1,
+   "unit": "mmol/L",
+   "labLow": null,
+   "labHigh": 2.0
+  },
+  {
+   "marker": "tsh",
+   "value": 1.8,
+   "unit": "mU/L",
+   "labLow": 0.4,
+   "labHigh": 4.0
+  },
+  {
+   "marker": "ft4",
+   "value": 15.2,
+   "unit": "pmol/L",
+   "labLow": 10.0,
+   "labHigh": 24.0
+  },
+  {
+   "marker": "ferritin",
+   "value": 410.0,
+   "unit": "µg/L",
+   "labLow": 30.0,
+   "labHigh": 300.0
+  }
+ ]
+}

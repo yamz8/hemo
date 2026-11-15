@@ -1,0 +1,310 @@
+{
+ "layout": "French private lab: each result in two units on one line, \"(a à b)\" ranges, earlier result after the range",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "rbc",
+   "value": 4.38,
+   "unit": "Téra/L",
+   "labLow": 4.28,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "hemoglobin",
+   "value": 13.1,
+   "unit": "g/dL",
+   "labLow": 13.4,
+   "labHigh": 16.7
+  },
+  {
+   "marker": "hematocrit",
+   "value": 39.6,
+   "unit": "%",
+   "labLow": 39.2,
+   "labHigh": 48.6
+  },
+  {
+   "marker": "mcv",
+   "value": 90.4,
+   "unit": "fL",
+   "labLow": 78.0,
+   "labHigh": 97.0
+  },
+  {
+   "marker": "mch",
+   "value": 29.9,
+   "unit": "pg",
+   "labLow": 26.3,
+   "labHigh": 32.8
+  },
+  {
+   "marker": "mchc",
+   "value": 33.1,
+   "unit": "g/dL",
+   "labLow": 32.4,
+   "labHigh": 36.3
+  },
+  {
+   "marker": "rdw",
+   "value": 12.8,
+   "unit": "%",
+   "labLow": 11.6,
+   "labHigh": 14.4
+  },
+  {
+   "marker": "wbc",
+   "value": 6.82,
+   "unit": "Giga/L",
+   "labLow": 4.05,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "neutrophils_pct",
+   "value": 61.3,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "neutrophils",
+   "value": 4.18,
+   "unit": "Giga/L",
+   "labLow": 1.78,
+   "labHigh": 6.95
+  },
+  {
+   "marker": "eosinophils_pct",
+   "value": 3.2,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "eosinophils",
+   "value": 0.22,
+   "unit": "Giga/L",
+   "labLow": 0.0,
+   "labHigh": 0.7
+  },
+  {
+   "marker": "basophils_pct",
+   "value": 0.6,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "basophils",
+   "value": 0.04,
+   "unit": "Giga/L",
+   "labLow": 0.0,
+   "labHigh": 0.2
+  },
+  {
+   "marker": "lymphocytes_pct",
+   "value": 27.1,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "lymphocytes",
+   "value": 1.85,
+   "unit": "Giga/L",
+   "labLow": 1.21,
+   "labHigh": 3.77
+  },
+  {
+   "marker": "monocytes_pct",
+   "value": 7.8,
+   "unit": "%",
+   "labLow": null,
+   "labHigh": null
+  },
+  {
+   "marker": "monocytes",
+   "value": 0.53,
+   "unit": "Giga/L",
+   "labLow": 0.3,
+   "labHigh": 1.05
+  },
+  {
+   "marker": "platelets",
+   "value": 238.0,
+   "unit": "Giga/L",
+   "labLow": 161.0,
+   "labHigh": 398.0
+  },
+  {
+   "marker": "mpv",
+   "value": 10.4,
+   "unit": "fL",
+   "labLow": 9.0,
+   "labHigh": 12.6
+  },
+  {
+   "marker": "glucose",
+   "value": 0.92,
+   "unit": "g/L",
+   "labLow": 0.7,
+   "labHigh": 1.05
+  },
+  {
+   "marker": "urea",
+   "value": 0.36,
+   "unit": "g/L",
+   "labLow": 0.15,
+   "labHigh": 0.43
+  },
+  {
+   "marker": "creatinine",
+   "value": 10.9,
+   "unit": "mg/L",
+   "labLow": 7.2,
+   "labHigh": 11.8
+  },
+  {
+   "marker": "egfr",
+   "value": 82.0,
+   "unit": "mL/min/1,73m²",
+   "labLow": 90.0,
+   "labHigh": null
+  },
+  {
+   "marker": "uric_acid",
+   "value": 68.0,
+   "unit": "mg/L",
+   "labLow": 36.0,
+   "labHigh": 82.0
+  },
+  {
+   "marker": "sodium",
+   "value": 139.0,
+   "unit": "mmol/L",
+   "labLow": 136.0,
+   "labHigh": 145.0
+  },
+  {
+   "marker": "potassium",
+   "value": 4.2,
+   "unit": "mmol/L",
+   "labLow": 3.5,
+   "labHigh": 5.1
+  },
+  {
+   "marker": "cholesterol",
+   "value": 2.45,
+   "unit": "g/L",
+   "labLow": null,
+   "labHigh": 2.0
+  },
+  {
+   "marker": "hdl",
+   "value": 0.48,
+   "unit": "g/L",
+   "labLow": 0.4,
+   "labHigh": null
+  },
+  {
+   "marker": "ldl",
+   "value": 1.71,
+   "unit": "g/L",
+   "labLow": null,
+   "labHigh": 1.6
+  },
+  {
+   "marker": "triglycerides",
+   "value": 1.32,
+   "unit": "g/L",
+   "labLow": null,
+   "labHigh": 1.5,
+   "known": "range"
+  },
+  {
+   "marker": "ast",
+   "value": 24.0,
+   "unit": "UI/L",
+   "labLow": null,
+   "labHigh": 40.0
+  },
+  {
+   "marker": "alt",
+   "value": 31.0,
+   "unit": "UI/L",
+   "labLow": null,
+   "labHigh": 41.0
+  },
+  {
+   "marker": "ggt",
+   "value": 47.0,
+   "unit": "UI/L",
+   "labLow": null,
+   "labHigh": 60.0
+  },
+  {
+   "marker": "alp",
+   "value": 62.0,
+   "unit": "UI/L",
+   "labLow": 40.0,
+   "labHigh": 130.0
+  },
+  {
+   "marker": "bilirubin",
+   "value": 7.0,
+   "unit": "mg/L",
+   "labLow": null,
+   "labHigh": 12.0,
+   "known": "range"
+  },
+  {
+   "marker": "crp",
+   "value": 1.8,
+   "unit": "mg/L",
+   "labLow": null,
+   "labHigh": 5.0
+  },
+  {
+   "marker": "iron",
+   "value": 0.62,
+   "unit": "mg/L",
+   "labLow": 0.59,
+   "labHigh": 1.58
+  },
+  {
+   "marker": "ferritin",
+   "value": 18.0,
+   "unit": "µg/L",
+   "labLow": 22.0,
+   "labHigh": 322.0
+  },
+  {
+   "marker": "transferrin_saturation",
+   "value": 15.0,
+   "unit": "%",
+   "labLow": 20.0,
+   "labHigh": 40.0
+  },
+  {
+   "marker": "tsh",
+   "value": 2.15,
+   "unit": "mUI/L",
+   "labLow": 0.27,
+   "labHigh": 4.2
+  },
+  {
+   "marker": "hba1c",
+   "value": 5.9,
+   "unit": "%",
+   "labLow": 4.0,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "vitamin_d",
+   "value": 18.5,
+   "unit": "ng/mL",
+   "labLow": 30.0,
+   "labHigh": 100.0,
+   "known": "range"
+  }
+ ]
+}

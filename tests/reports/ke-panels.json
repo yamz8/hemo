@@ -1,0 +1,279 @@
+{
+ "layout": "East African private lab: table header repeated per panel, H/L flags, comment lines",
+ "sex": "any",
+ "results": [
+  {
+   "marker": "wbc",
+   "value": 3.2,
+   "unit": "x10^9/L",
+   "labLow": 4.0,
+   "labHigh": 11.0
+  },
+  {
+   "marker": "neutrophils",
+   "value": 1.1,
+   "unit": "x10^9/L",
+   "labLow": 2.0,
+   "labHigh": 7.5
+  },
+  {
+   "marker": "lymphocytes",
+   "value": 1.52,
+   "unit": "x10^9/L",
+   "labLow": 1.0,
+   "labHigh": 4.0
+  },
+  {
+   "marker": "monocytes",
+   "value": 0.24,
+   "unit": "x10^9/L",
+   "labLow": 0.2,
+   "labHigh": 1.0
+  },
+  {
+   "marker": "eosinophils",
+   "value": 0.32,
+   "unit": "x10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.5
+  },
+  {
+   "marker": "basophils",
+   "value": 0.02,
+   "unit": "x10^9/L",
+   "labLow": 0.0,
+   "labHigh": 0.1
+  },
+  {
+   "marker": "neutrophils_pct",
+   "value": 34.4,
+   "unit": "%",
+   "labLow": 40.0,
+   "labHigh": 75.0
+  },
+  {
+   "marker": "lymphocytes_pct",
+   "value": 47.5,
+   "unit": "%",
+   "labLow": 20.0,
+   "labHigh": 45.0
+  },
+  {
+   "marker": "monocytes_pct",
+   "value": 7.5,
+   "unit": "%",
+   "labLow": 2.0,
+   "labHigh": 10.0
+  },
+  {
+   "marker": "eosinophils_pct",
+   "value": 10.0,
+   "unit": "%",
+   "labLow": 1.0,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "basophils_pct",
+   "value": 0.6,
+   "unit": "%",
+   "labLow": 0.0,
+   "labHigh": 1.0
+  },
+  {
+   "marker": "hemoglobin",
+   "value": 11.2,
+   "unit": "g/dL",
+   "labLow": 11.5,
+   "labHigh": 16.5
+  },
+  {
+   "marker": "rbc",
+   "value": 4.02,
+   "unit": "x10^12/L",
+   "labLow": 3.8,
+   "labHigh": 5.8
+  },
+  {
+   "marker": "hematocrit",
+   "value": 34.1,
+   "unit": "%",
+   "labLow": 37.0,
+   "labHigh": 47.0
+  },
+  {
+   "marker": "mcv",
+   "value": 84.8,
+   "unit": "fL",
+   "labLow": 76.0,
+   "labHigh": 96.0
+  },
+  {
+   "marker": "mch",
+   "value": 27.9,
+   "unit": "pg",
+   "labLow": 27.0,
+   "labHigh": 32.0
+  },
+  {
+   "marker": "mchc",
+   "value": 32.8,
+   "unit": "g/dL",
+   "labLow": 30.0,
+   "labHigh": 35.0
+  },
+  {
+   "marker": "rdw",
+   "value": 13.6,
+   "unit": "%",
+   "labLow": 11.0,
+   "labHigh": 16.0
+  },
+  {
+   "marker": "platelets",
+   "value": 162,
+   "unit": "x10^9/L",
+   "labLow": 150,
+   "labHigh": 400
+  },
+  {
+   "marker": "mpv",
+   "value": 11.8,
+   "unit": "fL",
+   "labLow": 7.0,
+   "labHigh": 13.0
+  },
+  {
+   "marker": "esr",
+   "value": 32,
+   "unit": "mm/hr",
+   "labLow": 0,
+   "labHigh": 20
+  },
+  {
+   "marker": "hba1c",
+   "value": 5.2,
+   "unit": "%",
+   "labLow": 4.0,
+   "labHigh": 6.0
+  },
+  {
+   "marker": "sodium",
+   "value": 138,
+   "unit": "mmol/L",
+   "labLow": 135,
+   "labHigh": 145
+  },
+  {
+   "marker": "potassium",
+   "value": 4.1,
+   "unit": "mmol/L",
+   "labLow": 3.5,
+   "labHigh": 5.1
+  },
+  {
+   "marker": "chloride",
+   "value": 104,
+   "unit": "mmol/L",
+   "labLow": 98,
+   "labHigh": 107
+  },
+  {
+   "marker": "urea",
+   "value": 3.4,
+   "unit": "mmol/L",
+   "labLow": 1.7,
+   "labHigh": 8.3
+  },
+  {
+   "marker": "creatinine",
+   "value": 68,
+   "unit": "µmol/L",
+   "labLow": 49,
+   "labHigh": 90
+  },
+  {
+   "marker": "egfr",
+   "value": 90,
+   "unit": "mL/min/1.73m²",
+   "labLow": 90,
+   "labHigh": null
+  },
+  {
+   "marker": "bilirubin",
+   "value": 9.0,
+   "unit": "µmol/L",
+   "labLow": null,
+   "labHigh": 21.0
+  },
+  {
+   "marker": "bilirubin_direct",
+   "value": 2.1,
+   "unit": "µmol/L",
+   "labLow": null,
+   "labHigh": 5.0
+  },
+  {
+   "marker": "alt",
+   "value": 14,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 35
+  },
+  {
+   "marker": "ast",
+   "value": 19,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 35
+  },
+  {
+   "marker": "alp",
+   "value": 151,
+   "unit": "U/L",
+   "labLow": 35,
+   "labHigh": 104
+  },
+  {
+   "marker": "ggt",
+   "value": 22,
+   "unit": "U/L",
+   "labLow": null,
+   "labHigh": 40
+  },
+  {
+   "marker": "total_protein",
+   "value": 82,
+   "unit": "g/L",
+   "labLow": 60,
+   "labHigh": 80
+  },
+  {
+   "marker": "albumin",
+   "value": 36,
+   "unit": "g/L",
+   "labLow": 35,
+   "labHigh": 50
+  },
+  {
+   "marker": "crp",
+   "value": 18.4,
+   "unit": "mg/L",
+   "labLow": 0,
+   "labHigh": 5
+  },
+  {
+   "marker": "tsh",
+   "value": 1.9,
+   "unit": "mIU/L",
+   "labLow": 0.27,
+   "labHigh": 4.2
+  },
+  {
+   "marker": "ft4",
+   "value": 14.2,
+   "unit": "pmol/L",
+   "labLow": 12.0,
+   "labHigh": 22.0
+  }
+ ]
+}

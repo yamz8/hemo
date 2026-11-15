@@ -1,0 +1,151 @@
+Sample Lab
+Diagnostics                                                                                                                                     Patient Report
+Patient Information                                          Specimen Information                                          Client Information
+HARTWELL, GRANT M                                            Specimen: KN482913A                                           Client #: 97512345 00000000
+DOB: 03/14/1979 AGE: 47                                      Requisition: 0027734                                          ORLANDO-PIKE, MARA
+Gender: M Fasting: Y                                         Lab Ref #: 7741203                                            BRIARWOOD FAMILY MEDICINE
+Phone: 555.014.2287                                          Collected: 11/12/2026 / 07:42 EST                             1280 WINSLOW AVE STE 300
+Patient ID: 00418827                                         Received: 11/12/2026 / 21:18 EST                              LAKE ARDEN, NJ 07012-4419
+Health ID: 8573021946613058                                  Reported: 11/14/2026 / 05:33 EST
+
+COMMENTS: FASTING:YES
+
+Test Name                                                          In Range                Out Of Range             Reference Range                       Lab
+LIPID PANEL, STANDARD
+  CHOLESTEROL, TOTAL                                                                       223 H                    <200 mg/dL                            EN
+  HDL CHOLESTEROL                                                  44                                               > OR = 40 mg/dL                       EN
+  TRIGLYCERIDES                                                                            189 H                    <150 mg/dL                            EN
+  LDL-CHOLESTEROL                                                                          145 H                    mg/dL (calc)                          EN
+                                                                   Reference range: <100
+
+                                                                   Desirable range <100 mg/dL for primary prevention;
+                                                                   <70 mg/dL for patients with CHD or diabetic patients
+                                                                   with > or = 2 CHD risk factors.
+
+                                                                   LDL-C is now calculated using the Martin-Hopkins
+                                                                   calculation, which is a validated novel method providing
+                                                                   better accuracy than the Friedewald equation in the
+                                                                   estimation of LDL-C.
+                                                                   Martin SS et al. JAMA. 2013;310(19): 2061-2068
+                                                                   (see the lab's website)              
+   CHOL/HDLC RATIO                                                                         5.1 H                    <5.0 (calc)                           EN
+   NON HDL CHOLESTEROL                                                                     179 H                    <130 mg/dL (calc)                     EN
+                                                                   For patients with diabetes plus 1 major ASCVD risk
+                                                                   factor, treating to a non-HDL-C goal of <100 mg/dL
+                                                                   (LDL-C of <70 mg/dL) is considered a therapeutic
+                                                                   option.
+
+COMPREHENSIVE METABOLIC PANEL
+ GLUCOSE                                                                                   104 H                    65-99 mg/dL                           EN
+                                                                   Fasting reference interval
+
+                                                                   For someone without known diabetes, a glucose value
+                                                                   between 100 and 125 mg/dL is consistent with
+                                                                   prediabetes and should be confirmed with a
+                                                                   follow-up test.
+   UREA NITROGEN (BUN)                                             17                                               7-25 mg/dL                            EN
+   CREATININE                                                      1.08                                             0.70-1.33 mg/dL                       EN
+   EGFR                                                            84                                               > OR = 60 mL/min/1.73m2               EN
+   BUN/CREATININE RATIO                                            NOT                                              6-22 (calc)                           EN
+                                                                   APPLICABLE
+   SODIUM                                                          140                                              135-146 mmol/L                        EN
+   POTASSIUM                                                       4.6                                              3.5-5.3 mmol/L                        EN
+   CHLORIDE                                                        103                                              98-110 mmol/L                         EN
+   CARBON DIOXIDE                                                  26                                               20-32 mmol/L                          EN
+   CALCIUM                                                         9.6                                              8.6-10.3 mg/dL                        EN
+   PROTEIN, TOTAL                                                  7.1                                              6.1-8.1 g/dL                          EN
+   ALBUMIN                                                         4.5                                              3.6-5.1 g/dL                          EN
+   GLOBULIN                                                        2.6                                              1.9-3.7 g/dL (calc)                   EN
+   ALBUMIN/GLOBULIN RATIO                                          1.7                                              1.0-2.5 (calc)                        EN
+
+
+
+CLIENT SERVICES: 866.555.0142                                                             SPECIMEN: KN482913A                                            PAGE 1 OF 3
+Sample Lab, Sample Lab, the associated logo and all associated Sample Lab marks are the trademarks of Sample Lab.
+Patient Information                                Specimen Information                                       Client Information
+HARTWELL, GRANT M                                  Specimen: KN482913A                                        Client #: 97512345           Sample Lab
+DOB: 03/14/1979 AGE: 47                            Collected: 11/12/2026 / 07:42 EST                          ORLANDO-PIKE, MARA
+Gender: M
+
+Test Name                                                          In Range                Out Of Range             Reference Range                Lab
+COMPREHENSIVE METABOLIC PANEL (Continued)
+ BILIRUBIN, TOTAL                     0.8                                                                           0.2-1.2 mg/dL                  EN
+ ALKALINE PHOSPHATASE                 71                                                                            35-144 U/L                     EN
+ AST                                  31                                                                            10-40 U/L                      EN
+ ALT                                                                                       58 H                     9-46 U/L                       EN
+CBC (INCLUDES DIFF/PLT)
+ WHITE BLOOD CELL COUNT                                            6.4                                              3.8-10.8 Thousand/uL           EN
+ RED BLOOD CELL COUNT                                              4.91                                             4.20-5.80 Million/uL           EN
+ HEMOGLOBIN                                                        15.1                                             13.2-17.1 g/dL                 EN
+ HEMATOCRIT                                                        44.8                                             38.5-50.0 %                    EN
+ MCV                                                               91.2                                             80.0-100.0 fL                  EN
+ MCH                                                               30.8                                             27.0-33.0 pg                   EN
+ MCHC                                                              33.7                                             32.0-36.0 g/dL                 EN
+ RDW                                                               12.9                                             11.0-15.0 %                    EN
+ PLATELET COUNT                                                    228                                              140-400 Thousand/uL            EN
+ MPV                                                               10.4                                             7.5-12.5 fL                    EN
+ ABSOLUTE NEUTROPHILS                                              3866                                             1500-7800 cells/uL             EN
+ ABSOLUTE LYMPHOCYTES                                              1773                                             850-3900 cells/uL              EN
+ ABSOLUTE MONOCYTES                                                499                                              200-950 cells/uL               EN
+ ABSOLUTE EOSINOPHILS                                              218                                              15-500 cells/uL                EN
+ ABSOLUTE BASOPHILS                                                45                                               0-200 cells/uL                 EN
+ NEUTROPHILS                                                       60.4                                             %                              EN
+ LYMPHOCYTES                                                       27.7                                             %                              EN
+ MONOCYTES                                                         7.8                                              %                              EN
+ EOSINOPHILS                                                       3.4                                              %                              EN
+ BASOPHILS                                                         0.7                                              %                              EN
+
+
+
+
+CLIENT SERVICES: 866.555.0142                                                             SPECIMEN: KN482913A                                     PAGE 2 OF 3
+Sample Lab, Sample Lab, the associated logo and all associated Sample Lab marks are the trademarks of Sample Lab.
+Patient Information                                Specimen Information                                       Client Information
+HARTWELL, GRANT M                                  Specimen: KN482913A                                        Client #: 97512345          Sample Lab
+DOB: 03/14/1979 AGE: 47                            Collected: 11/12/2026 / 07:42 EST                          ORLANDO-PIKE, MARA
+Gender: M
+
+Test Name                                                          In Range                Out Of Range             Reference Range               Lab
+HEMOGLOBIN A1c                                                                             5.9 H                    <5.7 % of total Hgb           EN
+                                                                   For someone without known diabetes, a hemoglobin
+                                                                   A1c value between 5.7% and 6.4% is consistent with
+                                                                   prediabetes and should be confirmed with a
+                                                                   follow-up test.
+
+                                                                   For someone with known diabetes, a value <7%
+                                                                   indicates that their diabetes is well controlled. A1c
+                                                                   targets should be individualized based on duration of
+                                                                   diabetes, age, comorbid conditions, and other
+                                                                   considerations.
+
+                                                                   This assay result is consistent with an increased risk
+                                                                   of diabetes.
+
+                                                                   Currently, no consensus exists regarding use of
+                                                                   hemoglobin A1c for diagnosis of diabetes for children.
+
+TSH                                                                2.14                                             0.40-4.50 mIU/L               EN
+VITAMIN D,25-OH,TOTAL,IA                                                                   22 L                     30-100 ng/mL                  EN
+                                                                   Vitamin D Status 25-OH Vitamin D:
+
+                                                                   Deficiency: <20 ng/mL
+                                                                   Insufficiency: 20 - 29 ng/mL
+                                                                   Optimal: > or = 30 ng/mL
+
+                                                                   For 25-OH Vitamin D testing on patients on
+                                                                   D2-supplementation and patients for whom quantitation
+                                                                   of D2 and D3 fractions is required, the lab's fractionated test (TM)
+                                                                   25-OH VIT D, (D2,D3), LC/MS/MS is recommended: order
+                                                                   code 92888 (patients >2yrs).
+
+
+PERFORMING SITE:
+EN Sample Lab NORTHFIELD, 4400 ALDER CREEK PARKWAY, NORTHFIELD, NJ 07099-1740 Laboratory Director: HELENA
+VANTERPOOL,MD, CLIA: 31D9990417
+
+
+
+
+CLIENT SERVICES: 866.555.0142                                                             SPECIMEN: KN482913A                                    PAGE 3 OF 3
+Sample Lab, Sample Lab, the associated logo and all associated Sample Lab marks are the trademarks of Sample Lab.
+

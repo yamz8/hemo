@@ -1,0 +1,92 @@
+Sample Lab®
+                                                                                                                                                           FINAL RESULTS
+                                                                                                                                               Lab Accession: 26-318-07724
+                                                                                                                                                         Report Status: Final
+Medical Laboratory Services
+                                                                                                                                                 Printed: 2026-Nov-14 06:21
+
+ Patient: BÉLANGER-TSO, MARGUERITE                             Ordering Practitioner:                                        Collection Date/Time: 2026-Nov-13 07:55
+ Health #: 4417 902 386 - KT                                   DR. ANOUK DESROSIERS-PATEL                                    Collected At: PSC 0731 Oakridge Falls
+ Date of Birth: 1974-Mar-09 Age: 52                            418 Kingsway Rd Unit 2                                        Received: 2026-Nov-13 11:40
+ Sex: F                                                        Oakridge Falls ON L6T 0B4                                     Reported: 2026-Nov-14 06:20
+ Telephone: 905-555-0186                                       Lic #: 99417                                                  Copy To: -
+
+Test                                                           Result                 Flag           Reference Range - Units
+
+HEMATOLOGY
+CBC
+ WBC                                                           5.2                                   4.0-11.0 x E9/L
+ RBC                                                           4.44                                  4.00-5.10 x E12/L
+ Hemoglobin                                                    131                                   120-160 g/L
+ Hematocrit                                                    0.40                                  0.36-0.46 L/L
+ MCV                                                           90                                    80-100 fL
+ MCH                                                           29.5                                  27.5-33.0 pg
+ MCHC                                                          328                                   305-360 g/L
+ RDW                                                           13.1                                  11.5-14.5 %
+ Platelet Count                                                172                                   150-400 x E9/L
+Differential
+ Neutrophils                                                   2.9                                   2.0-7.5 x E9/L
+ Lymphocytes                                                   1.7                                   1.0-3.5 x E9/L
+ Monocytes                                                     0.4                                   0.2-1.0 x E9/L
+ Eosinophils                                                   0.1                                   0.0-0.5 x E9/L
+ Basophils                                                     0.1                                   0.0-0.2 x E9/L
+
+CHEMISTRY
+   Glucose Fasting                                             6.4                    H              3.6-6.0 mmol/L
+                                                               Fasting glucose 6.1-6.9 mmol/L indicates impaired fasting glucose (prediabetes). A fasting glucose of 7.0
+                                                               mmol/L or greater is consistent with diabetes mellitus and should be confirmed by repeat testing on
+                                                               another day, unless there are unequivocal symptoms of hyperglycemia. Refer to Diabetes Canada
+                                                               Clinical Practice Guidelines.
+   Hemoglobin A1C                                              6.1                    H              <6.0 %
+                                                               HbA1C 6.0-6.4%: prediabetes. HbA1C ≥6.5%: consistent with diabetes in adults. For diabetic patients,
+                                                               target is generally ≤7.0%.
+   Creatinine                                                  71                                    50-100 umol/L
+   eGFR                                                        84                                    >=60 mL/min/1.73m2
+                                                               eGFR is calculated using the CKD-EPI 2021 equation, which does not use a race coefficient. Interpret
+                                                               with caution in patients at the extremes of body size or muscle mass.
+   Sodium                                                      141                                   135-145 mmol/L
+   Potassium                                                   4.1                                   3.5-5.0 mmol/L
+
+
+
+
+Sample Lab LP · 2550 Meadowvale Crescent, Oakridge Falls ON L5N 0A0 · Laboratory Director: Dr. Gareth Nwosu-Lemaire, MD, FRCPC
+H = High L = Low A = Abnormal C = Critical                                                                                                         Final Results · Page 1 of 2
+This report contains personal health information. If you have received it in error, notify us at 1-877-555-0144 and destroy all copies.
+Sample Lab                                    BÉLANGER-TSO, MARGUERITE                      DOB: 1974-Mar-09 Sex: F                              Accession: 26-318-07724
+
+Test                                                           Result                 Flag           Reference Range - Units
+
+CHEMISTRY (continued)
+   Alanine Aminotransferase                                    41                     H              <33 U/L
+   Alkaline Phosphatase                                        88                                    35-105 U/L
+   Albumin                                                     42                                    35-50 g/L
+   TSH                                                         3.85                                  0.32-4.00 mU/L
+   Ferritin                                                    58                                    15-247 ug/L
+   Vitamin B12                                                 168                    L              >220 pmol/L
+                                                               Vitamin B12 levels between 150 and 220 pmol/L are indeterminate for B12 deficiency. If clinically
+                                                               indicated, consider testing methylmalonic acid or a therapeutic trial of B12.
+
+Lipid Assessment
+  Cholesterol                                                  6.10                   H              <5.20 mmol/L
+  Triglycerides                                                1.40                                  <1.70 mmol/L
+  HDL Cholesterol                                              1.48                                  >1.29 mmol/L
+  LDL Cholesterol                                              3.98                   H              <3.50 mmol/L
+  Non HDL Cholesterol                                          4.62                   H              <4.20 mmol/L
+  Cholesterol/HDL Ratio                                        4.1                                   <5.0
+                                                               Fasting status: 12 hours.
+                                                               LDL cholesterol calculated using the NIH equation (Sampson). Per the 2021 Canadian Cardiovascular
+                                                               Society guidelines, statin therapy is generally indicated if LDL-C >=5.0 mmol/L. In patients with a statin-
+                                                               indicated condition, consider intensification if LDL-C >=1.8 mmol/L or non-HDL-C >=2.4 mmol/L. Values
+                                                               given as reference ranges are optimal targets.
+
+
+                                                                             *** END OF REPORT ***
+
+
+
+
+Sample Lab LP · 2550 Meadowvale Crescent, Oakridge Falls ON L5N 0A0 · Laboratory Director: Dr. Gareth Nwosu-Lemaire, MD, FRCPC
+H = High L = Low A = Abnormal C = Critical                                                                                                      Final Results · Page 2 of 2
+This report contains personal health information. If you have received it in error, notify us at 1-877-555-0144 and destroy all copies.
+

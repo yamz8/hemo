@@ -1,0 +1,153 @@
+                                                                                                                                  Specimen ID: 316-482-7790-0
+Sample Lab                                                   Patient Report                                                                  Control ID: 60024418
+                                                                                                                Acct #: 04418372 Phone: (555) 201-7744 Rte: 00
+                                                                                                                                   Harrowgate Internal Medicine
+                                                                                                                                 2215 Linden Hollow Rd Ste 104
+                                                                                                                                                Cary, NC 27511
+
+ Patient Details                                             Specimen Details                                   Physician Details
+
+ Okonkwo-Ruiz, Delphine A                                    Date collected: 11/12/2026 0806 Local              Ordering: T WENNERSTROM
+ DOB: 07/22/1988                                             Date received: 11/12/2026                          Referring:
+ Age(y/m/d): 038/03/24                                       Date entered: 11/12/2026                           ID: 1720009934
+ Gender: F SSN:                                              Date reported: 11/13/2026 0418 ET                  NPI: 1999000123
+ Patient ID: 41C7720983                                      Fasting: Yes
+
+Ordered Items: CBC With Differential/Platelet; Comp. Metabolic Panel (14); Lipid Panel; TSH; Hemoglobin A1c; Iron and TIBC; Ferritin;
+Venipuncture
+General Comments & Additional Information
+Clinical Info: FATIGUE, HEAVY MENSES Total Volume: Not Provided Fasting: Yes
+                                                      Current Result and
+Tests                                                                           Previous Result and Date   Units                 Reference Interval
+                                                      Flag
+
+CBC With Differential/Platelet A
+  WBC 01                                              4.9                       5.6 05/03/2026             x10E3/uL              3.4-10.8
+         01
+  RBC                                                 3.71          Low         3.95 05/03/2026            x10E6/uL              3.77-5.28
+  Hemoglobin 01                                       10.8          Low         11.6 05/03/2026            g/dL                  11.1-15.9
+  Hematocrit 01                                       33.9          Low         36.2 05/03/2026            %                     34.0-46.6
+         01
+  MCV                                                 91                        92 05/03/2026              fL                    79-97
+         01
+  MCH                                                 29.1                      29.4 05/03/2026            pg                    26.6-33.0
+  MCHC 01                                             31.9                      32.0 05/03/2026            g/dL                  31.5-35.7
+          01
+  RDW                                                 14.8                      13.9 05/03/2026            %                     11.7-15.4
+               01
+  Platelets                                           412                       365 05/03/2026             x10E3/uL              150-450
+  Neutrophils 01                                      58                        61 05/03/2026              %                     Not Estab.
+  Lymphs 01                                           31                        28 05/03/2026              %                     Not Estab.
+                    01
+  Monocytes                                           8                         7 05/03/2026               %                     Not Estab.
+        01
+  Eos                                                 2                         3 05/03/2026               %                     Not Estab.
+  Basos 01                                            1                         1 05/03/2026               %                     Not Estab.
+  Neutrophils (Absolute) 01                           2.8                       3.4 05/03/2026             x10E3/uL              1.4-7.0
+                              01
+  Lymphs (Absolute)                                   1.5                       1.6 05/03/2026             x10E3/uL              0.7-3.1
+  Monocytes(Absolute) 01                              0.4                       0.4 05/03/2026             x10E3/uL              0.1-0.9
+  Eos (Absolute) 01                                   0.1                       0.2 05/03/2026             x10E3/uL              0.0-0.4
+                         01
+  Baso (Absolute)                                     0.0                       0.1 05/03/2026             x10E3/uL              0.0-0.2
+                                   01
+  Immature Granulocytes                               0                         0 05/03/2026               %                     Not Estab.
+  Immature Grans (Abs) 01                             0.0                       0.0 05/03/2026             x10E3/uL              0.0-0.1
+
+
+
+
+Date Issued: 11/13/26 0419 ET                                                             FINAL REPORT                                                Page 1 of 3
+This document contains private and confidential health information protected by state and federal law.
+If you have received this document in error, please call 800-555-0123
+© 1995-2026 Sample Lab® Holdings
+All Rights Reserved - Enterprise Report Version: 2.00
+ Patient Report                              Patient: Okonkwo-Ruiz, Delphine A            Patient ID: 41C7720983            Age: 38
+                                             DOB: 07/22/1988                              Specimen ID: 316-482-7790-0       Sex: Female
+
+                                                      Current Result and
+Tests                                                                           Previous Result and Date      Units              Reference Interval
+                                                      Flag
+
+Comp. Metabolic Panel (14) A
+  Glucose 01                                          92                        88 05/03/2026                 mg/dL              70-99
+  BUN 01                                              11                        13 05/03/2026                 mg/dL              6-20
+                  01
+  Creatinine                                          0.71                      0.74 05/03/2026               mg/dL              0.57-1.00
+  eGFR 01                                             113                       108 05/03/2026                mL/min/1.73        >59
+  BUN/Creatinine Ratio 01                             15                        18 05/03/2026                                    9-23
+            01
+  Sodium                                              138                       139 05/03/2026                mmol/L             134-144
+                  01
+  Potassium                                           4.2                       4.4 05/03/2026                mmol/L             3.5-5.2
+  Chloride 01                                         102                       101 05/03/2026                mmol/L             96-106
+                                  01
+  Carbon Dioxide, Total                               22                        24 05/03/2026                 mmol/L             20-29
+  Calcium    01                                       9.1                       9.4 05/03/2026                mg/dL              8.7-10.2
+  Protein, Total 01                                   7.0                       7.2 05/03/2026                g/dL               6.0-8.5
+  Albumin 01                                          4.2                       4.4 05/03/2026                g/dL               3.9-4.9
+                            01
+  Globulin, Total                                     2.8                       2.8 05/03/2026                g/dL               1.5-4.5
+  Bilirubin, Total          01                        0.3                       0.4 05/03/2026                mg/dL              0.0-1.2
+  Alkaline Phosphatase 01                             68                        72 05/03/2026                 IU/L               44-121
+  AST (SGOT)           01                             17                        19 05/03/2026                 IU/L               0-40
+                       01
+  ALT (SGPT)                                          12                        14 05/03/2026                 IU/L               0-32
+                  A
+Lipid Panel
+  Cholesterol, Total 01                               186                       194 05/03/2026                mg/dL              100-199
+  Triglycerides        01                             64                        71 05/03/2026                 mg/dL              0-149
+  HDL Cholesterol 01                                  72                        70 05/03/2026                 mg/dL              >39
+  VLDL Cholesterol Cal            01                  12                        13 05/03/2026                 mg/dL              5-40
+                                 01
+  LDL Chol Calc (NIH)                                 102           High        111 High 05/03/2026           mg/dL              0-99
+
+
+
+
+Date Issued: 11/13/26 0419 ET                                                             FINAL REPORT                                                Page 2 of 3
+This document contains private and confidential health information protected by state and federal law.
+If you have received this document in error, please call 800-555-0123
+© 1995-2026 Sample Lab® Holdings
+All Rights Reserved - Enterprise Report Version: 2.00
+ Patient Report                              Patient: Okonkwo-Ruiz, Delphine A            Patient ID: 41C7720983                Age: 38
+                                             DOB: 07/22/1988                              Specimen ID: 316-482-7790-0           Sex: Female
+
+                                                      Current Result and
+Tests                                                                           Previous Result and Date       Units                   Reference Interval
+                                                      Flag
+
+TSH 01                                                1.870                     2.010 05/03/2026               uIU/mL                  0.450-4.500
+                      01
+Hemoglobin A1c                                        5.2                       5.3 05/03/2026                 %                       4.8-5.6
+   Please Note:
+   Prediabetes: 5.7 - 6.4
+   Diabetes: >6.4
+   Glycemic control for adults with diabetes: <7.0
+
+Iron and TIBC A
+  Iron Bind.Cap.(TIBC) 01                             468           High        431 05/03/2026                 ug/dL                   250-450
+  UIBC 01                                             447           High        380 05/03/2026                 ug/dL                   131-425
+  Iron 01                                             21            Low         51 05/03/2026                  ug/dL                   27-159
+  Iron Saturation    01                               4             Low         12 Low 05/03/2026              %                       15-55
+
+Ferritin 01                                           6             Low         11 Low 05/03/2026              ng/mL                   15-150
+
+   Lab                                                               Director
+01 BN Sample Lab Burlington                                             Dir: Priya Ellsworth-Kade, MD
+   1447 Calloway Court, Burlington, NC 27215-0000                    For inquiries, the physician may contact Branch: 800-555-0177 Lab: 800-555-0178
+
+Disclaimer
+The Previous Result is listed for the most recent test performed by Sample Lab in the past 3 years where there is sufficient patient demographic data to match the result to
+the patient. Results from certain tests are excluded from the Previous Result display.
+Icon Legend A Out of Reference Range          ★ Critical or Alert
+
+
+
+
+Date Issued: 11/13/26 0419 ET                                                             FINAL REPORT                                                        Page 3 of 3
+This document contains private and confidential health information protected by state and federal law.
+If you have received this document in error, please call 800-555-0123
+© 1995-2026 Sample Lab® Holdings
+All Rights Reserved - Enterprise Report Version: 2.00
+

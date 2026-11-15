@@ -1,0 +1,95 @@
+MERIDIAN PATHOLOGY LABORATORIES                                                                                Tel: +254 20 000 0000 / 0700 000 000
+Meridian House, 4th Floor, Hospital Road, Nairobi · P.O. Box 30418-00100                                 results@laboratorio.example
+
+ Patient: FAITH WANJIKU KAMAU                                 Lab No: NBI/26/1104/0729               Collected: 04-Nov-2026 08:40
+ Age/Sex: 29 Yrs / Female                                     Patient ID: MP-0441902                 Received: 04-Nov-2026 09:15
+ Ref. Doctor: Dr. J. Mutua (Avenue Clinic)                    Location: Upper Hill                   Reported: 04-Nov-2026 15:52
+
+HAEMATOLOGY
+Full Haemogram (CBC)
+Test                                                             Result Flag     Units                  Reference Range
+Total WBC                                                           3.2 L        x10^9/L                4.0 - 11.0
+Neutrophils                                                        1.10 L        x10^9/L                2.0 - 7.5
+Lymphocytes                                                        1.52          x10^9/L                1.0 - 4.0
+Monocytes                                                          0.24          x10^9/L                0.2 - 1.0
+Eosinophils                                                        0.32          x10^9/L                0.0 - 0.5
+Basophils                                                          0.02          x10^9/L                0.0 - 0.1
+Neutrophils %                                                      34.4 L        %                      40.0 - 75.0
+Lymphocytes %                                                      47.5 H        %                      20.0 - 45.0
+Monocytes %                                                         7.5          %                      2.0 - 10.0
+Eosinophils %                                                      10.0 H        %                      1.0 - 6.0
+Basophils %                                                         0.6          %                      0.0 - 1.0
+Haemoglobin                                                        11.2 L        g/dL                   11.5 - 16.5
+Red Blood Cell Count                                               4.02          x10^12/L               3.80 - 5.80
+Haematocrit (PCV)                                                  34.1 L        %                      37.0 - 47.0
+MCV                                                                84.8          fL                     76.0 - 96.0
+MCH                                                                27.9          pg                     27.0 - 32.0
+MCHC                                                               32.8          g/dL                   30.0 - 35.0
+RDW-CV                                                             13.6          %                      11.0 - 16.0
+Platelet count                                                     162           x10^9/L                150 - 400
+MPV                                                                11.8          fL                     7.0 - 13.0
+Comment: Mild normocytic normochromic anaemia with neutropenia and eosinophilia. Benign ethnic neutropenia is common in persons
+of African descent. Eosinophilia: suggest stool for ova and cysts. Repeat haemogram in 4 weeks.
+ESR (Westergren)
+Test                          Result Flag     Units                              Reference Range
+ESR                               32 H        mm/hr                              0 - 20
+Malaria Parasites (Blood Slide)
+Malaria parasites                                             No malaria parasites seen
+
+CLINICAL CHEMISTRY
+Glycated Haemoglobin
+Test                                                               Result Flag     Units           Reference Range
+HbA1c (IFCC/NGSP)                                                      5.2         %               4.0 - 6.0
+Comment: HbA1c 6.0 - 6.4% indicates increased risk; ≥ 6.5% is consistent with diabetes mellitus (WHO 2011).
+
+
+
+
+KENAS Accredited Medical Laboratory (ISO 15189:2022) · KMLTTB Reg. No. 01173                                                            Page 1 of 2
+MERIDIAN PATHOLOGY LABORATORIES                                                                                       Tel: +254 20 000 0000 / 0700 000 000
+Meridian House, 4th Floor, Hospital Road, Nairobi · P.O. Box 30418-00100                                        results@laboratorio.example
+
+ Patient: FAITH WANJIKU KAMAU                                  Lab No: NBI/26/1104/0729                     Collected: 04-Nov-2026 08:40
+ Age/Sex: 29 Yrs / Female                                      Patient ID: MP-0441902                       Received: 04-Nov-2026 09:15
+ Ref. Doctor: Dr. J. Mutua (Avenue Clinic)                     Location: Upper Hill                         Reported: 04-Nov-2026 15:52
+
+CLINICAL CHEMISTRY (continued)
+Urea, Electrolytes & Creatinine (UECs)
+Test                                              Result Flag       Units                                       Reference Range
+Sodium                                              138             mmol/L                                      135 - 145
+Potassium                                            4.1            mmol/L                                      3.5 - 5.1
+Chloride                                            104             mmol/L                                      98 - 107
+Urea                                                 3.4            mmol/L                                      1.7 - 8.3
+Creatinine                                           68             µmol/L                                      49 - 90
+eGFR (CKD-EPI)                                      >90             mL/min/1.73m²                               >90
+Liver Function Tests (LFTs)
+Test                                                                 Result Flag     Units                     Reference Range
+Total Bilirubin                                                          9.0         µmol/L                    <21.0
+Direct Bilirubin                                                         2.1         µmol/L                    <5.0
+ALT (SGPT)                                                               14          U/L                       <35
+AST (SGOT)                                                               19          U/L                       <35
+Alkaline Phosphatase                                                    151 H        U/L                       35 - 104
+Gamma GT                                                                 22          U/L                       <40
+Total Protein                                                            82 H        g/L                       60 - 80
+Albumin                                                                  36          g/L                       35 - 50
+Globulin                                                                 46 H        g/L                       20 - 35
+Comment: Raised globulins with mildly elevated ALP. Suggest serum protein electrophoresis and
+correlate clinically (consider chronic infection / inflammation).
+C-Reactive Protein
+Test                                                                Result Flag    Units                 Reference Range
+CRP (Quantitative)                                                   18.4 H        mg/L                  0-5
+
+IMMUNOASSAY
+Thyroid Function Tests
+Test                                    Result Flag        Units                           Reference Range
+TSH                                       1.90             mIU/L                           0.27 - 4.20
+Free T4                                   14.2             pmol/L                          12.0 - 22.0
+Results electronically authorised by: Dr. Achieng M. Odhiambo, MBChB, MMed (Path) — Consultant Pathologist
+Note: Reference ranges are age and sex specific. Results should be interpreted in light of the clinical picture.
+*** END OF REPORT ***
+
+
+
+
+KENAS Accredited Medical Laboratory (ISO 15189:2022) · KMLTTB Reg. No. 01173                                                                   Page 2 of 2
+

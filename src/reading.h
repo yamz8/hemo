@@ -17,6 +17,8 @@ struct Reading {
     bool unitAssumed = false;
     QString unitText;    // as written on the report
     Range lab;           // in the reported unit
+    Range labFemale;     // where the lab gives women and men ranges of their own
+    Range labMale;
     QString line;        // the report's line it came from
     bool manual = false;
 };
@@ -40,7 +42,8 @@ struct Evaluation {
 namespace Reports {
 
 // Every result found in a report's text, in the order they appear. A marker
-// found twice keeps its first result.
+// found twice keeps its first result, unless that one had no unit and the
+// later one does.
 QList<Reading> parse(const QString &text);
 
 // A number as people write it: "13.5", "13,5", "<0.5", "1,234" with a
